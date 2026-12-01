@@ -4,7 +4,7 @@ date: "2026-11-28T03:01:02"
 slug: "d3c714ac-04ce-46a6-8a85-4531c5a51622"
 source: "medium"
 original_url: "https://medium.com/@hiro/iphone-duo-17%E6%97%A5%E7%9B%AE-283277a61820?source=rss-21bfda6f823e------2"
-tags: ["iphone-duo"]
+tags: ["iphone-duo", "iphone", "apple"]
 draft: false
 ---
 
