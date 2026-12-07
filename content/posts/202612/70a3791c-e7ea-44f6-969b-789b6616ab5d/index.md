@@ -4,7 +4,7 @@ date: "2026-12-05T03:01:04"
 slug: "70a3791c-e7ea-44f6-969b-789b6616ab5d"
 source: "medium"
 original_url: "https://medium.com/@hiro/gr-iv%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E9%9B%91%E6%84%9F-5656fc347985?source=rss-21bfda6f823e------2"
-tags: ["gr4"]
+tags: ["ricoh-gr", "camera"]
 draft: false
 ---
 
