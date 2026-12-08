@@ -14,7 +14,7 @@
 
 main() {
 
-  HUGO_VERSION=0.170.0
+  HUGO_VERSION=0.171.2
 
   export TZ=Europe/Oslo
 
