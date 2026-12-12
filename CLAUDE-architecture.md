@@ -33,6 +33,7 @@ Custom templates override PaperMod defaults. Paths follow the Hugo v0.146+ templ
 
 - `single.html` — adds the Firebase like button and the like/config scripts
 - `taxonomy.html` — hides tags that have only one post
+- `search-hugo.html` — trial page for Hugo's built-in search (`/search-hugo/`, JS in `assets/js/hugo-search.js`, ADR-0021)
 - `author.html` — standalone author page (`/authors/hiro/`), resolved from the `layout: "author"` front matter in `content/author.md`
 - `_partials/author.html` — links the author name to `/authors/<name>/`
 - `_partials/extend_head.html` — loads `/css/likes.css`
@@ -58,4 +59,4 @@ Weekly GitHub Actions job (Sunday 06:00 UTC = 15:00 JST):
 
 - Language: Japanese (`ja`), `hasCJKLanguage: true`
 - i18n strings: `i18n/` directory
-- Search: Fuse.js with Japanese tokenization enabled
+- Search: Fuse.js with Japanese tokenization enabled (`/search/`). Hugo built-in search (v0.172+) is on trial at `/search-hugo/` (ADR-0021)

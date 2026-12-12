@@ -80,6 +80,13 @@ menu:
 permalinks:
   posts: /:year:month:slug/
 
+# Hugo 内蔵検索（v0.172.0+・試験中）。/search-hugo/ で使う。既存の Fuse.js 版（/search/、params.fuseOpts）はそのまま
+search:
+  enable: true
+  includes:
+    - kind: page
+      path: "{/posts,/posts/**}"
+
 # パラメータ設定
 params:
   env: production

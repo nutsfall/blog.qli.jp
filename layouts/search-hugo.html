@@ -1,0 +1,48 @@
+{{- define "main" }}
+{{- /* Hugo 内蔵検索（v0.172.0+）の試験ページ。既存の Fuse.js 版は /search/ */}}
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . }}</div>
+  {{- end }}
+</header>
+
+{{- with site.SearchClient }}
+  {{- $client := . }}
+  {{- if not hugo.IsDevelopment }}
+    {{- $client = $client | minify | fingerprint }}
+  {{- end }}
+  <style>
+    /* PaperMod の .searchResults li は横並び（flex）なので、タイトルの下に抜粋を出す */
+    .searchResults li { display: block; }
+    .searchResults li .entry-content { margin-top: 6px; font-weight: normal; }
+    .search-summary { margin-top: 10px; color: var(--secondary); }
+  </style>
+  <div id="searchbox" class="searchbox">
+    <input id="searchInput" type="search" data-search-client="{{ $client.RelPermalink }}"
+      placeholder="{{ $.Params.placeholder | default "Search" }}" aria-label="search"
+      aria-controls="searchResults" autocomplete="off" maxlength="64">
+    <p id="searchSummary" class="search-summary" aria-live="polite"></p>
+    <ul id="searchResults" class="searchResults" aria-label="search results"></ul>
+  </div>
+
+  {{- with resources.Get "js/hugo-search.js" }}
+    {{- $opts := dict
+      "format" "esm"
+      "minify" (not hugo.IsDevelopment)
+      "sourceMap" (cond hugo.IsDevelopment "linked" "none")
+    }}
+    {{- with . | js.Build $opts }}
+      {{- if hugo.IsDevelopment }}
+        <script type="module" src="{{ .RelPermalink }}"></script>
+      {{- else }}
+        {{- with . | fingerprint }}
+          <script type="module" src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous"></script>
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- else }}
+  <p>検索が無効になっています（hugo.yaml の search.enable）。</p>
+{{- end }}
+{{- end }}{{/* end main */}}
