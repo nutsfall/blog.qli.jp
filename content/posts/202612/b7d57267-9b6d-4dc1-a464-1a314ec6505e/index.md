@@ -1,18 +1,15 @@
 ---
 title: "アビスパ福岡の2026年"
+description: "今年も終わりが見えてきたということで、そろそろ一年の総括をしていきます。"
 date: "2026-12-12T03:01:03"
 slug: "b7d57267-9b6d-4dc1-a464-1a314ec6505e"
 source: "medium"
 original_url: "https://medium.com/@hiro/%E3%82%A2%E3%83%92%E3%82%99%E3%82%B9%E3%83%8F%E3%82%9A%E7%A6%8F%E5%B2%A1%E3%81%AE2026%E5%B9%B4-4740f38d9129?source=rss-21bfda6f823e------2"
-tags: ["year-in-review"]
+tags: ["avispa-fukuoka", "j-league", "year-in-review"]
 draft: false
+cover:
+  image: "cover.png"
 ---
-
-### アビスパ福岡の2026年
-
-![](https://cdn-images-1.medium.com/max/1024/1*5PaY-MrvtR4L_xqS8FspaQ.png)
-
-今年も終わりが見えてきたということで、そろそろ一年の総括をしていきます。
 
 最初はアビスパ福岡。「ゆく年くる年」の最中にアビスパ福岡は大きな転換点を迎えました。突然の監督辞任劇です。突然の、とはいえ、アビスパサポーターにとっては覚悟していたことが起きたという感覚のまま2026年を迎えることになってしまいました。（そういえば、Jリーグが企画していた2025年の忘年会企画はまだ再公開されていませんね）
 
