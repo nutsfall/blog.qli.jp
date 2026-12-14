@@ -1,5 +1,5 @@
 ---
-title: "AirPods 5はスタンダードモデルのAirPods"
+title: "AirPods 5はスタンダードモデルのAirPods"
 date: "2026-09-26T03:01:02"
 slug: "1d8604f7-8b7c-4220-bb99-c205ce7f8cb9"
 source: "medium"

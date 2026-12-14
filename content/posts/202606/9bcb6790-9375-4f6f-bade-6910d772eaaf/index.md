@@ -1,5 +1,5 @@
 ---
-title: "傘は折りたたみが便利"
+title: "傘は折りたたみが便利"
 date: "2026-06-27T03:01:02"
 slug: "9bcb6790-9375-4f6f-bade-6910d772eaaf"
 source: "medium"

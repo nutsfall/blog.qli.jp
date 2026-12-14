@@ -1,5 +1,5 @@
 ---
-title: "ラジオの話"
+title: "ラジオの話"
 date: "2025-12-06T03:02:15"
 slug: "c624ff00-ba9f-4da7-a4c5-2287d96d1d6e"
 source: "medium"

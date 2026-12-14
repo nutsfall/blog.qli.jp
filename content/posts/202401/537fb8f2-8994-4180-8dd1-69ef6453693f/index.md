@@ -1,5 +1,5 @@
 ---
-title: 並行世界で考えること
+title: 並行世界で考えること
 description: WOWOWで放送中のモキュメンタリー「PORTAL-X」について紹介しています
 date: "2024-01-27T03:01:45.566Z"
 tags: ["wowow", "portal-x"]

@@ -1,5 +1,5 @@
 ---
-title: ヘッドフォンが増えてきたので雑記
+title: ヘッドフォンが増えてきたので雑記
 date: "2025-05-03T03:02:28.638Z"
 tags: ["headphones", "sony", "marshall"]
 slug: "f3c882a3-530c-4cb6-a419-c2c6412e79b6"

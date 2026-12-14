@@ -1,5 +1,5 @@
 ---
-title: "iPhone Air 5ヶ月後レビュー"
+title: "iPhone Air 5ヶ月後レビュー"
 date: "2026-02-14T03:01:01"
 slug: "f3552b54-d77f-4e71-a30a-0dc471c68b6c"
 source: "medium"

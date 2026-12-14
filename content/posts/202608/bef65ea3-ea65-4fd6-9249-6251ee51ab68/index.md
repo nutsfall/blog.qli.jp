@@ -1,5 +1,5 @@
 ---
-title: "待たずに完了できるようになった Things 3.23"
+title: "待たずに完了できるようになった Things 3.23"
 date: "2026-08-22T03:01:02"
 slug: "bef65ea3-ea65-4fd6-9249-6251ee51ab68"
 source: "medium"

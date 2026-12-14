@@ -1,5 +1,5 @@
 ---
-title: イベントのキャッシュレス決済を考える
+title: イベントのキャッシュレス決済を考える
 date: "2024-05-04T03:02:13.476Z"
 tags: ["cashless-payment", "music-festival", "j-league"]
 slug: "344dc471-6fcf-452e-81d0-27445e052e29"

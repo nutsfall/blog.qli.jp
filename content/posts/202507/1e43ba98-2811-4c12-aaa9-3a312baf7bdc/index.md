@@ -1,5 +1,5 @@
 ---
-title: 子どもの頃に見た音楽の景色 — CDとRockin’on
+title: 子どもの頃に見た音楽の景色 — CDとRockin’on
 date: "2025-07-26T03:01:57.177Z"
 tags: ["mr-children", "rockin-on", "music"]
 slug: "1e43ba98-2811-4c12-aaa9-3a312baf7bdc"

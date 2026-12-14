@@ -1,5 +1,5 @@
 ---
-title: "夏の轟音ギター"
+title: "夏の轟音ギター"
 date: "2026-08-29T03:01:04"
 slug: "f6b1265d-dd0a-44f1-93d9-879ffa47905a"
 source: "medium"

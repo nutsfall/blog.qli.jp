@@ -1,5 +1,5 @@
 ---
-title: 最近のEvernoteのアップデートを見てみよう
+title: 最近のEvernoteのアップデートを見てみよう
 date: "2025-02-22T03:02:24.721Z"
 tags: ["evernote"]
 slug: "bb08ae76-6c4a-40f5-9030-e16128e2e3ce"

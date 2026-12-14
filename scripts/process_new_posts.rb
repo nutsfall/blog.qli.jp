@@ -6,7 +6,8 @@
 #   2. Localizes all Medium CDN images:
 #        - first image, before body text → cover.{ext} + cover: frontmatter
 #        - otherwise                     → local file + inline {{< figure >}}
-#   3. Prints auto_tagger.rb --extract output for all Medium posts (Medium tags are not curated);
+#   3. Normalizes the frontmatter title to NFC (Medium titles come with decomposed dakuten)
+#   4. Prints auto_tagger.rb --extract output for all Medium posts (Medium tags are not curated);
 #      the Claude Code session generates tags and applies them via --apply
 #
 # Usage: ruby scripts/process_new_posts.rb [--dry-run]
@@ -181,7 +182,14 @@ class PostProcessor
       end
     end # while
 
-    # 3. Medium記事は常にauto_taggerにかける（Mediumのタグはルール未準拠）
+    # 3. タイトルをNFCに正規化（Mediumのタイトルは濁点・半濁点が分離したNFDで届く。ADR-0021）
+    title_line = new_fm[/^title:.*$/]
+    if title_line && title_line != title_line.unicode_normalize(:nfc)
+      new_fm = new_fm.sub(title_line, title_line.unicode_normalize(:nfc))
+      changes << "タイトルNFC正規化"
+    end
+
+    # 4. Medium記事は常にauto_taggerにかける（Mediumのタグはルール未準拠）
     @needs_tag << path
 
     if changes.any?

@@ -1,5 +1,5 @@
 ---
-title: "モノクロだけのカメラ"
+title: "モノクロだけのカメラ"
 date: "2026-07-11T03:01:01"
 slug: "d879a4f2-dbea-4f41-8998-f345b9bfcb5b"
 source: "medium"

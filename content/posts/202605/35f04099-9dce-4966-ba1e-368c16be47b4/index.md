@@ -1,5 +1,5 @@
 ---
-title: "気づいたら30日"
+title: "気づいたら30日"
 date: "2026-05-30T03:01:02"
 slug: "35f04099-9dce-4966-ba1e-368c16be47b4"
 source: "medium"

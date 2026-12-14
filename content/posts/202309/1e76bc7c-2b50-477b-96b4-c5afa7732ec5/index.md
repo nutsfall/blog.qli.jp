@@ -1,5 +1,5 @@
 ---
-title: Apple 秋のりんご祭り 2023 1st Sprint
+title: Apple 秋のりんご祭り 2023 1st Sprint
 date: "2023-09-16T03:01:43.756Z"
 tags: ["iphone", "apple-tv-plus", "the-morning-show"]
 slug: "1e76bc7c-2b50-477b-96b4-c5afa7732ec5"

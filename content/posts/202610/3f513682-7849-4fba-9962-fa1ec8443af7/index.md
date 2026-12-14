@@ -1,5 +1,5 @@
 ---
-title: "Siri AIが日本語になった"
+title: "Siri AIが日本語になった"
 date: "2026-10-31T03:01:02"
 slug: "3f513682-7849-4fba-9962-fa1ec8443af7"
 source: "medium"

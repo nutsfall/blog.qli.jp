@@ -1,5 +1,5 @@
 ---
-title: "ちょっとした実験のつもりで — iPhone Air を選ぶまで"
+title: "ちょっとした実験のつもりで — iPhone Air を選ぶまで"
 date: "2025-09-20T03:01:47"
 tags: ["iphone", "airpods-pro", "apple-watch"]
 slug: "141e91d6-4944-4b52-8f02-f2ed63cd8640"

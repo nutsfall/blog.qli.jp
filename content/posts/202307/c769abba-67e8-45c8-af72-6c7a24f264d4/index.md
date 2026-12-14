@@ -1,5 +1,5 @@
 ---
-title: 2023年、夏、つま恋の風を感じて思ったこと
+title: 2023年、夏、つま恋の風を感じて思ったこと
 date: "2023-07-22T03:01:40.157Z"
 tags: ["ap-bank-fes", "mr-children", "music-festival"]
 slug: "c769abba-67e8-45c8-af72-6c7a24f264d4"

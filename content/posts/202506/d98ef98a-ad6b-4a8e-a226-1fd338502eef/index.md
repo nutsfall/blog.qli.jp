@@ -1,5 +1,5 @@
 ---
-title: 梅雨と水滴とガラス(WWDC25)
+title: 梅雨と水滴とガラス(WWDC25)
 date: "2025-06-14T03:01:40.332Z"
 tags: ["wwdc", "apple", "sakurazaka46"]
 slug: "d98ef98a-ad6b-4a8e-a226-1fd338502eef"

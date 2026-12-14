@@ -1,5 +1,5 @@
 ---
-title: Apple Musicの「お気に入り」はトグルボタン
+title: Apple Musicの「お気に入り」はトグルボタン
 date: "2023-12-02T03:01:55.585Z"
 tags: ["apple-music", "spotify"]
 slug: "5ac39217-e66e-4997-8813-f34046918e8d"

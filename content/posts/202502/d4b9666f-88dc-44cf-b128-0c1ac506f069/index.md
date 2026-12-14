@@ -1,5 +1,5 @@
 ---
-title: ついにリリースされた更新通知アプリ Tapestry
+title: ついにリリースされた更新通知アプリ Tapestry
 date: "2025-02-08T03:01:37.990Z"
 tags: ["tapestry", "rss"]
 slug: "d4b9666f-88dc-44cf-b128-0c1ac506f069"

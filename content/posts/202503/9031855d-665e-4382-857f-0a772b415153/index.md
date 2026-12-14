@@ -1,5 +1,5 @@
 ---
-title: 私がカルチャーに出会う場所
+title: 私がカルチャーに出会う場所
 date: "2025-03-08T03:02:41.460Z"
 tags: ["tbs-radio", "music-discovery", "film"]
 slug: "9031855d-665e-4382-857f-0a772b415153"

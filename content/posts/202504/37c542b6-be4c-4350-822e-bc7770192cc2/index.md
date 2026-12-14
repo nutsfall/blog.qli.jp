@@ -1,5 +1,5 @@
 ---
-title: MacBook Air M4 にアップデート
+title: MacBook Air M4 にアップデート
 date: "2025-04-12T03:02:50.369Z"
 tags: ["apple", "macbook"]
 slug: "37c542b6-be4c-4350-822e-bc7770192cc2"

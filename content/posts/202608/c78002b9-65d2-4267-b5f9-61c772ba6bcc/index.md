@@ -1,5 +1,5 @@
 ---
-title: "音声入力で日記を書く"
+title: "音声入力で日記を書く"
 date: "2026-08-08T03:01:02"
 slug: "c78002b9-65d2-4267-b5f9-61c772ba6bcc"
 source: "medium"
