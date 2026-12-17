@@ -104,6 +104,8 @@ params:
       url: https://www.threads.com/@hiro.qli
     - name: medium
       url: "https://medium.com/@hiro"
+    - name: note
+      url: "https://note.com/hiro_qli"
     - name: mastodon
       url: "https://mastodon.social/@qhiro"
     - name: applemusic
