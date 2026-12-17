@@ -16,7 +16,7 @@ Posts are Hugo page bundles: `content/posts/YYYYMM/UUID/index.md`
 Key frontmatter fields:
 ```yaml
 title: "..."
-date: '2023-08-27T01:31:16.245Z'
+date: "2023-08-27T01:31:16"
 slug: "uuid-here"           # Used in permalink: /:year:month:slug/
 draft: false
 source: "medium"            # Set by importer
@@ -57,5 +57,5 @@ Weekly GitHub Actions job (Sunday 06:00 UTC = 15:00 JST):
 ## Internationalization
 
 - Language: Japanese (`ja`), `hasCJKLanguage: true`
-- i18n strings: `i18n/` directory
+- i18n strings: provided by the theme (`themes/PaperMod/i18n`); no project-level `i18n/` directory
 - Search: Fuse.js with Japanese tokenization enabled
