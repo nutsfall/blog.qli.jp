@@ -4,11 +4,11 @@ date: "2026-12-19T03:01:02"
 slug: "f5b4c3e3-ab28-4a14-87fa-533eb3d7403e"
 source: "medium"
 original_url: "https://medium.com/@hiro/2026%E5%B9%B4%E3%81%AE%E3%81%B5%E3%82%8A%E3%81%8B%E3%81%88%E3%82%8A-%E6%98%A0%E7%94%BB%E7%B7%A8-bed6051dbd38?source=rss-21bfda6f823e------2"
-tags: ["year-in-review"]
+tags: ["film", "year-in-review"]
 draft: false
+cover:
+  image: "cover.png"
 ---
-
-![](https://cdn-images-1.medium.com/max/1024/1*5PaY-MrvtR4L_xqS8FspaQ.png)
 
 Filmarksで見たい映画を見つける。その映画のWebサイトで上映される映画館を探し、チケットを購入し、足を運ぶ。映画館で映画を見るときはほとんどこの繰り返しでした。舞台挨拶付きの上映だと、事前に抽選が入ることもあります。
 
