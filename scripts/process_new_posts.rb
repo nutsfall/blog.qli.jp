@@ -6,8 +6,9 @@
 #   2. Localizes all Medium CDN images:
 #        - first image, before body text → cover.{ext} + cover: frontmatter
 #        - otherwise                     → local file + inline {{< figure >}}
-#   3. Normalizes the frontmatter title to NFC (Medium titles come with decomposed dakuten)
-#   4. Prints auto_tagger.rb --extract output for all Medium posts (Medium tags are not curated);
+#   3. Shifts heading levels so that the top-level heading in the body is ## (ADR-0026)
+#   4. Normalizes the frontmatter title to NFC (Medium titles come with decomposed dakuten)
+#   5. Prints auto_tagger.rb --extract output for all Medium posts (Medium tags are not curated);
 #      the Claude Code session generates tags and applies them via --apply
 #
 # Usage: ruby scripts/process_new_posts.rb [--dry-run]
@@ -182,14 +183,21 @@ class PostProcessor
       end
     end # while
 
-    # 3. タイトルをNFCに正規化（Mediumのタイトルは濁点・半濁点が分離したNFDで届く。ADR-0021）
+    # 3. 見出しレベルを ## 始まりにそろえる（重複タイトル削除の後に行う。ADR-0026）
+    shifted = normalize_headings(new_body)
+    if shifted != new_body
+      new_body = shifted
+      changes << "見出しレベル調整"
+    end
+
+    # 4. タイトルをNFCに正規化（Mediumのタイトルは濁点・半濁点が分離したNFDで届く。ADR-0021）
     title_line = new_fm[/^title:.*$/]
     if title_line && title_line != title_line.unicode_normalize(:nfc)
       new_fm = new_fm.sub(title_line, title_line.unicode_normalize(:nfc))
       changes << "タイトルNFC正規化"
     end
 
-    # 4. Medium記事は常にauto_taggerにかける（Mediumのタグはルール未準拠）
+    # 5. Medium記事は常にauto_taggerにかける（Mediumのタグはルール未準拠）
     @needs_tag << path
 
     if changes.any?
@@ -199,6 +207,24 @@ class PostProcessor
     end
   rescue => e
     $stderr.puts "ERROR #{path}: #{e.message}"
+  end
+
+  # 最上位の見出しが ## になるよう、相対的な階層を保って繰り上げる。コードブロック内は対象外
+  def normalize_headings(body)
+    in_code = false
+    lines = body.lines
+    headings = lines.each_index.select do |i|
+      if lines[i].lstrip.start_with?('```')
+        in_code = !in_code
+        next false
+      end
+      !in_code && lines[i].match?(/\A\#{1,6}\s/)
+    end
+    shift = (headings.map { |i| lines[i][/\A#+/].size }.min || 2) - 2
+    return body if shift <= 0
+
+    headings.each { |i| lines[i] = lines[i][shift..] }
+    lines.join
   end
 
   # MediumのH3とfrontmatterのtitleは同じ文字列でも表現が揺れる（NFD/NFC、通常スペース/NBSP）
