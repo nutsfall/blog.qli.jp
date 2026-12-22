@@ -18,5 +18,4 @@ MacのメッセージングソフトウェアにAdiumというのがあるので
 
 論理的には、プロプライエタリな（そしてクローズドな）ものよりも、オープンなものの方が安心だろうというオープンソース理論ですが、もしチャットを誰にも見られたくないというのであれば、納得できる理論です。これに付け加えるとすれば、SkypeはP2Pかつ暗号化という点でより安全なものだとも言えるかもしれません。
 
-リンク:[  
-Microsoft censors your messages : Adium — Blog](http://www.adiumx.com/blog/2007/08/microsoft-censors-your-messages.php "Adium - Blog").
+リンク:{{< deadlink "http://www.adiumx.com/blog/2007/08/microsoft-censors-your-messages.php" >}}Microsoft censors your messages : Adium — Blog{{< /deadlink >}}.

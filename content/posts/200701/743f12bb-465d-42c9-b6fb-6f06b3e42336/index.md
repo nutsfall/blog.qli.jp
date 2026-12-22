@@ -12,7 +12,7 @@ Windows版では、Skypeのステータスに聴いている音楽を表示さ�
 
 > Last.fmのソフトウェアがバージョン1.1.0.0になりました. その中のオプションで, Skypeのステータスメッセージに簡単に曲情報を送れるようになったようです.
 
-これがMac版で出来ないっぽい。Skype側の問題なのかLast.fm側の問題なのか。もっともLast.fm1.1は[日本語の処理で問題があったのでバージョンダウン](http://blog.qli.jp/2007/01/lastfm_software_a314.html)してしまいましたけど。
+これがMac版で出来ないっぽい。Skype側の問題なのかLast.fm側の問題なのか。もっともLast.fm1.1は[日本語の処理で問題があったのでバージョンダウン]({{< ref "posts/200701/fdd1281b-30a8-4cd3-a90b-8c6783eb26df" >}})してしまいましたけど。
 
 ステータスメッセージってなんとなく困るので（笑）、聴いている音楽を付ける場所にしたいなぁと思っていたら、こんなのを見つけました。
 
@@ -30,7 +30,7 @@ Windows版では、Skypeのステータスに聴いている音楽を表示さ�
 2.  [Last.fm](http://Last.fm/)
 3.  [mixi station](http://mixi.jp/)
 4.  [iLike.com Sidebar](http://ilike.com/)
-5.  [Playlog](http://playlog.jp/)(otolog)
+5.  {{< deadlink "http://playlog.jp/" >}}Playlog{{< /deadlink >}}(otolog)
 6.  Sing that iTune!
 7.  Amazon Album Art
 

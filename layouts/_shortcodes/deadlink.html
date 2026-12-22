@@ -1,0 +1,8 @@
+{{- /* リンク切れ・別サイト化したリンクの跡。元のURLは記事のソースにだけ残し、HTMLには出さない（ADR-0022） */ -}}
+{{- $url := .Get 0 -}}
+{{- if not $url }}{{ errorf "deadlink: 元のURLがない: %s" .Position }}{{ end -}}
+{{- $text := .Inner -}}
+<span class="dead-link" title="リンク切れ">
+{{- if findRE `^https?://` $text }}{{ $text | htmlEscape | safeHTML }}{{ else }}{{ $text | .Page.RenderString }}{{ end -}}
+</span>
+{{- /**/ -}}

@@ -4,7 +4,7 @@ date: "2010-10-01T20:26:31.000Z"
 tags: ["music", "iphone-app", "last-fm"]
 slug: "6db9c35b-ab66-4314-a4a8-53f34876c9c6"
 ---
-実はよく知らなかったのですが、[groove](http://www.zikeragroove.com/) という iPhoneアプリがありまして。簡単に書けばプレイリストを自動的に作って再生してくれるアプリです。
+実はよく知らなかったのですが、{{< deadlink "http://www.zikeragroove.com/" >}}groove{{< /deadlink >}} という iPhoneアプリがありまして。簡単に書けばプレイリストを自動的に作って再生してくれるアプリです。
 
 試しにちょっと使ってみたわけですよ。いろんなプレイリストが作れるのですが、今回はスピッツを選んで、スピッツをベースにしたGroove mixを作成。Groove mixというのは、ジーニアスmixみたいなものです。で、再生されたのが下の曲･･･。
 

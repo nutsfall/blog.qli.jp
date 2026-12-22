@@ -16,6 +16,6 @@ WWDCでもさっそく披露されるらしく、（英語版ですが）製品�
 
 ちなみに、ムービー上で出てくるErrand(s)という単語は”用事”という意味だそうです。外出時にちょっとすましてしまうようなタスクでいい用語が思いつかなかったので、早速これを使ってみます。
 
-[OmniFocus in SF, WWDC | 43 Folders](http://www.43folders.com/2007/06/06/omnifocus-wwdc-bribe/)
+{{< deadlink "http://www.43folders.com/2007/06/06/omnifocus-wwdc-bribe/" >}}OmniFocus in SF, WWDC | 43 Folders{{< /deadlink >}}
 
 > Second, I heartily second Linda’s suggestion that you email (omnifocus-wwdc at omnigroup dot com) if you’re interested in doing an informal OF meet-up at WWDC

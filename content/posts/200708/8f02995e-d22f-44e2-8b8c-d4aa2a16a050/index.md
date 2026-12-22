@@ -11,6 +11,6 @@ Last.fmのSubscriberになると、beta機能を試したりできるのです�
 
 個人的な要望としては、モバイルのログインを簡素化してくれれば言うことないのですが、海外の端末には端末IDというものはないのですかね？
 
-[Remember The Milk 日本版 公式ブログ » Proアカウントのご紹介](http://blog.rememberthemilk.jp/2007/08/20/48/)
+{{< deadlink "http://blog.rememberthemilk.jp/2007/08/20/48/" >}}Remember The Milk 日本版 公式ブログ » Proアカウントのご紹介{{< /deadlink >}}
 
 > Proアカウントは年間たったの25ドルです。 それは、私達がRTMを革新して、改良し続けるのを可能にし、とどまるところを知らないサーバコストに関して私達を助けることに加え、以下の特典を得ることができます。

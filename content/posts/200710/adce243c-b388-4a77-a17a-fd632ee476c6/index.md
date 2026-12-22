@@ -8,4 +8,4 @@ Mac Rumorsによると、今月末Leopardがリリースされた後、11月の�
 
 > Leopard is rumored to be launched on October 26th, and the rumor site expects the new MacBooks to be in the hands of consumers “by the first half of November, if not sooner.” [From [Mac Rumors: New MacBooks by November?](http://www.macrumors.com/2007/10/09/new-macbooks-by-november/)]
 
-また最後に、このブログでもお伝えした、[アルミニウムmacbook](http://blog.qli.jp/2007/09/macbook_5808.html)は正しくなかったようだとのコメントもみられます。
+また最後に、このブログでもお伝えした、[アルミニウムmacbook]({{< ref "posts/200709/f04b4289-2ee1-4f25-9063-7c5928a925ad" >}})は正しくなかったようだとのコメントもみられます。

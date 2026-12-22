@@ -111,3 +111,10 @@ body {
 :root[data-theme="dark"] .post-description {
     color: var(--post-description-color);
 }
+
+/* リンク切れの跡（deadlink ショートコード） */
+.dead-link {
+    text-decoration: underline dotted 2px;
+    text-decoration-color: var(--secondary);
+    text-underline-offset: 0.3rem;
+}

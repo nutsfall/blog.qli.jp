@@ -69,5 +69,6 @@
 | [0019](0019-no-automatic-duplicate-deletion.md) | 重複記事の自動削除スクリプトを廃止し、一覧を作って人が判断して消す | 採用 |
 | [0020](0020-per-post-import-lint.md) | インポート後処理の完了確認は content_lint.zsh の記事単位モードで行う | 採用 |
 | [0021](0021-title-nfc-normalization.md) | Mediumから来た記事タイトルはNFCに正規化する | 採用 |
+| [0022](0022-dead-link-trace.md) | 別サイト化したリンクは外し、リンクだった跡（点線の下線）だけ残す | 採用 |
 | [0023](0023-stray-bold-markers.md) | 太字にならない ** は記号を外に出して直し、記事単位のlintで検出する | 採用 |
 | [0024](0024-bold-lines-to-headings.md) | 見出しの役割をしている太字の行は見出しにする | 採用 |

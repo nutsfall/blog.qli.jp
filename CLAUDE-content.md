@@ -56,6 +56,10 @@ Available image shortcodes (from PaperMod):
 - `{{< figure src="..." caption="..." align="center" >}}`
 - `{{< inTextImg url="..." height="20" >}}` — for small inline icons
 
+## Dead links
+
+リンク切れや別サイト化したリンクは、`{{< deadlink "元のURL" >}}テキスト{{< /deadlink >}}` で跡だけ残す（ADR-0022）。まとめて直すときは `scripts/link_fixer.rb` を使う。
+
 ## Tags
 
 All posts have a `tags:` field in frontmatter. タグ規約の正本は `scripts/auto_tagger.rb` の `TAG_RULES`（`--extract` の出力に含まれる）。規約の内容と経緯は [ADR-0007](docs/adr/0007-tag-rules.md)。

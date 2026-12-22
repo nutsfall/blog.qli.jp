@@ -22,5 +22,5 @@ wassr自体はこれまでわりとマイナーな感じで、和製マイクロ
 *   [feecle](http://hiro.feecle.jp)
 *   [haru.fm](http://hiro.myday.fm/)
 *   [wassr](http://wassr.jp/user/hiro)
-*   [もごもご](http://mogo2.jp/834)
+*   {{< deadlink "http://mogo2.jp/834" >}}もごもご{{< /deadlink >}}
 *   [timelog](http://hiroqli.timelog.jp/)

@@ -8,10 +8,10 @@ slug: "0943c560-af85-4f68-8ce7-5306397f7630"
 
 Twitterはあくまでひとつのサービスで、Twitterのようなサービスを総称してマイクロブログサービスというのですが、日本では特にマスコミを中心にミニブログという別名を与えられたりしていて、あまり普及していない気がします。
 
-そのマイクロブログサービスをクラウド的にやってしまおうというのが、[StatusNet](http://status.net/) です。Twitter互換APIを備えたオープンソースマイクロブロギングプラットフォームとして、 Laconi.ca という名前で開発されていたものがベースです。
+そのマイクロブログサービスをクラウド的にやってしまおうというのが、{{< deadlink "http://status.net/" >}}StatusNet{{< /deadlink >}} です。Twitter互換APIを備えたオープンソースマイクロブロギングプラットフォームとして、 Laconi.ca という名前で開発されていたものがベースです。
 
 StatusNetは２つのタイプがあります。オープンソースのコードをダウンロードしてきて自分の管理しているサーバにインストールするもの、そして StatusNet というサービスに登録して使い始めるものです。ちょうど、Wordpressにおける、wordpress.org と wordpress.com と同じようなものと考えてもらえればいいと思います。
 
 ところで、マイクロブログとは、ショートテキストのブログ + 気になる人をフォローするブログリーダー的なもの、から構成されています。自分のホストにインストールして心配になるのは、フォローの仕組みかもしれません。ところが、セルフインストールされたもの、StatusNet上のアカウントを問わずStatusNetのプラットフォーム上で動くものは相互にフォローすることが可能です。そのために、リモートフォローという概念を作り出しました。
 
-実は、StatusNet を作る過程で彼らは [Ostatus](http://ostatus.org/) と呼ばれる仕様群をとりまとめています( via [Understanding Ostatus on StatusNet](http://status.net/2010/03/07/understanding-ostatus) )。Twitter準拠のマイクロブロギングサービスを作るという彼らの挑戦は、すでにWEBサイト（とクライアントアプリケーション）同士が有機的につながるためのプラットフォームづくりに変化していっている気がします。
+実は、StatusNet を作る過程で彼らは {{< deadlink "http://ostatus.org/" >}}Ostatus{{< /deadlink >}} と呼ばれる仕様群をとりまとめています( via {{< deadlink "http://status.net/2010/03/07/understanding-ostatus" >}}Understanding Ostatus on StatusNet{{< /deadlink >}} )。Twitter準拠のマイクロブロギングサービスを作るという彼らの挑戦は、すでにWEBサイト（とクライアントアプリケーション）同士が有機的につながるためのプラットフォームづくりに変化していっている気がします。
