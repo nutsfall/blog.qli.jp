@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# 記事本文のリンクを、指定した一覧に従って直す（ADR-0022, ADR-0023）。
+# 記事本文のリンクを、指定した一覧に従って直す（ADR-0022, ADR-0025）。
 #
 #   to も ref もなし: リンクだった跡だけ残す → {{< deadlink "URL" >}}テキスト{{< /deadlink >}}
 #   to あり:          別のURL（Wayback Machineの保存版など）に繋ぐ → [テキスト](to)

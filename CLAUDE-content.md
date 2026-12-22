@@ -58,7 +58,7 @@ Available image shortcodes (from PaperMod):
 
 ## Dead links
 
-リンク切れは、Wayback Machineに当時の内容の保存版があればそこへ繋ぐ（ADR-0023）。保存版がないものや別サイト化したリンクは、`{{< deadlink "元のURL" >}}テキスト{{< /deadlink >}}` で跡だけ残す（ADR-0022）。まとめて直すときは `scripts/link_fixer.rb` を使う。
+リンク切れは、Wayback Machineに当時の内容の保存版があればそこへ繋ぐ（ADR-0025）。保存版がないものや別サイト化したリンクは、`{{< deadlink "元のURL" >}}テキスト{{< /deadlink >}}` で跡だけ残す（ADR-0022）。まとめて直すときは `scripts/link_fixer.rb` を使う。
 
 ## Tags
 
