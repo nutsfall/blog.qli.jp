@@ -18,7 +18,7 @@ GTDのタスク管理ツールでThingsという名前で、ログインして�
 
 > タスク管理ソフト、英語ではProductivityというカテゴリだったりしますが、これまで、CheckPad、Remember the Milk、OmniFocusと試してきました。ここにきてまた新しいソフトウェアにたどり着きました。それがThingsです。
 
-> [From [きゅーり.jp: Things :: GTDに忠実なタスク管理ソフト](http://blog.qli.jp/2008/05/things-gtd-b0b5.html)]
+> [From [きゅーり.jp: Things :: GTDに忠実なタスク管理ソフト]({{< ref "posts/200805/349bfc58-18e7-49e8-9d12-17164d04b5de" >}})]
 
 そうです。Thingsです。この記事で書いていた
 

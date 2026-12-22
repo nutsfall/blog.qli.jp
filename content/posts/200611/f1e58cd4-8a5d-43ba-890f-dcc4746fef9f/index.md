@@ -7,7 +7,7 @@ slug: "f1e58cd4-8a5d-43ba-890f-dcc4746fef9f"
 
 このブログでも meebo me を一時期張っていたので知っている方もいるかもしれませんが、IM 統合 WEB サービスである meebo が大幅なリニューアルを行っています。このブログの前身のブログで紹介したことがあります。
 
-リンク: [:: 光の射す方、そしてその先へ  ::](http://blog.qli.jp/2006/03/meebo.html ":: 光の射す方、そしてその先へ ::").
+リンク: {{< deadlink "http://blog.qli.jp/2006/03/meebo.html" >}}:: 光の射す方、そしてその先へ  ::{{< /deadlink >}}.
 
 > いわゆる WEB ベースで普通の IM 用ネットワークにログインできる優れもの。対応しているのは、MSN, Yahoo, AIM, Jabber or Gtalk。もちろん、Yahoo は yahoo.co.jp ではなくて、yahoo.com のネットワーク（だと思う）
 

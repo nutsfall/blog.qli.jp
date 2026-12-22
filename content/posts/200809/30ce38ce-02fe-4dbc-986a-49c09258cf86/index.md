@@ -14,7 +14,7 @@ WebKitは”Safariなどの”と紹介されることが多いけど、Android�
 
 > ブラウザがJavaScriptの動作を高速にしても、ネイティブアプリの柔軟さには勝てない気すらする。WEBアプリはMozilla Prismのような試みがもっと出てこないとつらいかもしれない。
 
-> [From [きゅーり.jp: やっぱりアプリが一番大事](http://blog.qli.jp/2008/09/post-9935.html)]
+> [From [きゅーり.jp: やっぱりアプリが一番大事]({{< ref "posts/200809/75e53a84-0ce8-4531-b896-45c20786fa8f" >}})]
 
 Google ChromeはまさにMozilla Prismを彷彿とさせる機能が搭載されていた。そして、Googleのアプリケーションをこの機能を使って表示させるとぴったりとフィットする。
 

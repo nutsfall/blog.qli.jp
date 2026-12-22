@@ -10,7 +10,7 @@ slug: "33e23610-9413-40e7-b46c-0c7ddfd897b8"
 
 > [From [TechCrunch Japanese アーカイブ » 開発者たちを救え！IE6の使用を中止せよ](http://jp.techcrunch.com/archives/save-the-developers-stop-using-internet-explorer-6/)]
 
-実際には[http://www.savethedevelopers.org/](http://www.savethedevelopers.org/ "http://www.savethedevelopers.org/") で行われていますが、IE6という特殊性の強いブラウザのシェアが高いおかげで、WEBサイト作成に割の合わない多くの労力とコストがかかっているのは確かです。
+実際には{{< deadlink "http://www.savethedevelopers.org/" >}}http://www.savethedevelopers.org/{{< /deadlink >}} で行われていますが、IE6という特殊性の強いブラウザのシェアが高いおかげで、WEBサイト作成に割の合わない多くの労力とコストがかかっているのは確かです。
 
 自分がどんなブラウザを使っているのか分からないWindowsユーザの方はとりあえずMicrosoft Updateを実行しましょう。もしWindows 2000以前の恐ろしく古い環境を使っている方はそのPCを破棄してでもWindows XP以上を手に入れましょう。新しいFirefox3でさえWindows9xはサポートしていません。
 

@@ -4,7 +4,7 @@ date: "2013-06-22T10:39:19.000Z"
 tags: ["eye-fi", "photography"]
 slug: "dee39557-a68a-4e1c-ba3b-dd3cf68885b2"
 ---
-Eye-Fi Mobiというのが先日発売されました。これまで、ユーザーからのフィードバックからなのか、徐々にダイレクトモードを試行していたEye-Fiが、思い切ってダイレクトモードに完全に舵を切った製品です。これにより、Eye-Fiカードのラインナップは、Eye-Fi Mobi(8GB/16GB)とEye-Fi Pro X2(16GB)の３つに整理されました（[比較表](http://www.eye.fi/jp/products))。
+Eye-Fi Mobiというのが先日発売されました。これまで、ユーザーからのフィードバックからなのか、徐々にダイレクトモードを試行していたEye-Fiが、思い切ってダイレクトモードに完全に舵を切った製品です。これにより、Eye-Fiカードのラインナップは、Eye-Fi Mobi(8GB/16GB)とEye-Fi Pro X2(16GB)の３つに整理されました（{{< deadlink "http://www.eye.fi/jp/products" >}}比較表{{< /deadlink >}})。
 
 自分も長いことEye-Fi Pro X2を使ってきていますが、すでにダイレクトモードのみの使い方をしています。理由はこれが一番簡単で一番わかりやすいからです。カメラで取った写真をEye-FiのダイレクトモードでiPhoneのカメラロールにうつし、iPhoneから自由に写真を利用する形で使っています。最近はiOS/Androidでの写真サービスの競争が加熱していて、iCloud Photostreamを始めとして、facebookやGoogle+の自動アップロードなど、1枚の写真が様々なところに勝手にコピーされる仕組みが整っています。
 

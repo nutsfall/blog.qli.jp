@@ -18,4 +18,4 @@ iアプリ版は出ていたんですが、早速Ezweb版(というかEzアプ�
 追記：  
 Windows Messenger for mac も6.0にバージョンアップしたようです。intel macに対応とか。ダウンロードは[こちら](http://www.microsoft.com/japan/mac/messenger/default.mspx)から。(via [internet watch](http://internet.watch.impress.co.jp/cda/news/2006/09/28/13441.html) )
 
-最近、skypeをメインにしてて、[adium](http://www.adiumx.com/)すら立ち上げていない状態ですが、日本でのメジャーメッセンジャーってやっぱMSN Windows Liveなんですかね？
+最近、skypeをメインにしてて、{{< deadlink "http://www.adiumx.com/" >}}adium{{< /deadlink >}}すら立ち上げていない状態ですが、日本でのメジャーメッセンジャーってやっぱMSN Windows Liveなんですかね？

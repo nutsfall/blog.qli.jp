@@ -14,7 +14,7 @@ Twitter as a Service という言葉があります。ユーザ管理をOAuthに
 
 Twitterへの一極集中はこれらの”クラウド”とは違う方向に進んでいるように思えるのです。μブログの世界でも、自分でホスティングできる形の物が増えてきました：
 
-*   [Status.net](http://status.net/) (旧 laconi.ca ) : TwitterとのAPI互換。[chuitter](http://chuitter.jp/)でも採用。ショウケース的な存在として [identi.ca](http://identi.ca/) がある。Written by PHP。
+*   {{< deadlink "http://status.net/" >}}Status.net{{< /deadlink >}} (旧 laconi.ca ) : TwitterとのAPI互換。[chuitter](http://chuitter.jp/)でも採用。ショウケース的な存在として [identi.ca](http://identi.ca/) がある。Written by PHP。
 *   [jaiku engine](http://code.google.com/p/jaikuengine/) : Google App Engine用μブログプラットフォームエンジン。 written by python。
 *   [Typepad Motion](http://www.typepad.com/go/motion/) : Pownceの技術を利用したμブログプラットフォームエンジン。written by python。
 

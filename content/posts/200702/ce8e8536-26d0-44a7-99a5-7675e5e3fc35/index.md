@@ -7,7 +7,7 @@ slug: "ce8e8536-26d0-44a7-99a5-7675e5e3fc35"
 
 GTD 関連のブログである 43 Folders にて、オンラインツール “skikkit”が紹介されていたので使ってみました。
 
-[Stikkit: Magic words, functional emails, and a handy cheat sheet | 43 Folders](http://www.43folders.com/2007/02/07/stikkit-introduction/):
+{{< deadlink "http://www.43folders.com/2007/02/07/stikkit-introduction/" >}}Stikkit: Magic words, functional emails, and a handy cheat sheet | 43 Folders{{< /deadlink >}}:
 
 > As promised, I wanted to start sharing some of the reasons I’ve been digging Stikkit, so I thought I’d begin at the beginning: Stikkit’s use of “magic words” to do stuff based on your typing natural (albeit geeky) language into a blank note. There’s a lot more to Stikkit than magic words, but this is a great place to start. (And, yeah, future posts will be more about how to implement stuff with Stikkit, but it’s worthwhile to start with the mechanics.)
 
