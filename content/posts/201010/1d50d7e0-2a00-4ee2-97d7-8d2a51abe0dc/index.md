@@ -8,7 +8,7 @@ slug: "1d50d7e0-2a00-4ee2-97d7-8d2a51abe0dc"
 
 今回触れられたのは全部で4つ。iLife ‘11、FaceTime for Mac、Mac OS X 10.7 Lion、そしてMacBook Airです。
 
-**iLife ‘11**
+## iLife ‘11
 
 iLifeは順当なアップデートと言えるんじゃないんでしょうか。今回プレゼンされたのは、共有した履歴が見れるようになったiPhoto、直感的な操作はそのままにエフェクトが増えたiMovie、そして、個人レッスンに重きをおいたGarage bandでした。
 
@@ -20,7 +20,7 @@ iWebやiDVDは今回はまったくフォーカスされていませんでした
 
 iLifeとともにアップデートされてきたiWorkは今回アップデートはありませんでした。
 
-**FaceTime for Mac**
+## FaceTime for Mac
 
 本当にそのまま。iPhoneのFaceTimeをMacに移植しただけ。というのが、最初の感想でした。ベータ版として本日より無料で公開されています。ただ、アドレス帳と連携している部分、通話履歴の部分だったりなど、UIはiPhoneのものをそのまま使いながらも、動画さえ無視すれば、iPhoneとVoIPで通話できるアプリに仕上がっています。アイコンがiChatと似ていること、それからFaceTimeそのものがApple IDとの連携が必要なことなどから、正式版になった場合はiChatの一部に含まれるのかなと推測しています。
 
@@ -28,7 +28,7 @@ MacどおしだとiChatを使うことで、同じようなことができまし
 
 [macOS - macOSとは？](http://www.apple.com/jp/mac/facetime/)
 
-**Mac OS X 10.7 Lion**
+## Mac OS X 10.7 Lion
 
 アプリケーション販売プラットフォーム Mac App Store、iOSのホーム画面をOS Xの世界に持ってきた Lanch Pad、これまでOS Xにあった、expose、Spaces、Dashboardなどをひとつにまとめて再定義し直したMission controlなど、ユーザ体験という意味でiOSに近づけつつ、かつ使いやすくしていく試みが発表されました。
 
@@ -36,7 +36,7 @@ MacどおしだとiChatを使うことで、同じようなことができまし
 
 [macOS](http://www.apple.com/jp/macosx/lion/)
 
-**MacBook Air(Late 2010)**
+## MacBook Air(Late 2010)
 
 お得意の”One more thing”で出てきたのが、ここしばらくAppleファンの話題の種になっていたMacBook Airでした。ちょうどiPhone 3GSがiPhone4になって、角ばったデザインになったように、新しいMacBook Airも角ばったデザインになり、その結果USBコネクタが２つに増えました。課題であったバッテリ持続時間の問題にも対応。小さめの11.6インチモデルですら、1kgの大台を切ることはできませんでしたが、約1.5年ぶりのアップデートで、メモリや内蔵ディスクの容量も大型化され、より使いやすいモデルになった（かつ、安くなった）という印象です。
 
@@ -44,7 +44,7 @@ MacどおしだとiChatを使うことで、同じようなことができまし
 
 カスタマイズ付きですでに注文済みですので、届き次第また記事を書きたいと思います。
 
-**総括**
+## 総括
 
 今回の発表は”Back to the Mac”のタイトルのとおり、久しぶりにMac一色のイベントになりました。もはや幻のモデルになりつつあるiPhone4 Whiteなどの話も一切触れられませんでした。また、それぞれのデモをJobs以外の方がそれぞれ行ったというのも印象的でした。
 

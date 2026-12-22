@@ -43,6 +43,36 @@ if [[ "$1" == "--post" ]]; then
     grep -q 'medium\.com/_/stat' <<<"$body" && problems+=("Medium計測ピクセルが残っている")
     grep -qF '![]()' <<<"$body" && problems+=("空画像 ![]()")
 
+    # 太字にならず記号のまま表示される **（ADR-0023）。CommonMarkの規則で開き・閉じを判定し、対にならないものを出す
+    stray=(${(f)"$(perl -CSD -e '
+      local $/; my $t = <>;
+      $t =~ s/^(`{3,}|~{3,}).*?^\1[^\n]*$//msg;
+      $t =~ s/(`+)[^`].*?\1//sg;
+      for my $para (split /\n[ \t]*\n|\n(?=[ \t]*(?:[-*+]|\d+\.)[ \t])/, $t) {
+        my (@open, @bad);
+        while ($para =~ /\\\*\\\*|\\.|(?<!\*)\*\*(?!\*)/sg) {
+          my ($s, $e, $tok) = ($-[0], $+[0], $&);
+          if ($tok eq "\\*\\*") { push @bad, $s; next }
+          next if $tok ne "**";
+          my $b = $s ? substr($para, $s - 1, 1) : " ";
+          my $a = $e < length $para ? substr($para, $e, 1) : " ";
+          my ($bs, $as) = map { /\s/ ? 1 : 0 } $b, $a;
+          my ($bp, $ap) = map { /[\p{P}\p{S}]/ ? 1 : 0 } $b, $a;
+          my $can_open  = !$as && (!$ap || $bs || $bp);
+          my $can_close = !$bs && (!$bp || $as || $ap);
+          if    ($can_close && @open) { pop @open }
+          elsif ($can_open)           { push @open, $s }
+          else                        { push @bad, $s }
+        }
+        for my $s (sort { $a <=> $b } @open, @bad) {
+          my $x = substr($para, $s, 30); $x =~ s/\s+/ /g; print "$x\n";
+        }
+      }
+    ' <<<"$body")"})
+    for x in ${stray:#}; do
+      problems+=("太字にならない **: $x")
+    done
+
     # ローカル画像（本文・figure・cover）の実ファイル
     refs=(${(f)"$(
       { grep -oE '!\[[^]]*\]\([^)]+\)' <<<"$body" | sed -E 's/.*\(([^)]*)\).*/\1/'

@@ -10,11 +10,11 @@ HomePodが発表から2年経過して日本で登場するということで、
 
 ## まずは用語をおさらい
 
-**iTunes音楽ライブラリ**
+### iTunes音楽ライブラリ
 
 以前はiTunesに音楽をリッピングしていました。その時の音楽ファイルの置き場所が iTunes音楽ライブラリです。iTunesを介して、USB接続されたiPodと同期してiPodで音楽を聴いていました。このライブラリはMacの中にあるので、Macと接続して同期する必要があります。
 
-**iCloudミュージックライブラリ**
+### iCloudミュージックライブラリ
 
 iCloudミュージックライブラリは、iTunes音楽ライブラリのクラウド版です。クラウドにあるので、iPhone、iPad、Macなどでライブラリの同期をとることができます。Apple TVやHomePodから直接ライブラリにアクセスしたい場合は必須です。（AirPlayで音楽を聴く場合は不要です)
 
@@ -22,7 +22,7 @@ iCloudミュージックライブラリはApple MusicかiTunes Matchに加入す
 
 [Apple Music で iCloud ミュージックライブラリを有効にする](https://support.apple.com/ja-jp/HT204926)
 
-**Apple Music**
+### Apple Music
 
 Apple Musicは、購読型でApple Musicライブラリにフルアクセスできるサービスです。そのまま聞くこともできますし、「追加」によって、iCloudミュージックライブラリに追加することもできます。Apple Musicは、全てライセンス管理されており、Apple Musicから解約すると、聞くことができなくなります。
 
@@ -30,11 +30,11 @@ Apple Musicは、購読型でApple Musicライブラリにフルアクセスで�
 
 なお、Apple Music加入時にCDを買ったりするなどして持っていた音楽のうち、Apple Musicライブラリに存在する音楽は、Apple MusicライブラリのものがiCloudミュージックライブラリに追加されます。つまり、Apple Musicを解約すると聞けなくなります。これを防ぐ方法はiTunes Matchに加入すること、もしくはファイルのバックアップを取っておくことです。
 
-**iTunes Store**
+### iTunes Store
 
 iTunes Storeは、音楽購入ストアです。料金を支払って購入することで、その音楽にフルアクセスすることができます。iTunes Storeで購入した曲は、iCloudミュージックライブラリに追加することができますし、iTunes音楽ライブラリに追加することもできます。また緩いDRMのため、別のデバイスに転送して聞くこともできます。
 
-**iTunes Match**
+### iTunes Match
 
 iTunes Matchは、iTunes音楽ライブラリとiCloudミュージックライブラリを繋ぐ課金系サービスです。自分で作った音楽や既に廃盤されてiTunes Store/Apple Musicに存在しない音楽をiCloudミュージックライブラリにアップロードすることができます。なお、iTunes Storeに存在する音楽はアップロードではなく、iTunes Storeで販売されている音楽がiCloudミュージックライブラリに追加されることになります。（リッピングした時のビットレートなどが引き継がれないことを意味します）
 

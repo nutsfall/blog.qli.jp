@@ -10,18 +10,18 @@ Inside Omnifocus に掲載された記事がとても示唆深かったので、
 
 [Getting Out of the Inbox - Inside OmniFocus](https://inside.omnifocus.com/daniel-steinberg)
 
-**The Discipline of In (Inboxのルール）**
+## The Discipline of In (Inboxのルール）
 
 *   タスクがあったら何でもとりあえず入れてしまう
 
-**Getting Things Out of In (Inboxを空にする)**
+## Getting Things Out of In (Inboxを空にする)
 
 *   Inboxに入れたタスクはすぐに取り出すようにする
 *   tagとdue date(期限)をすぐにセットする
 *   タスクの名前を書き換えて、アクションがわかりやすいようにする(例では動詞から始める、など)
 *   やらないものは”Pending”プロジェクトに、すぐできるものはその場でやってしまう
 
-**Do vs. Due**
+## Do vs. Due
 
 「今日」着手するタスクを明らかにするために、OmniFocus3以前は2つのやり方があった
 
@@ -33,7 +33,7 @@ OmniFocus3では”Today”タグを使う
 
 *   Forecast（予測）で表示させることもできる
 
-**Important vs. Urgent (重要か緊急か)**
+## Important vs. Urgent (重要か緊急か)
 
 上記のテクニックのおかげで、「重要」と「緊急」を分けることができるようになった。
 
