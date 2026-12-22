@@ -4,7 +4,7 @@ date: "2008-08-17T00:47:16.000Z"
 tags: ["film", "tokyo"]
 slug: "abc736f2-14e3-4cfd-b9a5-c07adfcfd0b6"
 ---
-映画「[TOKYO!](http://tokyo-movie.jp/)」を見てきました。
+映画「{{< deadlink "http://tokyo-movie.jp/" >}}TOKYO!{{< /deadlink >}}」を見てきました。
 
 日本先行予約の公開日の一回目を見てきました。この時間帯に見ると、必ず関係者っぽい集団がいますね（笑）
 

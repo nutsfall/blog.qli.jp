@@ -17,4 +17,4 @@ slug: "ae495380-9c43-4d67-bef5-0a54c003b62b"
 
 #Flock 0.7beta で投稿してみました。
 
-Blogged with [Flock](http://www.flock.com "Flock")
+Blogged with {{< deadlink "http://www.flock.com" >}}Flock{{< /deadlink >}}

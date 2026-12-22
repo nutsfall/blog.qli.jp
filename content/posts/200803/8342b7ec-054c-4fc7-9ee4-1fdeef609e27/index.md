@@ -4,9 +4,9 @@ date: "2008-03-15T12:17:59.000Z"
 tags: ["friendfeed", "sxsw", "social-media"]
 slug: "8342b7ec-054c-4fc7-9ee4-1fdeef609e27"
 ---
-今年のSxSWが無事終わったそうで。去年のSxSWではtwitterが大注目を浴び、[それをきっかけとして僕もtwitterを始めた](http://blog.qli.jp/2008/02/twitter-7ef3.html)わけですが、今年のSxSWではFriendfeedが注目を浴びたそうで、次のtwitterになりえるかという議論が盛んに行われているようです。
+今年のSxSWが無事終わったそうで。去年のSxSWではtwitterが大注目を浴び、[それをきっかけとして僕もtwitterを始めた]({{< ref "posts/200802/d886451d-f51f-4ad9-a8de-65e02a36b6b6" >}})わけですが、今年のSxSWではFriendfeedが注目を浴びたそうで、次のtwitterになりえるかという議論が盛んに行われているようです。
 
-[以前紹介したように](http://blog.qli.jp/2008/03/friendfeed-78ff.html)この分野にはFriendfeed以外にも、secondbrainやPlaxo Pulseなどのサービスが乱立していて、なぜFriendfeedなのかという疑問は出てきますが、それはきっとこのサービスがGoogleぽいシンプルさを持っているからではないかと思います。Plaxo Pulseなんて1，2年も前からこういうことを始めているのですが、Plaxoの本流はアドレス帳の共有ということもあって、リアルとのつながりが深い分敬遠されているのかなと感じていました。
+[以前紹介したように]({{< ref "posts/200803/2e3e83ce-3718-41c9-a74a-f956f2611178" >}})この分野にはFriendfeed以外にも、secondbrainやPlaxo Pulseなどのサービスが乱立していて、なぜFriendfeedなのかという疑問は出てきますが、それはきっとこのサービスがGoogleぽいシンプルさを持っているからではないかと思います。Plaxo Pulseなんて1，2年も前からこういうことを始めているのですが、Plaxoの本流はアドレス帳の共有ということもあって、リアルとのつながりが深い分敬遠されているのかなと感じていました。
 
 脱線しますが、このアドレス帳の共有という流れも、Plaxoがサービス開始当時から貫いているメインストリームですが、yahooが同種のサービスを始めて見たり、Googleも始めるのではないかともいわれていたりしているので、今後の流行になるんでしょう。
 

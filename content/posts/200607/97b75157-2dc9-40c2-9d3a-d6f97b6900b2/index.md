@@ -7,7 +7,7 @@ slug: "97b75157-2dc9-40c2-9d3a-d6f97b6900b2"
 
 Windows の開発環境を書いておく。  
 基本的に、PHP やら perl やらはエディタがあれば十分なので、[MKEditor](http://www.mk-square.com/home/software/mkeditor/)を使用している。これを選んだ基準は色分けの柔軟さと機能の豊富さ。こいつが持っている Grep 機能は意外と使うことが多い。本当は PHP だと専用エディタとかもあるんだけど、それほど使えていない + 高機能なものはいらない。  
-Java のときは[Eclipse](http://eclipsewiki.net/eclipse/ "EclipseWiki")を使用している。本当はこいつにプラグイン入れて PHP 開発できるようにした方が便利かもなとか思う。
+Java のときは{{< deadlink "http://eclipsewiki.net/eclipse/" >}}Eclipse{{< /deadlink >}}を使用している。本当はこいつにプラグイン入れて PHP 開発できるようにした方が便利かもなとか思う。
 
 簡単な修正には、[TeraPad](http://www5f.biglobe.ne.jp/%7Et-susumu/)を使うことが多い。メモ帳代わりに使っている常用テキストエディタなので。実は、昔の DOS 時代に[N88BASIC](http://ja.wikipedia.org/wiki/N88BASIC)をさわっていたせいか、黒背景に白地が落ち着く。
 

@@ -6,7 +6,7 @@ slug: "d7bc01e5-7f5a-4e12-9db4-59de5db16206"
 ---
 以前ご紹介していたVOXのクロスポスト記事による文字化けが解決したようです。
 
-[きゅーり.jp: Feed problem](http://blog.qli.jp/2007/02/feed_problem.html)
+[きゅーり.jp: Feed problem]({{< ref "posts/200702/96e6a45a-2607-463e-b342-78c0b94be7f2" >}})
 
 > どうやらVOXからのクロスポストが原因でFeedに文法エラーが発生していて、feedburner経由で配信されているfeedに文字化け(というか ? になるだけ)が発生しているようです。  
 > 問い合わせ中です。迅速に解決されることを期待します。

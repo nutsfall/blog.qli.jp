@@ -6,7 +6,7 @@ slug: "edbf8fb4-a2e0-4466-9fd1-33b13fa8a866"
 ---
 以前このブログでもお知らせしたmoo.comのskypeキャンペーンで応募したカードがやっと届きました。
 
-[きゅーり.jp: moo.comがskypeとキャンペーン!](http://blog.qli.jp/2006/10/moocomskype_a679.html)
+[きゅーり.jp: moo.comがskypeとキャンペーン!]({{< ref "posts/200610/00b84b15-26ea-48be-b0b0-f124752f25c4" >}})
 
 > Flickrとキャンペーンしていたのでこういうブログをごらんになっている方ならどこかで情報を仕入れているかと思いますが、名刺を作れるmoo.comがskypeとのキャンペーンを始めたそうです。
 

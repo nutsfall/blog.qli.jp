@@ -12,7 +12,7 @@ slug: "218f7607-76a9-4302-b4b7-b94ff086c86d"
 
 [Untitled | hiro.qli | Flickr](http://www.flickr.com/photos/beyondmywish/8319494581/)
 
-これは、[cookoo watch](http://www.cookoowatch.com) という今はやりのスマートウォッチの一つ。cookoo watchはkickstarterで出資を募っていて、やっと完成して手元に届きました。11月の予定が遅れまくってて年内の入手をあきらめかけていたところでした。
+これは、{{< deadlink "http://www.cookoowatch.com" >}}cookoo watch{{< /deadlink >}} という今はやりのスマートウォッチの一つ。cookoo watchはkickstarterで出資を募っていて、やっと完成して手元に届きました。11月の予定が遅れまくってて年内の入手をあきらめかけていたところでした。
 
 このcookoo watchとiPhoneをBluetoothで接続しておけば、iPhoneを鞄の中にしまっておいても、着信やメール、それからカレンダーに入っている予定が近いことを教えてくれます。スマートウォッチは多くの数が出ていますが、このcookoo watchの特徴は時計部分がアナログということ。電池はアナログ部分と、Bluetoothの連携部分が別になっているそうで、別に動いてくれます。
 

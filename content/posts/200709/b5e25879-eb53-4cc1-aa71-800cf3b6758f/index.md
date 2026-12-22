@@ -4,7 +4,7 @@ date: "2007-09-01T10:13:16.000Z"
 tags: ["bank-band", "ap-bank"]
 slug: "b5e25879-eb53-4cc1-aa71-800cf3b6758f"
 ---
-bank bandの2曲目「[はるまついぶき](http://www.apbank-ecoreso.jp/07/harumatsuibuki/index.html)」がリリースされました。
+bank bandの2曲目「{{< deadlink "http://www.apbank-ecoreso.jp/07/harumatsuibuki/index.html" >}}はるまついぶき{{< /deadlink >}}」がリリースされました。
 
 このリリースの背景には、台風で中止になったapbank fes’07の前夜祭、1日目、2日目のかげもあったりします。apbankとしてはそれなりの打撃はあったようなので。
 

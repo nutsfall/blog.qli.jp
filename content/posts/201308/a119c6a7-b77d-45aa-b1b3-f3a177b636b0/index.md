@@ -4,7 +4,7 @@ date: "2013-08-18T15:48:03.000Z"
 tags: ["gtd", "omnifocus", "task-management"]
 slug: "a119c6a7-b77d-45aa-b1b3-f3a177b636b0"
 ---
-このブログでずっと参照され続けている記事があります。[OmniFocus1の使い方](/2013/02/omnifocus1-manual.html)と[Things 2の使い方](/2013/01/things2-manual-201301.html)に関する記事です。  
+このブログでずっと参照され続けている記事があります。[OmniFocus1の使い方]({{< ref "posts/201302/c35b5187-feae-4b14-a1c4-2f1c4c1bfb57" >}})と[Things 2の使い方]({{< ref "posts/201301/af3fb208-10dd-4ed2-bc0a-f6f97fb73195" >}})に関する記事です。  
   
 ただ、この２つの記事では、多くの人が実装方法に迷ってしまうアレに関することに言及していません。そう、”Waiting for”(日本語訳:「連絡待ち」)の実装です。
 

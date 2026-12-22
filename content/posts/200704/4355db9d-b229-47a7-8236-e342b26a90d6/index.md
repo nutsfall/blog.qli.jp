@@ -4,7 +4,7 @@ date: "2007-04-06T08:13:16.000Z"
 tags: ["del.icio.us", "firefox"]
 slug: "4355db9d-b229-47a7-8236-e342b26a90d6"
 ---
-先日から[clipmarks](http://clipmarks.com/)を使い始めていて、clipmarksとde.icio.usの連携が秀逸なので、[Bluedot.us](http://bluedot.us/) から [del.icio.us](http://del.icio.us/)の出戻りを考えていましたが、今回のdel.icio.usのプラグインでほぼ決定的となりました。  
+先日から[clipmarks](http://clipmarks.com/)を使い始めていて、clipmarksとde.icio.usの連携が秀逸なので、{{< deadlink "http://bluedot.us/" >}}Bluedot.us{{< /deadlink >}} から [del.icio.us](http://del.icio.us/)の出戻りを考えていましたが、今回のdel.icio.usのプラグインでほぼ決定的となりました。  
   
 とはいえ、自分のデフォルトブックマークは Google ブックマークであり、[POOKMARK Airlines](http://pookmark.jp/)であるので、clipmarks & del.icio.us はソーシャルニュースとかWEBアーカイブ的な利用目的にしか使わないかもしれません。  
   

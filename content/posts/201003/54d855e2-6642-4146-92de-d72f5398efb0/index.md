@@ -4,7 +4,7 @@ date: "2010-03-24T09:23:59.000Z"
 tags: ["iphone", "email", "ios"]
 slug: "54d855e2-6642-4146-92de-d72f5398efb0"
 ---
-[MacRumors](http://www.macrumors.com/2010/03/23/iphone-os-to-gain-universal-inbox/)は[TUAW](http://www.tuaw.com/2010/03/23/jobs-on-a-roll-drops-three-more-emails-expect-universal-iphone/)からの報告として、iPhoneのメールアプリ(MobileMail.app)にユニバーサル受信トレイがくるのではないかと伝えています。
+[MacRumors](http://www.macrumors.com/2010/03/23/iphone-os-to-gain-universal-inbox/)は{{< deadlink "http://www.tuaw.com/2010/03/23/jobs-on-a-roll-drops-three-more-emails-expect-universal-iphone/" >}}TUAW{{< /deadlink >}}からの報告として、iPhoneのメールアプリ(MobileMail.app)にユニバーサル受信トレイがくるのではないかと伝えています。
 
 ユニバーサル受信トレイというのは、すべてのアカウントを横断して受信トレイが表示できる機能のことです。現在のiPhoneはこれがなく、アカウントごとに受信トレイを表示しなければなりません。もし実装されればメールが使いやすくなるでしょう。
 

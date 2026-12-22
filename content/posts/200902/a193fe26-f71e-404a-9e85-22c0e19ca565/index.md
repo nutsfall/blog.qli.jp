@@ -8,7 +8,7 @@ slug: "a193fe26-f71e-404a-9e85-22c0e19ca565"
 
 > 本日、２月２２日は自分がtwitterを使いだして１周年の記念日、twitter記念日です。
 
-> [From [きゅーり.jp: twitter 使って１周年！](http://blog.qli.jp/2008/02/twitter.html)]
+> [From [きゅーり.jp: twitter 使って１周年！]({{< ref "posts/200802/d886451d-f51f-4ad9-a8de-65e02a36b6b6" >}})]
 
 ということは、今日2009年2月22日はtwitter2周年記念日です。
 

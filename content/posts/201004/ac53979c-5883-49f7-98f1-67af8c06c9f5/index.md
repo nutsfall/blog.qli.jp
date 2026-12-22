@@ -5,7 +5,7 @@ tags: ["solanin", "japanese-film"]
 slug: "ac53979c-5883-49f7-98f1-67af8c06c9f5"
 ---
 “ソラニン”を見た。   
-[http://solanin-movie.jp/](http://solanin-movie.jp/)
+{{< deadlink "http://solanin-movie.jp/" >}}http://solanin-movie.jp/{{< /deadlink >}}
 
 映画が終わっても、しばらく誰一人として立とうとしなかったのが印象的。それだけ、最後は居心地のいい終わり方だった。
 

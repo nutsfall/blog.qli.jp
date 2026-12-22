@@ -7,7 +7,7 @@ slug: "8a00af4b-e0d2-4d71-a0e0-2092966c80f4"
 
 **ページタイトル:** Femo
 
-**URL:** [http://femo.jp/](http://femo.jp/)
+**URL:** {{< deadlink "http://femo.jp/" >}}http://femo.jp/{{< /deadlink >}}
 
 **サムネイル画像:**
 

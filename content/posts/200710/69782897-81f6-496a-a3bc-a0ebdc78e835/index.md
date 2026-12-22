@@ -6,7 +6,7 @@ slug: "69782897-81f6-496a-a3bc-a0ebdc78e835"
 ---
 Googleが地球クリーンアップウィークエンドという活動を開始しました。これは10月13/14日に世界規模で清掃活動をしようという試みで、どこを清掃するかをGoogle Mapを使って共有することで、世界規模の清掃活動を行おうとするものです。
 
-そして、そのあと15日は[blog Action day](http://blog.qli.jp/2007/08/blog_action_day_a9c5.html)です。環境を考えるweekendにしたいですね。
+そして、そのあと15日は[blog Action day]({{< ref "posts/200708/0d315433-ab8a-4953-a015-e8b6203775a6" >}})です。環境を考えるweekendにしたいですね。
 
 [地球クリーンアップ ウィークエンド](http://maps.google.com/help/maps/cleanup/)
 

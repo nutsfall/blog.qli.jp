@@ -12,4 +12,4 @@ slug: "d5a42eeb-f2ce-43c2-8437-feb9c3de7695"
 
 そういえば、GW明けくらいにXBOX360がアップデートされ、Windows Liveにログインするようになるとか。こうなると、１カ所のクライアントからしかログインできない今のWindows Liveの仕組みがユーザビリティの面でネックになってくる気がしますね。
 
-こうなると、[ティーザー広告](http://x-w.jp/)を始めたWindows Mobile 6 がちょっときになりますね。
+こうなると、{{< deadlink "http://x-w.jp/" >}}ティーザー広告{{< /deadlink >}}を始めたWindows Mobile 6 がちょっときになりますね。
