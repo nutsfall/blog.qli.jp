@@ -73,3 +73,4 @@
 | [0023](0023-stray-bold-markers.md) | 太字にならない ** は記号を外に出して直し、記事単位のlintで検出する | 採用 |
 | [0024](0024-bold-lines-to-headings.md) | 見出しの役割をしている太字の行は見出しにする | 採用 |
 | [0025](0025-dead-links-to-wayback.md) | リンク切れはWayback Machineの保存版に繋ぎ、保存版がなければ跡だけ残す | 採用 |
+| [0026](0026-heading-level-on-import.md) | 本文の見出しは ## から始め、取り込み時にスクリプトでそろえる | 採用 |

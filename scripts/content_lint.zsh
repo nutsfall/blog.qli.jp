@@ -38,6 +38,10 @@ if [[ "$1" == "--post" ]]; then
     ' "$f")
     [[ -n $dup ]] && problems+=("本文先頭にタイトルと同じ見出し: $dup")
 
+    # 本文の最上位の見出しは ##（ADR-0026）
+    top=$(awk '/^[ \t]*```/ {code=!code; next} !code && match($0, /^#+[ \t]/) && RLENGTH <= 7 {n=RLENGTH-1; if (!min || n<min) min=n} END {if (min) print min}' <<<"$body")
+    [[ -n $top && $top != 2 ]] && problems+=("最上位の見出しが ## でない: h$top")
+
     grep -qE '!\[[^]]*\]\(https?://|figure src="https?://' <<<"$body" && problems+=("リモート画像参照が残っている")
     grep -q 'cdn-images-1\.medium\.com' "$f" && problems+=("Medium画像URLが残っている")
     grep -q 'medium\.com/_/stat' <<<"$body" && problems+=("Medium計測ピクセルが残っている")
