@@ -4,7 +4,7 @@ date: "2007-06-18T11:21:29.000Z"
 tags: ["blogging", "english-learning"]
 slug: "bf796004-6598-45d5-81a6-3298ef5098d4"
 ---
-いきなりですが、[英語ブログ](http://9-li.blogspot.com/)を始めてみました。
+いきなりですが、{{< deadlink "http://9-li.blogspot.com/" >}}英語ブログ{{< /deadlink >}}を始めてみました。
 
 きっかけは梅田さんのブログのエントリー（以下参照）。
 

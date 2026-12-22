@@ -16,4 +16,4 @@ slug: "0dc0cd33-ee10-4c94-a5af-43f5789eac48"
 
 ただし、メールヘッダにはきちんとGmailサーバからメールリレーが始まったことが記載されるため、完全にGmailから分離されるわけではありません（当たり前ですが）
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090802175548/http://skitch.com/)!

@@ -4,7 +4,7 @@ date: "2007-08-18T00:31:46.000Z"
 tags: ["blog-action-day", "environment"]
 slug: "0d315433-ab8a-4953-a015-e8b6203775a6"
 ---
-お世話になっているブログであるLifehacking.jpにて[Blog Action Day](http://blogactionday.org/)が紹介されていました。これはブログで同じ日に一斉に同じテーマでブログを書くことによってブロゴスフィアの声がどこまで届くかを見届けようという企画です。
+お世話になっているブログであるLifehacking.jpにて[Blog Action Day](https://web.archive.org/web/20070820161442/http://blogactionday.org/)が紹介されていました。これはブログで同じ日に一斉に同じテーマでブログを書くことによってブロゴスフィアの声がどこまで届くかを見届けようという企画です。
 
 [世界を変えよう。Blog Action Day、2007年10月15日 | Lifehacking.jp](http://lifehacking.jp/2007/08/blog-action-day/)
 

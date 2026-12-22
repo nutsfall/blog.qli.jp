@@ -6,7 +6,7 @@ slug: "e231b2ac-7514-4c6d-9ecf-2059334d32c2"
 ---
 今日は、どことなくAppleコミュニティが暗かった気がします。
 
-> 私はこれまで常々、私がAppleのCEOとして職務と期待に応えられなくなるような日が来たときは、私からまず皆様にお伝えすると申してきました。残念ながら、その日が来ました。([from Steve jobs](http://www.apple.com/jp/pr/library/2011/08/24Letter-from-Steve-Jobs.html))
+> 私はこれまで常々、私がAppleのCEOとして職務と期待に応えられなくなるような日が来たときは、私からまず皆様にお伝えすると申してきました。残念ながら、その日が来ました。([from Steve jobs](https://web.archive.org/web/20110928020301/http://www.apple.com/jp/pr/library/2011/08/24Letter-from-Steve-Jobs.html))
 
 Steve JobsがApple CEOを辞任し、会長職になりました。そして、CEOの後任には Tim Cook が就任することになりました。
 

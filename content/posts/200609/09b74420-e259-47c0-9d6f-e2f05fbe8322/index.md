@@ -7,7 +7,7 @@ slug: "09b74420-e259-47c0-9d6f-e2f05fbe8322"
 
 **ページタイトル:** フォクすけ＊ブログ
 
-**URL:** [http://spreadfirefox.jp/foxkeh/](http://spreadfirefox.jp/foxkeh/)
+**URL:** [http://spreadfirefox.jp/foxkeh/](https://web.archive.org/web/20061108134049/http://spreadfirefox.jp/foxkeh/)
 
 **サムネイル画像:**
 

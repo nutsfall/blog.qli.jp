@@ -10,13 +10,13 @@ ntt docomoの広報も、この報道にいち早く反応し、
 
 > 現時点において、開示すべき決定した事実はございません。
 
-と[発表しました](http://www.nttdocomo.co.jp/info/notice/page/130906_00_m.html)。
+と[発表しました](https://web.archive.org/web/20130907080732/http://www.nttdocomo.co.jp/info/notice/page/130906_00_m.html)。
 
 同じような報道が2011年12月にあり、そのときは
 
 > 当社がアップル社と基本合意したという事実はございません。
 
-と[発表していること](http://www.nttdocomo.co.jp/info/notice/page/111201_00_m.html)を考えると、明らかに前進があったと受け取れます。
+と[発表していること](https://web.archive.org/web/20130908224742/http://www.nttdocomo.co.jp/info/notice/page/111201_00_m.html)を考えると、明らかに前進があったと受け取れます。
 
 Appleは、9月10日午前10時(現地時間; 日本時間9月11日午前2時)から ‘This Should Brighten Everyone’s Day’ と題したメディア向けイベントを行います。うわさでは、iPhone5S/iPhone5Cが発表され、発売スケジュールが発表されるとみられていますが、あくまでうわさであって、イベントでiPhoneを発表することはAppleも公には言っていませんし、もしドコモが発売を認めれば、暗に新しいiPhoneが出ることを認めることになります。
 

@@ -15,7 +15,7 @@ slug: "dc77e266-672b-4679-b7ad-ba7cff4133b6"
 
 > Background sync may have an impact on battery life on both your iPhone device and your tracker. If you notice your battery draining quickly on either device, you may want to disable background sync.
 
-> [fitbit help: Managing your tracker with the Fitbit app for iOS](https://help.fitbit.com/customer/portal/articles/1027415-managing-your-tracker-with-the-fitbit-app-for-ios)
+> {{< deadlink "https://help.fitbit.com/customer/portal/articles/1027415-managing-your-tracker-with-the-fitbit-app-for-ios" >}}fitbit help: Managing your tracker with the Fitbit app for iOS{{< /deadlink >}}
 
 fitbitアプリのbackground syncをオフにすることで、3時間くらいで 100% → 20%くらいまでバッテリーを消費するところを、16時間経過しても50%を切っていない状態になること、つまりバッテリーが持つことを確認しました。
 

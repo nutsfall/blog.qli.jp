@@ -26,7 +26,7 @@ DA-10からApple純正の3.5mmジャックに変えてみたのですが、音�
 
 素晴らしいなレビュー記事も見つけたので紹介します。
 
-[「TAGO STUDIO T3-01」レビュー。音が"視える"極上のナチュラルサウンドヘッドホン - ちゃらんぽらん鍋](https://daydreamtraveler.hatenablog.com/entry/2020/11/08/152853)
+[「TAGO STUDIO T3-01」レビュー。音が"視える"極上のナチュラルサウンドヘッドホン - ちゃらんぽらん鍋](https://web.archive.org/web/20210801174944/https://daydreamtraveler.hatenablog.com/entry/2020/11/08/152853)
 
 福山雅治もT3–01を使っていらっしゃるとのこと。これを知ったのも購入の動機になりました。
 

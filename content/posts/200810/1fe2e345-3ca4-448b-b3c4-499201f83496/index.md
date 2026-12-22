@@ -4,7 +4,7 @@ date: "2008-10-21T13:04:48.000Z"
 tags: ["brightkite", "iphone", "location"]
 slug: "1fe2e345-3ca4-448b-b3c4-499201f83496"
 ---
-[以前紹介した]({{< ref "posts/200807/732575f8-854c-42a6-8f04-75e3b203e7ca" >}})ロケーションベースサービスである [brightkite](http://brightkite.com/)。まだクローズドベータの状態が続いていますが、iPhone用のアプリがついにリリースされました。[こちらです。](http://phobos.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=294178808&mt=8)
+[以前紹介した]({{< ref "posts/200807/732575f8-854c-42a6-8f04-75e3b203e7ca" >}})ロケーションベースサービスである {{< deadlink "http://brightkite.com/" >}}brightkite{{< /deadlink >}}。まだクローズドベータの状態が続いていますが、iPhone用のアプリがついにリリースされました。{{< deadlink "http://phobos.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=294178808&mt=8" >}}こちらです。{{< /deadlink >}}
 
 もともとSMS(米国内のみ)やメール、そしてWEBから現在地を更新することができたのですが、結構面倒でついつい更新忘れていたりということが続いていたのです。TwitterやFriendfeedにも自分のは流しているので分かっている方もいらっしゃるかと思いますが、最近は全然更新してなかったんですよ。
 

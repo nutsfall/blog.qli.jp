@@ -14,7 +14,7 @@ Twitterがここ一年間の間に見せた使い方の変化はすさまじい�
 
 技術的には、どうやらiPhone OS 3.0 SDKにて制作されているようで、iPhone OS 3.0にも対応しているとのこと。
 
-Twitterrificには有料の[Twitterrific Premium](http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=284542696&mt=8)の他にも[フリー版](http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=284540316&mt=8)がありますよ。ぜひ一度試してみてはいかがでしょうか？
+Twitterrificには有料の[Twitterrific Premium](https://web.archive.org/web/20100224093326/http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=284542696&mt=8)の他にも[フリー版](https://web.archive.org/web/20100219082326/http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=284540316&mt=8)がありますよ。ぜひ一度試してみてはいかがでしょうか？
 
 p.s.
 

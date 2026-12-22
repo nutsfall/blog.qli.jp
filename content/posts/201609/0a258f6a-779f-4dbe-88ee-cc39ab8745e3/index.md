@@ -41,7 +41,7 @@ Apple Storeも今回は発売日のみ8時オープン。翌日から10時の定
 
 なお、Wide Color は Macでは Sierraからサポートすることになっています(米国時間9月21日リリース予定)。
 
-*   関連するWWDCの動画はこちら: [Working with Wide Color](https://developer.apple.com/videos/play/wwdc2016/712/)
+*   関連するWWDCの動画はこちら: [Working with Wide Color](https://web.archive.org/web/20190717003906/https://developer.apple.com/videos/play/wwdc2016/712)
 
 ### iOS10.0
 
@@ -53,7 +53,7 @@ Apple Storeも今回は発売日のみ8時オープン。翌日から10時の定
 
 ### Lightning コネクタ
 
-普段BTのヘッドフォンを使っていてあまり使わないので、改めて試聴してみました。ヘッドフォンは[Atomic Floyd SuperDarts Titanium](http://www.atomicfloyd.jp/superdarts_titanium_remote.html)を使っています。
+普段BTのヘッドフォンを使っていてあまり使わないので、改めて試聴してみました。ヘッドフォンは[Atomic Floyd SuperDarts Titanium](https://web.archive.org/web/20160917112613/http://www.atomicfloyd.jp/superdarts_titanium_remote.html)を使っています。
 
 手元にあったMacBookと聞き比べしてみました。iPhone側はApple MusicとiTunes Match経由でダウンロードしているものなので、まったく同じ素材というわけでもありませんが、低音がマイルドになっている印象を受けました。それくらいです。おそらくこれまでのiPhoneとあまり買わないのでは？と思います。
 

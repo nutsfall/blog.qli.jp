@@ -21,9 +21,9 @@ slug: "5668c1eb-b6d4-4cbd-a2ac-e1d18b16fa6c"
 最後にタスク管理関連で使っているサービスをざっとリストしておきます。
 
 *   [Remember the milk](http://rmilk.com/) — Task Management Service by Remember the milk
-*   [Google Reader](http://www.google.co.jp/reader/) — Feed Reader by Google
+*   {{< deadlink "http://www.google.co.jp/reader/" >}}Google Reader{{< /deadlink >}} — Feed Reader by Google
 *   [Gmail](http://gmail.com/) — Mail Service by Google
-*   [あとで読む](http://atode.cc/) — web-clipping service for mail by sidefeed
-*   [Spanning Sync](http://www.spanningsync.com/) — Sync iCal and Google Calendar for Mac by Spanning Sync, Inc.
+*   [あとで読む](https://web.archive.org/web/20080207221744/http://atode.cc/) — web-clipping service for mail by sidefeed
+*   [Spanning Sync](https://web.archive.org/web/20080218173236/http://www.spanningsync.com/) — Sync iCal and Google Calendar for Mac by Spanning Sync, Inc.
 *   [eventcast](http://clip.eventcast.jp/) — event share service by eventcast, inc
 *   [OmniFocus](http://www.omnigroup.com/applications/omnifocus/) — Task Managememt Application for Mac OSX by The Omni Group

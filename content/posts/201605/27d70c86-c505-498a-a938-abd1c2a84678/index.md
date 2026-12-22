@@ -8,7 +8,7 @@ slug: "27d70c86-c505-498a-a938-abd1c2a84678"
 4月27日、日本ではGWの直前に登場した。詳細はGhostの公式ブログをどうぞ。
 
 *   [Ghost Desktop](https://blog.ghost.org/desktop/)
-*   [Desktop Appダウンロードページ](https://ghost.org/downloads/)
+*   [Desktop Appダウンロードページ](https://web.archive.org/web/20160505031121/https://ghost.org/downloads/)
 
 対応プラットフォームは、Mac / Windows / Linux。とりあえず出たという感じなので、まだまだ開発陣にはやりたいことがたくさんあるという状態なのだと思う。
 

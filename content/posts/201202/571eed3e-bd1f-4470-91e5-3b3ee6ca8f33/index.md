@@ -4,7 +4,7 @@ date: "2012-02-22T12:10:33.000Z"
 tags: ["apple", "itunes"]
 slug: "571eed3e-bd1f-4470-91e5-3b3ee6ca8f33"
 ---
-iTunes Store Japanがサイレントアップデートを行いました。詳細は[AppleWebサイト](http://www.apple.com/jp/itunes/whats-new/)にてまとめられています。
+iTunes Store Japanがサイレントアップデートを行いました。詳細は[AppleWebサイト](https://web.archive.org/web/20120222064300/http://www.apple.com/jp/itunes/whats-new/)にてまとめられています。
 
 今日のアップデートは7つ；
 
@@ -14,7 +14,7 @@ iTunes Store Japanがサイレントアップデートを行いました。詳�
 *   着信音 : 着信音として多くの楽曲が使えるようになりました
 *   Mastered for iTunes : iTunes用にマスタリングされた楽曲が購入できるようになりました
 *   Complete my album : アルバムの中から数曲しか買っていない、そんなアルバムでも購入していない他の楽曲をまとめ買いすることができるようになりました。
-*   iTunes Store JP Facebookページ: [iTunes Store JapanのFacebookページ](http://facebook.itunes.com/N2c)ができました。
+*   iTunes Store JP Facebookページ: {{< deadlink "http://facebook.itunes.com/N2c" >}}iTunes Store JapanのFacebookページ{{< /deadlink >}}ができました。
 
 米国ではすでに導入されていたものが多いですが、やっと日本でも提供されるようになりました。iTunes Matchの提供も近いのではないかというウワサもあります。iTunes Store Japan が iTunes Store US と同等のサービスを行うようになるのも近いのかもしれません。
 

@@ -8,7 +8,7 @@ slug: "8d1657a7-e174-4685-b0b4-ab3896e6ac91"
 
 今回はmobilemeのメールサービスとGmailについて、アンケートをとりたいと思います。質問数は前回よりぐっと減らしました。また今回はFormAssemblyを使っています。
 
-期限は17日午後0時(noonってやつです)まで。アンケートは[こちら](http://app.formassembly.com/forms/view/23728)です。
+期限は17日午後0時(noonってやつです)まで。アンケートは{{< deadlink "http://app.formassembly.com/forms/view/23728" >}}こちら{{< /deadlink >}}です。
 
 よろしくお願いします。
 

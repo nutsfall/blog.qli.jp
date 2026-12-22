@@ -18,7 +18,7 @@ Safariはやっぱりいろんな面で制約を受けることが多い。そ�
 
 のとおり、firefoxはAquaを犠牲にしている。僕はwindowsでもMacでもAqua風テーマを探して使っているのだけど、UI上のボタンとかはテーマじゃ変更できない(XULの変更が必要なのかな？)ので、どうしても見た目が劣ることになる。(ちなみにMac版FxのボタンはwinXP版のボタン以下の美しさだと思う)本当はUIの違いだけじゃなくて、色も若干変わったりする。もちろん、Safariの方が美しい。
 
-こういうときに登場するのが[Caminoブラウザ](http://www.caminobrowser.org/)だ。もともとGecko系のMac OS Xネイティブブラウザを作ることを目標としたブラウザで、Aqua、KeychainというMac OS Xの特徴とうまくマッチしている。日本語化もされている。
+こういうときに登場するのが[Caminoブラウザ](https://web.archive.org/web/20060723164147/http://www.caminobrowser.org/)だ。もともとGecko系のMac OS Xネイティブブラウザを作ることを目標としたブラウザで、Aqua、KeychainというMac OS Xの特徴とうまくマッチしている。日本語化もされている。
 
 一時期（とくにgoogle calenderがSafariに対応してくれるまでは)、本当によく使ったブラウザだけど、最近はめっきり登場回数が減った。それはgoogle browser syncのおかげだ。だって、会社のPCとブックマークやらセッションやら、すべてを同期してくれる。便利すぎ。
 

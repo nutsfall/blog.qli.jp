@@ -8,9 +8,9 @@ slug: "fa165f9c-8540-468f-b658-744480fbe8fb"
 
 各社のニュースリリースはこちら:
 
-*   [NTT docomo](http://www.nttdocomo.co.jp/info/news_release/2012/04/18_01.html)
-*   [KDDI (au)](http://www.kddi.com/corporate/news_release/2012/0418c/index.html)
-*   [emobile](http://www.eaccess.net/cgi-bin/press.cgi?id=1281)
+*   [NTT docomo](https://web.archive.org/web/20120419230635/http://www.nttdocomo.co.jp/info/news_release/2012/04/18_01.html)
+*   [KDDI (au)](https://web.archive.org/web/20120421013715/http://www.kddi.com/corporate/news_release/2012/0418c/index.html)
+*   [emobile](https://web.archive.org/web/20120422023225/http://www.eaccess.net/cgi-bin/press.cgi?id=1281)
 
 各社の絵文字が ドコモがi-modeで使っているものに切り替えられることになりました。時期としては、今年の夏モデル以降ということです。絵文字が統一され、使っているキャリアを問わないコミュニケーションが可能になります。auは「絵文字がかわいい」といった声も聞いたりしていましたので、i-modeに統一するという部分はかなりショッキングです。
 

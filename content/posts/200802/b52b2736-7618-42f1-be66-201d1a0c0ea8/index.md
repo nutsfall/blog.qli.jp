@@ -8,7 +8,7 @@ LivedoorワイヤレスとFONの提携が発表され、Fonユーザ(linus)で�
 
 > 将来的には、livedoor WirelessユーザーがFONスポットへ接続ができる双方ローミングや、MAC IDを活用したWiFi端末単位での認証を実現することを両社で検討していきます。MAC IDでの認証を可能とすることにより、様々なWiFi対応機器からFONスポットへの接続が容易になります。
 
-> [From [PR:FONユーザーが、ライブドア・ワイヤレスの全アクセスポイントを利用可能に | FON Blog](http://blog.fon.com/jp/archive//prfonaaaaaaaaaaaaaaaaaaaaaaaaaaacea.html)]
+> [From [PR:FONユーザーが、ライブドア・ワイヤレスの全アクセスポイントを利用可能に | FON Blog](https://web.archive.org/web/20080205132529/http://blog.fon.com/jp/archive/prfonaaaaaaaaaaaaaaaaaaaaaaaaaaacea.html)]
 
 MAC IDを活用した認証ではいわゆるWEB認証が必要なくなり、iPod Touchのような自動的に接続できる機器だとWiFiを携帯電話のようなかたちでスポットさえあれば常に接続しておくことが可能になります。これにより、たとえばメールを自動で取得するようにしていると、音楽を聴いている途中にメールが来たり、なんてことも可能になります。これ、使い方が大きく変わるどころか、これこそWiFiユーザが増えるきっかけになると思うんですよね。MAC ID認証についてはいろいろ問題もあるらしいという話もありますが、こういった方法をWiFiサービスをやっているあらゆる事業者が考えて欲しいと思います。
 

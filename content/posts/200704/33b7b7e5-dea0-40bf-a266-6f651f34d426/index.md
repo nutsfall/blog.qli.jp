@@ -12,4 +12,4 @@ slug: "33b7b7e5-dea0-40bf-a266-6f651f34d426"
 
 twitterのシンプルさが勝つか、Jaikuの多機能さが勝つか、といった感じかも。
 
-とりあえずtwitterのRSSをJaikuに読ませるようにしてみました。当然のようにバッジはあるのね。[http://jaiku.com/badge/js-large/hiro](http://jaiku.com/badge/js-large/hiro)
+とりあえずtwitterのRSSをJaikuに読ませるようにしてみました。当然のようにバッジはあるのね。{{< deadlink "http://jaiku.com/badge/js-large/hiro" >}}http://jaiku.com/badge/js-large/hiro{{< /deadlink >}}

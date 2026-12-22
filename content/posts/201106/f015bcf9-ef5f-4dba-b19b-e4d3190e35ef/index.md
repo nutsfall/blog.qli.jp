@@ -6,7 +6,7 @@ slug: "f015bcf9-ef5f-4dba-b19b-e4d3190e35ef"
 ---
 最近、仕事用のマシンがMacからWindowsに変更されまして。Windowsといえば、多くのGTDerを苦しめてきたOS(笑)というわけで、GTDをどうやって構築しようか悩んでいました。
 
-Outlookでもいいかなと思って調べていたのですが、OutlookにおけるGTDは1メール1タスクみたいな感じで管理する方法が多く、メールでタスク管理するのが苦手な自分としては却下。そこにでてきたのが、[mGSD](http://mgsd-docs.tiddlyspace.com/)というものです。
+Outlookでもいいかなと思って調べていたのですが、OutlookにおけるGTDは1メール1タスクみたいな感じで管理する方法が多く、メールでタスク管理するのが苦手な自分としては却下。そこにでてきたのが、[mGSD](https://web.archive.org/web/20110618065644/http://mgsd-docs.tiddlyspace.com/)というものです。
 
 mGSDというのは、TiddlyWikiをGTD用にカスタマイズしたもの。TiddlyWikiというのは、一枚のHTMLをブラウザから書き換えてあげることで、データベースなどを使わずにデータを格納することを可能にした優れもののwikiです。
 

@@ -6,7 +6,7 @@ slug: "057249aa-8cf6-4872-ad7c-f31eb323bda6"
 ---
 myloファンミーティングというものがありまして、行ってきました。昨日当選メール頂いたので。
 
-[mylo cake](http://qli.vox.com/library/photo/6a00c225200a1d549d00d4142846966a47.html "mylo cake")
+{{< deadlink "http://qli.vox.com/library/photo/6a00c225200a1d549d00d4142846966a47.html" >}}mylo cake{{< /deadlink >}}
 
 myloケーキなるものが登場したり、即席で作って頂いた名刺を交換したり、開発者の方々も積極的に話しに来てくれたりして、１時間で時間が足りなかったくらい充実したイベントでした。あまりほとんどお話しできませんでしたが。  
   
@@ -19,8 +19,8 @@ myloケーキなるものが登場したり、即席で作って頂いた名刺�
 p.s.  
 非常に悔やまれるbluetooth非搭載の理由は、アンテナスペースがなかったからだそうです。wi-fiの感度もいまいちな感じもあるので、アンテナには苦労したんでしょうね。次回という話もありましたので、mylo 2nd versionってのも視野にはあるようです。それよりもmac対応がほしい…。vaioのこともあるので作ってくれないんだろうな。
 
-Originally posted on [qli.vox.com](http://qli.vox.com/library/post/mylo%E3%83%95%E3%82%A1%E3%83%B3%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F.html)
+Originally posted on {{< deadlink "http://qli.vox.com/library/post/mylo%E3%83%95%E3%82%A1%E3%83%B3%E3%83%9F%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F.html" >}}qli.vox.com{{< /deadlink >}}
 
 追記(2007/3/26):
 
-voxの方には書きませんが、追記ということで。公式ブログの方に[一次報告](http://7th.jp.sonystyle.com/7/2007/03/mylo_87c1.html)がアップされました。詳細がアップされればまたリンクしたいと思います。
+voxの方には書きませんが、追記ということで。公式ブログの方に[一次報告](https://web.archive.org/web/20070402112327/http://7th.jp.sonystyle.com/7/2007/03/mylo_87c1.html)がアップされました。詳細がアップされればまたリンクしたいと思います。

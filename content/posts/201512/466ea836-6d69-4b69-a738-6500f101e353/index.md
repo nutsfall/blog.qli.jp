@@ -19,7 +19,7 @@ JALの場合、iOSアプリ”JAL Countdown”によって、これを実現し�
 
 JALは、アプリによってこれを実現しようとしている。
 
-*   [JAL Countdown](https://www.jal.co.jp/k-tai/appli/countdown/)
+*   [JAL Countdown](https://web.archive.org/web/20151217151756/http://www.jal.co.jp/k-tai/appli/countdown/)
 
 ## ANAの場合
 
@@ -31,7 +31,7 @@ walletの機能で、設定している時間に搭乗用バーコードが付�
 
 ANAは、iOS標準搭載のWalletを使うことによってこれを実現しようとしている。
 
-*   [ANA Apple Watch](https://www.ana.co.jp/share/mobile/smartphone/app_watch/)
+*   [ANA Apple Watch](https://web.archive.org/web/20160101105926/http://www.ana.co.jp/share/mobile/smartphone/app_watch/)
 
 ## まとめ
 

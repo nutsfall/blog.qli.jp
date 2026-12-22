@@ -14,9 +14,9 @@ Twitter as a Service という言葉があります。ユーザ管理をOAuthに
 
 Twitterへの一極集中はこれらの”クラウド”とは違う方向に進んでいるように思えるのです。μブログの世界でも、自分でホスティングできる形の物が増えてきました：
 
-*   {{< deadlink "http://status.net/" >}}Status.net{{< /deadlink >}} (旧 laconi.ca ) : TwitterとのAPI互換。[chuitter](http://chuitter.jp/)でも採用。ショウケース的な存在として [identi.ca](http://identi.ca/) がある。Written by PHP。
+*   {{< deadlink "http://status.net/" >}}Status.net{{< /deadlink >}} (旧 laconi.ca ) : TwitterとのAPI互換。[chuitter](https://web.archive.org/web/20091001170433/http://chuitter.jp/?)でも採用。ショウケース的な存在として [identi.ca](https://web.archive.org/web/20091005124630/http://identi.ca/) がある。Written by PHP。
 *   [jaiku engine](http://code.google.com/p/jaikuengine/) : Google App Engine用μブログプラットフォームエンジン。 written by python。
-*   [Typepad Motion](http://www.typepad.com/go/motion/) : Pownceの技術を利用したμブログプラットフォームエンジン。written by python。
+*   [Typepad Motion](https://web.archive.org/web/20091006050314/http://www.typepad.com/go/motion/) : Pownceの技術を利用したμブログプラットフォームエンジン。written by python。
 
 Twitterが垂直統合型でμブログというサービスなり、文化なりを作ってきたことはその通りだと思います。素晴らしいことです。けれども、これからは水平分業型で、自分でホスティングする形、もしくはもっと多くのμブログプラットフォームが出てくるかもしれないなと思っています。そのときはTwitterのAPI群がひとつのモデルケースとして、規格化が進められるのでしょう。
 

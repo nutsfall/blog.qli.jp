@@ -8,7 +8,7 @@ slug: "93ba23c8-81fa-424a-bf76-7c31ac67db0c"
 
 発表イベント終了から 36時間後には予約が開始されるという、非常にスピードが要求され、十分な情報がないまま決断を迫られた方もいるのかもしれません。
 
-[Apple Special Eventを見る](https://www.apple.com/jp/apple-events/september-2018/)
+[Apple Special Eventを見る](https://web.archive.org/web/20180913070648/https://www.apple.com/jp/apple-events/september-2018/)
 
 ハードウェアとともに、WWDCで発表されたソフトウェアのリリース時期も発表されました。iOSは9/17(日本時間 9/18)、macOSは9/24(日本時間 9/25)。
 

@@ -26,7 +26,7 @@ apbank fesといえばその強いメッセージ性が特徴的だ。もとも�
 
 イベント自体はずぶ濡れになったり足元が泥まみれになりながらも、楽しいのだけど、コンセプト、企画のレベルで、持ち帰って欲しいものはなんだったのだろうと疑問に感じている。その苦肉の策が、きっとwhat is art? だったんだろう。
 
-[櫻井和寿「What is Art? - Single」を iTunes で](https://itun.es/jp/ZUh_kb)
+{{< deadlink "https://itun.es/jp/ZUh_kb" >}}櫻井和寿「What is Art? - Single」を iTunes で{{< /deadlink >}}
 
 本家Reborn Art Fes は9月10日まで開催している。日程さえ合えば行ってみたいと思うものの、仙台に行くのと石巻に行くのでは、あまりにも事情が違うのでまた考えたい。
 

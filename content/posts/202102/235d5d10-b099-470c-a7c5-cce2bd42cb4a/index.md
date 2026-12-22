@@ -28,7 +28,7 @@ PCは主にディスプレイに部屋の照明が当たるように、設置さ
 
 購入したマイク RODE NT-USB mini はiPad Proでも使えるので、将来 Podcast を始めたときにも使えるかなと思います。始める時期は未定です。
 
-[Neewer ML-180AIオンカメラビデオライト、ポケットサイズ180 SMD LED/二色 3200-5600K /調光可能明るさ/ CRI97 + /内蔵4500mAhバッテリー/…](https://amzn.to/3q6Druk)
+{{< deadlink "https://amzn.to/3q6Druk" >}}Neewer ML-180AIオンカメラビデオライト、ポケットサイズ180 SMD LED/二色 3200-5600K /調光可能明るさ/ CRI97 + /内蔵4500mAhバッテリー/…{{< /deadlink >}}
 
 [RODE Microphones ロードマイクロフォンズ NT-USB Mini USBマイク NTUSBMINI](https://amzn.to/3p4OXoJ)
 

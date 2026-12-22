@@ -12,7 +12,7 @@ slug: "a94ea232-5c0f-4514-9657-03fd7b1a95e2"
 
 Parrot Zikの詳細はこちらです；
 
-[パロットZik 2.0 - 世界最先端のヘッドホン](http://www.parrot.com/jp/products/zik2/)
+[パロットZik 2.0 - 世界最先端のヘッドホン](https://web.archive.org/web/20141214100504/http://www.parrot.com/jp/products/zik2/)
 
 ## 新しい時代のヘッドフォン
 

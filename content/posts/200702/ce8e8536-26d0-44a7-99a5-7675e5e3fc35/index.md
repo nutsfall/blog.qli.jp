@@ -13,7 +13,7 @@ GTD 関連のブログである 43 Folders にて、オンラインツール “
 
 stikkit はほかにもいろんなブログで取り上げられています:
 
-- [Web 2.0 付箋紙  — “stikkit”華麗にデビュー](http://journal.mycom.co.jp/articles/2006/11/10/stikkit/)
+- [Web 2.0 付箋紙  — “stikkit”華麗にデビュー](https://web.archive.org/web/20070212034300/http://journal.mycom.co.jp/articles/2006/11/10/stikkit/)
 - [stikkit （自動分類ポストイット） : ワークスタイル・メモ](http://www.ariel-networks.com/blogs/tokuriki/cat36/cat55/stikkit_1.html)
 
 基本的に Feed はナナメ読みメインなので、単なる付箋紙かと思ってました。

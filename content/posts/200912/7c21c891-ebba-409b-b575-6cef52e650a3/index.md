@@ -4,7 +4,7 @@ date: "2009-12-03T12:38:49.000Z"
 tags: ["geo-tweeter", "twitter", "google-maps"]
 slug: "7c21c891-ebba-409b-b575-6cef52e650a3"
 ---
-TwitterのタイムラインAPIに障害が起きているようで、クライアントからはtwitterが楽しめない最悪のタイミングなのですが、[geo-tweeter](http://geo-tweeter.qli.jp/)というものをつくってみたのでお知らせです。
+TwitterのタイムラインAPIに障害が起きているようで、クライアントからはtwitterが楽しめない最悪のタイミングなのですが、[geo-tweeter](https://web.archive.org/web/20101021062826/http://geo-tweeter.qli.jp/)というものをつくってみたのでお知らせです。
 
 Twitterからハッシュタグ検索をして、geotaggingしてあるtweetsを地図にマッピングするサービスです。着想からのべ約24時間くらいでできました。夜とかJSとかと格闘していたのをつぶやいていたので、何やっているんだろ？と思った人もいると思いますが、これでした。
 

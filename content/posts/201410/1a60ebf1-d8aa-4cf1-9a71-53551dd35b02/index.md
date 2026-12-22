@@ -44,6 +44,6 @@ Smartband Talkの外観は Fitbit Flexにも似ていて、好感が持てまし
 
 [Xperia™ Z3 Compact SO-02G | ソニーモバイルコミュニケーションズ](http://www.sonymobile.co.jp/xperia/docomo/so-02g/)
 
-[SmartWatch 3 SWR50 | ソニーモバイルコミュニケーションズ](http://www.sonymobile.co.jp/product/smartwear/swr50/)
+[SmartWatch 3 SWR50 | ソニーモバイルコミュニケーションズ](https://web.archive.org/web/20140927082111/http://www.sonymobile.co.jp/product/smartwear/swr50/)
 
 [SmartBand Talk SWR30 | ソニーモバイルコミュニケーションズ](http://www.sonymobile.co.jp/product/smartwear/swr30/)

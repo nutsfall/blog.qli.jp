@@ -6,7 +6,7 @@ slug: "d47f3ddf-82ab-4417-a086-7c958a275e4c"
 ---
 久しぶりに面白いWEBサービスをさわったので軽くレビュー。
 
-といっても、[backpack](http://backpackit.com/)なのですけどね。backpackとはWEB2.0 + Ruby on Rails + GTDのどれか一つのキーワードでも知っている人なら知っている、37signalsが開発しているサービスです。よくInformation Managerといった形で表現されるサービスです。
+といっても、[backpack](https://web.archive.org/web/20070810110919/http://www.backpackit.com/)なのですけどね。backpackとはWEB2.0 + Ruby on Rails + GTDのどれか一つのキーワードでも知っている人なら知っている、37signalsが開発しているサービスです。よくInformation Managerといった形で表現されるサービスです。
 
 サービスを登録すると、サブドメインで専用のURLが与えられます。ちなみに、ログイン認証方法としてOpenIDが選べるのはまだまだOpenID対応サービスが少ない現状を見ると特筆すべき点かと。  
 専用のURLからページを作る。そのページにListやらNote、そしてWhiteboardなどを作成することができます。この辺りはwikiと一緒。ただしwiki構文のようなものではなくてAjaxバリバリなUIで実現しているため、直感的な操作が可能です。

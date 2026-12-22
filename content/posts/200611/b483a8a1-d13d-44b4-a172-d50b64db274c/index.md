@@ -8,7 +8,7 @@ Typepadがずいぶん長いメンテナンスをやっていたのでやっと�
 
 何気なくいつものようにGoogle Readerでチェックしてると気になる記事があったのでご紹介。
 
-[caramel*vanilla » MySpace Japanがテストサービス中らしい](http://caramel-tea.com/2006/11/myspace/)
+[caramel*vanilla » MySpace Japanがテストサービス中らしい](https://web.archive.org/web/20071108171106/http://caramel-tea.com/2006/11/myspace/)
 
 > MySpaceについての話題をよく見かけたりもしますが自分でアカウントを持ってないし、中をよく見たこともなかったので気になりつつ、いつもスルーしてました。
 

@@ -14,7 +14,7 @@ iPhone5を買って一週間。気になったことをつらつら書いてい�
 
 ## ■はげる？なんてことはありません
 
-黒iPhone5でよく聞かれたのが、塗装がはがれやすいという話。自分のiPhone5に限っては、そんなことはまったくありません。[不良品疑惑](http://jp.techcrunch.com/archives/20120925scuff-rattle-and-scratch-apples-iphone-5-qa-leaves-a-lot-to-be-desired/)もあるので、そういうのは不良品のひとつなんじゃないですかね？ アルミニウムが傷つきやすいっていうのは確かにそうですが、塗装がはがれやすいっていうのは疑問を感じます。
+黒iPhone5でよく聞かれたのが、塗装がはがれやすいという話。自分のiPhone5に限っては、そんなことはまったくありません。[不良品疑惑](https://web.archive.org/web/20120929004655/http://jp.techcrunch.com/archives/20120925scuff-rattle-and-scratch-apples-iphone-5-qa-leaves-a-lot-to-be-desired/)もあるので、そういうのは不良品のひとつなんじゃないですかね？ アルミニウムが傷つきやすいっていうのは確かにそうですが、塗装がはがれやすいっていうのは疑問を感じます。
 
 ## ■でもつながりにくい
 

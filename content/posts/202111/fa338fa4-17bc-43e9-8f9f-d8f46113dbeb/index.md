@@ -38,7 +38,7 @@ slug: "fa338fa4-17bc-43e9-8f9f-d8f46113dbeb"
 
 ## NT-USB mini
 
-[NT-USB Mini | Studio Quality USB Microphone | RØDE Microphones](https://ja.rode.com/microphones/usb/nt-usb-mini)
+[NT-USB Mini | Studio Quality USB Microphone | RØDE Microphones](https://web.archive.org/web/20211027135757/https://ja.rode.com/microphones/usb/nt-usb-mini)
 
 今回の旅でのリモートミーティング環境は、NT-USB miniを選択してみました。そこまでしなくてもいいだろうとも思ったのですが、Bluetoothの音質はありえないし、試してみて判断しようと。
 

@@ -29,8 +29,8 @@ UIが大きく変わったのがまず特徴。立ち上げるとTop sitesと呼
 
 明日からは実際にデバッガとか開発で使ってみたいと思います。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090225104125/http://www.skitch.com/)!
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090225104125/http://www.skitch.com/)!
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090225104125/http://www.skitch.com/)!

@@ -12,4 +12,4 @@ iPhoneを持っているのでiPodに関してはどんなデザインで来る�
 
 Snow Leopardのレビューとかブログに書いてはいませんが、外見は変わらず、でも中身はがっつり変わっていて、いろいろ大変ですね。とくに開発者泣かせのアップグレードにはなっていると思います。いろいろ細かい変更はありますが、アイコンの拡大やDockの長押しexposeなどをみていると、これがタブレットに搭載されるのではないかという気はしてきました。なかでも時間帯をLocationによって変更するというのはなかなかユニークですね。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090901041610/http://www.skitch.com/)!

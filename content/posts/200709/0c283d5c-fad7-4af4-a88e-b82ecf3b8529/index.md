@@ -10,6 +10,6 @@ Sunbirdがどういった形になるかは不透明（Tbのプラグイン要�
 
 Twitterの登場によってメッセージングコミュニケーションもほぼWEBに移行しつつある状況も生まれていますが、新組織にはWEBにこだわらない新しいコミュニケーション方法を模索していって欲しいと思います。
 
-[Mozilla Japan — プレスリリース — Mozilla、インターネットのメールとコミュニケーションに特化した新組織を設立](http://www.mozilla-japan.org/press/releases/2007/09/17/)
+[Mozilla Japan — プレスリリース — Mozilla、インターネットのメールとコミュニケーションに特化した新組織を設立](https://web.archive.org/web/20080515200554/http://www.mozilla-japan.org/press/releases/2007/09/17/)
 
 > 2007 年 7 月、Mitchell Baker は、Thunderbird の将来についてコミュニティからのフィードバックを求める呼び掛けを行いました。公開の場での活発な議論の結果、Mozilla Foundation の理事会は、インターネットでのメールおよびコミュニケーションの開発、革新、改良を旨とする個別の子会社を設立することを承認しました。

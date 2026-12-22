@@ -18,4 +18,4 @@ iTunesのこれまでの楽曲の扱い方はどちらかというと一曲ご�
 
 iPodを操作している人でよくジャケットをあまりつけていない人を見かけます。ジャケットがないとiTunes + iPodは楽しくないですよ。ぜひ、つけましょう。
 
-自分は、[amazon art](http://www.apple.com/jp/downloads/dashboard/music/amazonalbumart.html)を使っています。便利ですよ。
+自分は、[amazon art](https://web.archive.org/web/20080804045305/http://www.apple.com/jp/downloads/dashboard/music/amazonalbumart.html)を使っています。便利ですよ。

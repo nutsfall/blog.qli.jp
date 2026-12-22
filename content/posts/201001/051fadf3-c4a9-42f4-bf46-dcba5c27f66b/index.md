@@ -4,7 +4,7 @@ date: "2010-01-22T00:03:46.000Z"
 tags: ["xperia", "android"]
 slug: "051fadf3-c4a9-42f4-bf46-dcba5c27f66b"
 ---
-Sony Ericsson XPERIA X10 がドコモから発売されることが発表されました。日本での発売は４月、名称もX10ではなく、ソニーエリクソン Xperiaとしての発売になります。([公式サイト](http://www.sonyericsson.co.jp/product/docomo/so-01b/index.html))
+Sony Ericsson XPERIA X10 がドコモから発売されることが発表されました。日本での発売は４月、名称もX10ではなく、ソニーエリクソン Xperiaとしての発売になります。([公式サイト](https://web.archive.org/web/20100124081329/http://www.sonyericsson.co.jp/product/docomo/so-01b/index.html))
 
 今日の夜１９時から、アンドロイド開発者とブロガーを交えた体験会が開かれましたので、ブロガーとして参加してきました。Xperiaの説明以外にも、アンドロイド上で動作する開発中のさまざまなアプリが紹介されていました。
 

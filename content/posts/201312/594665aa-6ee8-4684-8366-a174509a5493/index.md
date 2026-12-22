@@ -19,7 +19,7 @@ slug: "594665aa-6ee8-4684-8366-a174509a5493"
 *   [All You Need Is Rap — GAKU-MC](https://itunes.apple.com/jp/album/all-you-need-is-rap/id636489672?uo=4)
 *   [IN THIS BEAUTIFUL WORLD — LOVE PSYCHEDELICO](https://itunes.apple.com/jp/album/in-this-beautiful-world/id623087916?uo=4)
 *   [Delight — miwa](https://itunes.apple.com/jp/album/delight/id641483872?uo=4)
-*   [acoakko gift — My Little Lover](https://itunes.apple.com/jp/album/acoakko-gift/id735262266?uo=4)
+*   {{< deadlink "https://itunes.apple.com/jp/album/acoakko-gift/id735262266?uo=4" >}}acoakko gift — My Little Lover{{< /deadlink >}}
 *   [Parakeet — Parakeet](https://itunes.apple.com/jp/album/parakeet/id660579622?uo=4)
 *   Borderline — Woman’s soul
 *   [公園デビュー — 赤い公園](https://itunes.apple.com/jp/album/ko-en-debut/id715888035?uo=4)
@@ -28,7 +28,7 @@ slug: "594665aa-6ee8-4684-8366-a174509a5493"
 *   [Nice Catch the Moment! — ナオト・インティライミ](https://itunes.apple.com/jp/album/nice-catch-the-moment!/id635203399?uo=4)
 *   [森は生きている — 森は生きている](https://itunes.apple.com/jp/album/senha-shengkiteiru/id681808140?uo=4)
 *   [GOLD FUTURE BASIC, — 住所不定無職](https://itunes.apple.com/jp/album/gold-future-basic/id714906346?uo=4)
-*   [123456 — EP — 矢井田瞳](https://itunes.apple.com/jp/album/123456-ep/id698392194?uo=4)
+*   {{< deadlink "https://itunes.apple.com/jp/album/123456-ep/id698392194?uo=4" >}}123456 — EP — 矢井田瞳{{< /deadlink >}}
 
 その中でいくつかアルバムを取り上げます。
 

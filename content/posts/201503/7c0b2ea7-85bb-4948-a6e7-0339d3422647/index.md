@@ -24,7 +24,7 @@ MacBook Airが登場し、そこで使われたユニボディがMacBook Proに�
 
 Apple Watchをつけて、キリマンジャロハーフマラソンを完走した Christy Turlington Burnsさんをステージに招いたり、すでに開発されたアプリなどを紹介し、Apple Watchでどのような体験ができるかを入念に紹介した。
 
-そして、Apple Watchは4月10日予約開始、4月24日発売開始となることが発表された。そして今回、Apple製品では珍しく4月10日から実際に触ることができる”プレビュー”を開催するという。それまでは、Christy Turlington Burnsさんの毎週公開されるという記事が楽しめるようになっている([Apple Watch + Christy Turlington Burns](https://www.apple.com/jp/watch/christy-turlington-burns/))。
+そして、Apple Watchは4月10日予約開始、4月24日発売開始となることが発表された。そして今回、Apple製品では珍しく4月10日から実際に触ることができる”プレビュー”を開催するという。それまでは、Christy Turlington Burnsさんの毎週公開されるという記事が楽しめるようになっている([Apple Watch + Christy Turlington Burns](https://web.archive.org/web/20150310135223/http://www.apple.com/jp/watch/christy-turlington-burns/))。
 
 実際に使っている人、しかもAppleの人間ではない人の体験記や、Apple Watchを実際に触る場を広く展開したり、Appleはこれまでになく新しい”ウェアラブルデバイス”を売るために、広く「体験」を提供しているように見える。Appleが時計を売るために考えた結果なのだろう。
 

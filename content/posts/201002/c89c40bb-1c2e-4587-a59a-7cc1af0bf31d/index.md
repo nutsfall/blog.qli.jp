@@ -20,7 +20,7 @@ GAKU-MC、Salyu、そして一青窈という3人のボーカリストが、小�
 
 **p.s.**
 
-[セットリストが公式に公開されています](http://www.eco-reso.jp/haiti/2010/02/on_a_night_like_for_haiti.php)。”messenger”という名前も公開されていますね。ライブレポも公開されるようです。
+[セットリストが公式に公開されています](https://web.archive.org/web/20100227083633/http://www.eco-reso.jp/haiti/2010/02/on_a_night_like_for_haiti.php)。”messenger”という名前も公開されていますね。ライブレポも公開されるようです。
 
 **追記(2010/3/3)**:
 

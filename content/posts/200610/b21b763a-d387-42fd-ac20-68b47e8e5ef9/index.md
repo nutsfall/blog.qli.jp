@@ -15,7 +15,7 @@ SNS って使ってますか？
 
 ただやっぱり人口が少ないからこそ盛り上がりがないように思えてしまうのはいたしかないところです。
 
-[キヌガサ](http://kinugasa.cc/)
+{{< deadlink "http://kinugasa.cc/" >}}キヌガサ{{< /deadlink >}}
 
 p.s.
 

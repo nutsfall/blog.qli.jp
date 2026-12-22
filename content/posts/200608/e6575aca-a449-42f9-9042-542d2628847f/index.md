@@ -6,7 +6,7 @@ slug: "e6575aca-a449-42f9-9042-542d2628847f"
 ---
 どっかで聞いたことがあるようきがしてならないんですが、シブヤ大学って。  
   
-ともかく9月2日に行われる[シブヤ大学](http://www.shibuya-univ.net/)の開校式にて、ap bankのエコレゾを広める講演会である”[ap bank dialogue ’06 vol.4](http://www.apbank.jp/info4.html)"が行われるそうで、salyuさんのライブも開かれるとのこと。  
+ともかく9月2日に行われる[シブヤ大学](http://www.shibuya-univ.net/)の開校式にて、ap bankのエコレゾを広める講演会である”[ap bank dialogue ’06 vol.4](https://web.archive.org/web/20060822181521/http://www.apbank.jp/info4.html)"が行われるそうで、salyuさんのライブも開かれるとのこと。  
   
 だからかな？シブヤ大学の講師にsalyuさんと小林武史さんの名前が入ってたりします。
 

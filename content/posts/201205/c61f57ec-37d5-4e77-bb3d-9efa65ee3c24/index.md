@@ -6,7 +6,7 @@ slug: "c61f57ec-37d5-4e77-bb3d-9efa65ee3c24"
 ---
 お気づきの方もいらっしゃるかもしれませんが、ブログのデザインをいろいろ変更していました。
 
-変更前は[zBench](http://wordpress.org/extend/themes/zbench)というテーマを使っていたのですが、今回から新しく[Origin](http://wordpress.org/extend/themes/origin)というテーマを採用しました。新しいテーマは Responsive Design という新しい概念を取り入れたテーマで、これはブラウザのサイズによって、レイアウト方法を動的に変えるということをしています。これまでは iPhoneやAndroidのために別のレイアウトを用意していたのですが、今はiPhoneでもiPadでもデスクトップでもレイアウトが多少変わるだけで同じデザインで表示されています。
+変更前は[zBench](http://wordpress.org/extend/themes/zbench)というテーマを使っていたのですが、今回から新しく[Origin](https://web.archive.org/web/20120514042218/http://wordpress.org/extend/themes/origin)というテーマを採用しました。新しいテーマは Responsive Design という新しい概念を取り入れたテーマで、これはブラウザのサイズによって、レイアウト方法を動的に変えるということをしています。これまでは iPhoneやAndroidのために別のレイアウトを用意していたのですが、今はiPhoneでもiPadでもデスクトップでもレイアウトが多少変わるだけで同じデザインで表示されています。
 
 Responsive Designを採用するにあたって、困ったのが広告のサイズです。WEB広告はデスクトップとモバイルで別の世界が構築されていることが多く、「デスクトップ用広告」と「モバイル用広告」というのがあったりするのですが、今回はサイズだけみてとりあえず挿入してみています。Responsive Designはすでにブーム期を過ぎてきた様子ではありますが、同じWEBページを異なるデバイスでも見れるようにするという思想は好きなので、広告も含めて再考されていくといいですね。
 

@@ -10,7 +10,7 @@ slug: "8f10050e-c2ee-4de9-a86d-ac696f5380a0"
 
 ということで、アンケートをやりました。ここで結果を報告したいと思います。（20日いっぱいまでとしていましたが回答が伸びなかったので打ち切りました。）
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090321151904/http://www.skitch.com/)!
 
 結果としては、コピー&ペーストが圧倒的に嬉しかったという意見をいただきました。コピペできずに困っていた方が多かったようで。ちなみに、どういう場面でコピペできずに困ったのかをコメント欄とかで教えていただけると嬉しいです。
 
@@ -18,7 +18,7 @@ Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
 
 回答者の多くが今回iPhone ユーザで、そうでない方も是非欲しいと思っていらっしゃいました。ソフトウェアの無料のアップデートでここまで進化する携帯電話もこれまでなかったので、そこが大きな特徴なのかもしれません。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090321151904/http://www.skitch.com/)!
 
 あと、iPhoneのハードのアップデートもあると思っていた人も大多数でした。やっぱりでちゃうんでしょうかね。その場合のソフトバンクの既存ユーザへのケアなども気になりますけど。
 

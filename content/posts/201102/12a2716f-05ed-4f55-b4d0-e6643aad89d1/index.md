@@ -4,9 +4,9 @@ date: "2011-02-10T21:02:04.000Z"
 tags: ["salyu", "music", "google-chrome"]
 slug: "12a2716f-05ed-4f55-b4d0-e6643aad89d1"
 ---
-Salyuさんが、コーネリアスと組んで salyuxsalyu名義で発表するアルバム s(o)un(d)beams。その企画としてSalyuさんが公式サイトで Chrome Music Mixer を使って、アルバムの収録曲の１つ「[ただのともだち](http://www.salyu.jp/salyuxsalyu/musicmixer/)」を披露しています。
+Salyuさんが、コーネリアスと組んで salyuxsalyu名義で発表するアルバム s(o)un(d)beams。その企画としてSalyuさんが公式サイトで Chrome Music Mixer を使って、アルバムの収録曲の１つ「[ただのともだち](https://web.archive.org/web/20110212142910/http://www.salyu.jp/salyuxsalyu/musicmixer/)」を披露しています。
 
-Chrome Music Mixerとは、[Google ChromeのCM](http://www.youtube.com/watch?v=xS64qLSdLfw&feature=player_profilepage)で見たことがあると思いますが、Youtubeを同時再生し、そこに収録されている音を同時再生することで、音楽を作り出してしまおうという試み。[こちら](http://www.morewithgoogle.jp/musicmixer/)から誰でも使うことができるようになっているようです。
+Chrome Music Mixerとは、[Google ChromeのCM](http://www.youtube.com/watch?v=xS64qLSdLfw&feature=player_profilepage)で見たことがあると思いますが、Youtubeを同時再生し、そこに収録されている音を同時再生することで、音楽を作り出してしまおうという試み。[こちら](https://web.archive.org/web/20110222175353/http://www.morewithgoogle.jp/musicmixer/?)から誰でも使うことができるようになっているようです。
 
 s(o)un(d)beamsのコンセプトは声の響き。まだリリースされていないのですが、どうやら声を楽器のようにして使うことで、新しいものへと昇華させて行こうとする試み。コンセプトとして、Google Chrome Mixerにマッチしたということのようです。
 

@@ -12,4 +12,4 @@ iScrobblerの特長はiPodの履歴すら転送してくれること。プロフ
   
 そういえば、Last.fmにもブログ機能(Journal)がありますがきちんと書いている人いますか？なかなか書くネタ思いつかないんですよねぇ。
 
-ちなみに、[iScrrobler](http://www.last.fm/group/iScrobbler)はMac版、Windowsには[iSproggler](http://www.last.fm/group/iSproggler)ってのがあるそうです。使ったことないですが。
+ちなみに、[iScrrobler](https://web.archive.org/web/20070216230528/http://www.last.fm/group/iScrobbler/?)はMac版、Windowsには[iSproggler](https://web.archive.org/web/20070213193911/http://www.last.fm/group/iSproggler)ってのがあるそうです。使ったことないですが。

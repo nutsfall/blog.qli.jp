@@ -4,7 +4,7 @@ date: "2008-08-15T14:25:44.000Z"
 tags: ["blog-action-day", "poverty"]
 slug: "51dcd01d-0046-483a-968b-53a7e6568537"
 ---
-今年も[Blog Action Day](http://blogactionday.org/)を行うことが決定したそうです。昨年は”環境”をテーマにさまざまな記事が書かれました。もちろんこのブログも参加してみました。
+今年も[Blog Action Day](https://web.archive.org/web/20080815220426/http://www.blogactionday.org/)を行うことが決定したそうです。昨年は”環境”をテーマにさまざまな記事が書かれました。もちろんこのブログも参加してみました。
 
 このブログで問題提起したのは、結局環境問題も人間の欲望と切っても切れない関係だよね、みたいなことでした。
 

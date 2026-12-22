@@ -14,7 +14,7 @@ Google Buzzでは、自分が投稿したアイテム、それから自分の接
 *   自分がコメントしたバズに他のユーザーがコメントしたとき
 *   自分が @返信で返信したバズに他のユーザーがコメントしたとき
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20100314213246/http://www.skitch.com/)!
 
 “label:buzz”でひっかけてアーカイブにするというフィルターをつけてたりした人もいた([from lifehacker.jp](http://www.lifehacker.jp/2010/02/1002010google_buzzgmail.html))ようですが、これらをオフにすると通知が飛んでこなくなると思います。
 

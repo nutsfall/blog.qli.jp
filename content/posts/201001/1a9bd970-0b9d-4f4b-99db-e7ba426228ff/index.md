@@ -4,9 +4,9 @@ date: "2010-01-09T14:56:06.000Z"
 tags: ["smartphone", "mobile-payment"]
 slug: "1a9bd970-0b9d-4f4b-99db-e7ba426228ff"
 ---
-このブログを読んで頂ければ分かるとおり、CLIEを使っていた頃からのガジェット好きなので、Willcomの[W-ZERO3](http://www.willcom-inc.com/ja/lineup/ws/004sh/index.html)であったりも通っている道だったりはするのですが、その頃からWindows Mobileは使いにくいなと思っていて、そのWindows Mobileの久々のメジャーバージョンアップであるWM7が来月発表される見込みだそうです（via [engadget](http://japanese.engadget.com/2010/01/08/windows-mobile-7/) )
+このブログを読んで頂ければ分かるとおり、CLIEを使っていた頃からのガジェット好きなので、Willcomの[W-ZERO3](https://web.archive.org/web/20081116133742/http://www.willcom-inc.com/ja/lineup/ws/004sh/index.html)であったりも通っている道だったりはするのですが、その頃からWindows Mobileは使いにくいなと思っていて、そのWindows Mobileの久々のメジャーバージョンアップであるWM7が来月発表される見込みだそうです（via [engadget](https://web.archive.org/web/20100112112037/http://japanese.engadget.com/2010/01/08/windows-mobile-7) )
 
-ケータイ、とくにスマートフォンであったり、スーパーフォンであったり、という分野で書けば、iPhone 3GSが昨年ブレイクしたのは記憶に新しいところだと思いますが、今年はすでに[Nexus One](http://www.google.com/phone)が発表され（Softbankからリリースされるという観測付）、Sony Ericssonからは[X10](http://bit.ly/6BUWis)が発売される予定もあり（Docomoからという観測付）、これに加えて、WM7搭載の新しい端末が出るということになれば、スマートフォンを賑わせるiPhone OS / Android / Windows Mobile というそれぞれの陣営が本気を出してくるという年になりそうです。
+ケータイ、とくにスマートフォンであったり、スーパーフォンであったり、という分野で書けば、iPhone 3GSが昨年ブレイクしたのは記憶に新しいところだと思いますが、今年はすでに[Nexus One](https://web.archive.org/web/20100108223433/http://www.google.com/phone/?)が発表され（Softbankからリリースされるという観測付）、Sony Ericssonからは{{< deadlink "http://bit.ly/6BUWis" >}}X10{{< /deadlink >}}が発売される予定もあり（Docomoからという観測付）、これに加えて、WM7搭載の新しい端末が出るということになれば、スマートフォンを賑わせるiPhone OS / Android / Windows Mobile というそれぞれの陣営が本気を出してくるという年になりそうです。
 
 どのくらい日本で普及するかはまったくの未知数ですが、これまでアーリーアダプタ（つまりガジェットマニア）向けだった市場が一気に一般にまで広がるということを意味します。どちらかというと、スマートフォン市場という別の市場があったのが、これまでの携帯電話市場に組み込まれる形になるという感じでしょうか。
 

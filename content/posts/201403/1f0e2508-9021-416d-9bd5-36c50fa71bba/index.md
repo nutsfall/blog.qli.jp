@@ -10,7 +10,7 @@ COOKOO Watch は、iOS7対応にあわせて、アプリをそれまでのもの
 
 アップデート方法は以下のようなビデオで説明されています。しかし、ここで注意しなければならないのは、Over The Airのアップデートに対応していないものが存在するということです。
 
-[Updating your COOKOO Watch&#39;s Firmware — YouTube](http://www.youtube.com/watch?v=lP9sTserYXo)
+{{< deadlink "http://www.youtube.com/watch?v=lP9sTserYXo" >}}Updating your COOKOO Watch&#39;s Firmware — YouTube{{< /deadlink >}}
 
 下記のページに詳しく書いてありますが、ファームウェアが古いものだとアップデートができないとのこと。
 

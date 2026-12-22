@@ -13,7 +13,7 @@ slug: "c19b76ec-fff0-4940-9716-394173a544b5"
 
 なんと、それが日本語化されたそうです。
 
-[Blogot: coComment 日本語版ベールを脱ぐ](http://www.blogot.com/got/2006/11/cocomment.html)
+[Blogot: coComment 日本語版ベールを脱ぐ](https://web.archive.org/web/20070123034210/http://www.blogot.com/got/2006/11/cocomment.html)
 
 > ネットエイジは今年はサービスローンチのラッシュだ。Saaf, TAGGY, Tila と続いてネットエイジの Web2.0 的サービスの第４弾である coComment 日本語版を本日リリースした。
 

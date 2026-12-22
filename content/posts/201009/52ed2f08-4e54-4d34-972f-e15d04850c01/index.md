@@ -10,7 +10,7 @@ slug: "52ed2f08-4e54-4d34-972f-e15d04850c01"
 
 iPadでもiBook Storeでは多くの書籍が売られていて、日本語圏の本がほぼないのが残念。でも、iPadでは多くの電子書籍がアプリとして売られている。やっぱり紙ベースのような操作感を目指しつつアプリにして販売しているものが多い。けれども、ここで特に着目したいのは、The elements と Alice for the iPadという２つのアプリ。
 
-The elements([アプリ紹介記事](http://www.yosukesugahara.com/diary/mac/ipadthe-elements.html))は元素周期表のアプリで、Alice for the iPad([アプリ紹介記事](http://ipad.news-walker.net/archives/693.php))は不思議の国のアリス。どちらも有名なアプリなので知っている方が多いと思いますので詳しい説明は割愛しますが、こういうものも”電子書籍”の範囲内に含めて考えていかなければならない気がしているのです。
+The elements([アプリ紹介記事](https://web.archive.org/web/20100413142838/http://www.yosukesugahara.com/diary/mac/ipadthe-elements.html))は元素周期表のアプリで、Alice for the iPad([アプリ紹介記事](https://web.archive.org/web/20101106205519/http://ipad.news-walker.net/archives/693.php))は不思議の国のアリス。どちらも有名なアプリなので知っている方が多いと思いますので詳しい説明は割愛しますが、こういうものも”電子書籍”の範囲内に含めて考えていかなければならない気がしているのです。
 
 もちろん、今の紙で売られている書籍に関しても、デジタル端末で読めるという選択肢があってもいいと思います。でも、それだけでは何も電子書籍でなくても、たとえば会員制のWEBページとかでもいいんじゃないかと思うのです。
 

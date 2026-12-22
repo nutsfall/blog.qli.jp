@@ -6,7 +6,7 @@ slug: "6152d7da-835c-4acd-b017-5cbb538cc48c"
 ---
 > The opportunities in front of Twitter are exciting, and we couldn’t be happier about bringing our team’s expertise to a product that reaches hundreds of millions of users around the globe. Plus, the people at Twitter are genuinely nice folks who share our vision for making sharing simpler.
 
-> [Posterous is Joining the Flock at Twitter](http://blog.posterous.com/big-news)
+> [Posterous is Joining the Flock at Twitter](https://web.archive.org/web/20120314143210/http://blog.posterous.com/big-news)
 
 PosterousがTwitterに買収されることになりました。しばらく、サービスとしてのPosterousは継続することになっていますが、遅かれ早かれクロージングに向かうのだと思います。
 

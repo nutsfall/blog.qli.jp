@@ -14,7 +14,7 @@ AirPods Maxは2020年12月に発売されたのと同時に導入し、特に新
 
 ノイズキャンセリング性能を最重視した上で、オーバーイヤーヘッドフォンを選びたい。まず初めに定番のQuiet Comfortを中心に検討を始めました。Quiet Comfortのノイズキャンセリング性能はもちろん信頼しているのですが、過去BOSEの低音に酔ったという悪い経験があります。それもあり、店頭で今の最新機種であるQC45を試し聞きしたところ、自分にとってあまり好ましいと思える音ではなかったので、選択肢から外すことに。
 
-[QuietComfort 45 Headphones | ボーズ](https://www.bose.co.jp/ja_jp/products/headphones/noise_cancelling_headphones/quietcomfort-headphones-45.html#v=qc45_black)
+[QuietComfort 45 Headphones | ボーズ](https://web.archive.org/web/20220713202857/https://www.bose.co.jp/ja_jp/products/headphones/noise_cancelling_headphones/quietcomfort-headphones-45.html#v=qc45_black)
 
 そこで選ばれたのはWH-1000XM5でした。もともとソニーの音には馴染みがあり、むしろ好んで聴いていたこともあり、この選択はさほど難しくはありませんでした。
 

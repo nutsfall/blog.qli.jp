@@ -15,11 +15,11 @@ slug: "6f424289-0078-43e9-bd55-9cd9688ae34c"
 対応しているサービスを紹介していきたいと思います。
 
 *   [twitter](https://twitter.com/) — マイクロブログの代表格。最近はtwitter検索を強化していっていますね。
-*   [jaiku](http://jaiku.com/) — Googleに買収されたマイクロブログサービス。つい先日からGoogle App Engineで運営されています。
+*   [jaiku](https://web.archive.org/web/20090314081447/http://www.jaiku.com/?) — Googleに買収されたマイクロブログサービス。つい先日からGoogle App Engineで運営されています。
 *   [Tumblr](http://www.tumblr.com/) — Tumblrというジャンルを確立した、といっても過言ではないサービス。リブログの発明は革新的とも言えます。
-*   [nowa](http://nowa.jp/) — もうすぐ終わってしまうLivedoorの次世代ブログ。コミュニティが特徴的でした。
-*   [wassr](http://wassr.jp/) — 和製マイクロブログサービス。早い段階でIM対応などを行ったためか、twitterがメンテナンスしたときなどの避難場所として活用されました。
-*   [identi.ca](http://identi.ca/) — オープンソースマイクロブログプラットフォーム [Laconi.ca](http://laconi.ca/)で運営されているサービス。APIがtwitter互換という特徴があります。
-*   [jisko](http://jisko.net/) — スペインで運営されているスペイン語マイクロブログサービス。
+*   [nowa](https://web.archive.org/web/20090315032443/http://nowa.jp/) — もうすぐ終わってしまうLivedoorの次世代ブログ。コミュニティが特徴的でした。
+*   [wassr](https://web.archive.org/web/20090316033416/http://wassr.jp/) — 和製マイクロブログサービス。早い段階でIM対応などを行ったためか、twitterがメンテナンスしたときなどの避難場所として活用されました。
+*   [identi.ca](https://web.archive.org/web/20090314052227/http://identi.ca/) — オープンソースマイクロブログプラットフォーム {{< deadlink "http://laconi.ca/" >}}Laconi.ca{{< /deadlink >}}で運営されているサービス。APIがtwitter互換という特徴があります。
+*   [jisko](https://web.archive.org/web/20081122024237/http://www.jisko.net./) — スペインで運営されているスペイン語マイクロブログサービス。
 
 まさに盛りだくさんでお腹いっぱいという感じ。twitterのタイムラインの流れだけ異常に速いので、twitter以外のクライアントとして活用しています。

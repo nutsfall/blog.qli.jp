@@ -12,7 +12,7 @@ slug: "df8947ca-6efb-4434-aea8-fff70f6483c1"
 
 > 結構前に知り合いの先輩がTwitterで「Thingsいい」ってつぶやいていて、「何のことかいな？」と思っていたんだけどこれだったのか！
 
-> [From [メーラーのようにフォルダで管理できるGTDツール『Things』 | CREAMU](http://blog.creamu.com/mt/2008/09/gtdthings.html)]
+> [From [メーラーのようにフォルダで管理できるGTDツール『Things』 | CREAMU](https://web.archive.org/web/20080905185536/http://blog.creamu.com/mt/2008/09/gtdthings.html)]
 
 GTDのタスク管理ツールでThingsという名前で、ログインしてみると何かに似ている･･･。あれれ？と思ってたら、これでした。
 

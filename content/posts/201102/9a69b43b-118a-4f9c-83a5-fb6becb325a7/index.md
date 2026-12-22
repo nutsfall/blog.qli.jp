@@ -18,9 +18,9 @@ slug: "9a69b43b-118a-4f9c-83a5-fb6becb325a7"
 
 「これ書きたいな」と思ったら、書きたいテーマを[OmniFocus](http://www.omnigroup.com/products/omnifocus/)に入れます。GTDのタスクとして「これを書く」ってしないと書くことを忘れがちなので。
 
-レビュー記事などを書くときには、内容を膨らますために、[Evernote](http://www.evernote.com/about/intl/jp/)や[モレスキン](http://www.moleskine.co.jp/)を使います。どちらかは必ず使える状態にしてあります。これは、ユビキタスキャプチャーですね。簡単なキーワードだったらとりあえずiPhoneの”メモ”に書いておいて、あとでEvernoteに転記するとかもやりますが。
+レビュー記事などを書くときには、内容を膨らますために、[Evernote](https://web.archive.org/web/20110125004356/http://www.evernote.com/about/intl/jp/)や[モレスキン](http://www.moleskine.co.jp/)を使います。どちらかは必ず使える状態にしてあります。これは、ユビキタスキャプチャーですね。簡単なキーワードだったらとりあえずiPhoneの”メモ”に書いておいて、あとでEvernoteに転記するとかもやりますが。
 
-自分の意見記事を書くときは、頭の中のもやもやを一度展開する必要があるので、マインドマップで書きます。今使っているのは [mindmeister](http://www.mindmeister.com/) ですね。[MindNode](http://mindnode.com/jp/)も使っていたのですが、乗り換えてしまいました。
+自分の意見記事を書くときは、頭の中のもやもやを一度展開する必要があるので、マインドマップで書きます。今使っているのは [mindmeister](http://www.mindmeister.com/) ですね。[MindNode](https://web.archive.org/web/20110123182416/http://mindnode.com/jp/)も使っていたのですが、乗り換えてしまいました。
 
 ## ブログを書く
 

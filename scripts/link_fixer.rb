@@ -1,12 +1,16 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# 記事本文の Markdown リンク `[テキスト](URL)` を、指定した一覧に従って直す（ADR-0022）。
+# 記事本文のリンクを、指定した一覧に従って直す（ADR-0022, ADR-0025）。
 #
-#   ref なし: リンクだった跡だけ残す → {{< deadlink "URL" >}}テキスト{{< /deadlink >}}
-#   ref あり: ブログ内の記事に繋ぎ直す → [テキスト]({{< ref "posts/YYYYMM/UUID" >}})
+#   to も ref もなし: リンクだった跡だけ残す → {{< deadlink "URL" >}}テキスト{{< /deadlink >}}
+#   to あり:          別のURL（Wayback Machineの保存版など）に繋ぐ → [テキスト](to)
+#   ref あり:         ブログ内の記事に繋ぎ直す → [テキスト]({{< ref "posts/YYYYMM/UUID" >}})
 #
-# 入力JSON: [{"path": "content/posts/YYYYMM/UUID/index.md", "url": "http://...", "ref": "posts/YYYYMM/UUID"}, ...]
+# 対象は `[テキスト](URL)`、`<URL>`、地の文に書かれた素のURL。素のURLはURL自体をテキストにする。
+# 画像の参照先とフロントマターは対象外。
+#
+# 入力JSON: [{"path": "content/posts/YYYYMM/UUID/index.md", "url": "http://...", "to": "https://..."}, ...]
 #
 # 1件でも適用できないもの（リンクが見つからない・ref先がない等）があれば、何も書き換えずに終了する。
 #
@@ -27,7 +31,7 @@ contents = {}
 changes = []
 
 fixes.each do |fix|
-  path, url, ref = fix.values_at('path', 'url', 'ref')
+  path, url, ref, to = fix.values_at('path', 'url', 'ref', 'to')
   file = ROOT / path
   unless file.file?
     errors << "ファイルがない: #{path}"
@@ -37,20 +41,33 @@ fixes.each do |fix|
     errors << "ref先の記事がない: #{ref} (#{path})"
     next
   end
-  contents[path] ||= file.read(encoding: 'UTF-8')
+  contents[path] ||= file.read(encoding: 'UTF-8').partition(/\A---\n.*?\n---\n/m)
 
-  # テキスト内の対になった [] と改行は許し、空行はまたがない。
-  # 画像 ![]() は対象外。URLの後ろの "title" 属性は落とす
-  link_re = /(?<!!)\[(?<text>(?:\\.|(?!\n\s*\n)[^\[\]\\]|\[\g<text>\])+)\]\(#{Regexp.escape(url)}(?:[ \t]+"[^"\n]*")?\)/
+  target = ref ? %({{< ref "#{ref}" >}}) : to&.gsub(/[()\s]/) { |c| format('%%%02X', c.ord) }
+  rewrite = ->(text) { target ? "[#{text}](#{target})" : %({{< deadlink "#{url}" >}}#{text}{{< /deadlink >}}) }
+
+  # 記事側では & が &amp; と書かれていることもある
+  url_re = Regexp.escape(url).gsub('&', '&(?:amp;)?')
+  # テキスト内の対になった [] と改行は許し、空行はまたがない。URLの後ろの "title" 属性は落とす
+  link_re = /(?<!!)\[(?<text>(?:\\.|(?!\n\s*\n)[^\[\]\\]|\[\g<text>?\])+)\]\(<?#{url_re}>?(?:[ \t]+"[^"\n]*")?\)/
+  auto_re = /<#{url_re}>/
+  # 他のリンクのテキストやURLの一部、ショートコードの引数は除く
+  bare_re = %r{(?<![\w/\[("'=<>\}])#{url_re}(?![\w/\-?=&%#~+:@]|[.,;][\w/]|[^\[\]\n]*\]\()}
+
   count = 0
-  contents[path] = contents[path].gsub(link_re) do
-    before = Regexp.last_match(0)
-    text = before[1...before.rindex("](#{url}")].strip
-    count += 1
-    after = ref ? %([#{text}]({{< ref "#{ref}" >}})) : %({{< deadlink "#{url}" >}}#{text}{{< /deadlink >}})
-    changes << [path, before, after]
-    after
+  body = contents[path][2]
+  [link_re, auto_re, bare_re].each do |re|
+    body = body.gsub(re) do
+      m = Regexp.last_match
+      before = m[0]
+      text = re == link_re ? before[1...before.rindex(/\]\(<?#{url_re}/)].strip : url
+      count += 1
+      after = rewrite.call(text)
+      changes << [path, before, after]
+      after
+    end
   end
+  contents[path][2] = body
   errors << "リンクが見つからない: #{url} (#{path})" if count.zero?
 end
 
@@ -65,5 +82,5 @@ end
 if dry_run
   puts '(dry-run: 書き換えていない)'
 else
-  contents.each { |path, text| (ROOT / path).write(text) }
+  contents.each { |path, text| (ROOT / path).write(text.join) }
 end

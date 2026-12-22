@@ -20,6 +20,6 @@ Skypeoutはもうskypeから買っているのでそれほどでも。無料で�
 
 あ、そうそう、今のところ、Mozilla系ではJavascriptエラーでmyloがバスケットに入りません。IE系で試してみてください。mozillaでだめってことはsafariでもきっとダメってことで、Macの人は買えないじゃないの？
 
-[So-net blog:平日更新 日刊“mylo”:本日より、“mylo”ブラック、販売開始です！！](http://blog.so-net.ne.jp/mylo/2006-12-12)
+{{< deadlink "http://blog.so-net.ne.jp/mylo/2006-12-12" >}}So-net blog:平日更新 日刊“mylo”:本日より、“mylo”ブラック、販売開始です！！{{< /deadlink >}}
 
 > 本日12月12日（火）から、来年の4月2日（月）までの期間に、“mylo”をご購入くださったステキなあなたへ、“mylo”をより楽しく使っていただくためのキャンペーンを実施いたします！！

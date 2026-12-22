@@ -23,7 +23,7 @@ Jobs氏のいないWWDC09が開幕しました。keynoteで最後に登場する
 
 ## Snow Leopard
 
-Snow Leopardについては詳細がすでに発表されていますので、ほとんどおさらいということで。発売は9月。価格は$29。後出しじゃんけんで、Windows7よりも一ヶ月ほどはやいリリースかつ安い価格設定になっています。日本での価格はまだ発表されていません。あわせて[Mac OS Xのサイト](http://www.apple.com/jp/macosx/)もSnow Leopard仕様に変わっています。
+Snow Leopardについては詳細がすでに発表されていますので、ほとんどおさらいということで。発売は9月。価格は$29。後出しじゃんけんで、Windows7よりも一ヶ月ほどはやいリリースかつ安い価格設定になっています。日本での価格はまだ発表されていません。あわせて[Mac OS Xのサイト](https://web.archive.org/web/20090622191458/http://www.apple.com/jp/macosx/)もSnow Leopard仕様に変わっています。
 
 なお、Safari 4がGA版としてリリースされています。
 

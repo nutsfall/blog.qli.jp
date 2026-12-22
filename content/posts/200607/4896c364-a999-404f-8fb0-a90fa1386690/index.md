@@ -7,7 +7,7 @@ slug: "4896c364-a999-404f-8fb0-a90fa1386690"
 
 未だに現役ぎりぎりで使っている(でもたまに存在を忘れかけている)CLIE TH55 なのですが、さすがに世代交代の時期のような気もしてネット検索していると、Palm TX2 のウワサにたどり着きました。
 
-[PalmFan](http://www.palmfan.com/old_news/2006-05-2.phtml)
+[PalmFan](https://web.archive.org/web/20080428111956/http://www.palmfan.com/old_news/2006-05-2.phtml)
 
 > ■ 【Rumor】4GB フラッシュメモリーを搭載する TX2 が年末にリリース？
 >

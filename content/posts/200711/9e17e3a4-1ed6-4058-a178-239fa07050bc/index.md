@@ -10,6 +10,6 @@ Dashboardよりも多岐にわたった素晴らしいGadgetたちがそろっ�
 
 ただし、いつものGoogleの常で、まず英語版ということなのかも。Macの場合は言語リソースがあるかないかの違いしかないはずなので、正式版公開時みたいな国際版を一気にリリースということもあるかも。Googleアップデートを立ち上げて待機ですね。
 
-[Google Gadgets Makes The Move To Mac — Profy.Com](http://www.profy.com/2007/11/28/google-gadgets-makes-the-move-to-mac/)
+[Google Gadgets Makes The Move To Mac — Profy.Com](https://web.archive.org/web/20080116211405/http://www.profy.com/2007/11/28/google-gadgets-makes-the-move-to-mac/)
 
 > The new desktop software will require version 10.4 or higher of OS X. Once the update is complete, the process of finding and installing new gadgets is a breeze.

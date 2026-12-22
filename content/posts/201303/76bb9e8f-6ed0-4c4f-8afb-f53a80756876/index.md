@@ -14,4 +14,4 @@ slug: "76bb9e8f-6ed0-4c4f-8afb-f53a80756876"
 
 東急東横線跡地には、巨大ビルが立つ。渋谷が変化する序章が終わったばかりだ。
 
-[NAVERまとめ](http://matome.naver.jp/odai/2134526576627363201)
+[NAVERまとめ](https://web.archive.org/web/20130321040307/http://matome.naver.jp/odai/2134526576627363201)

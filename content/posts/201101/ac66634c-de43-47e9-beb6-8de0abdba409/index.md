@@ -4,7 +4,7 @@ date: "2011-01-30T14:26:19.000Z"
 tags: ["android-au", "kddi", "arashi"]
 slug: "ac66634c-de43-47e9-beb6-8de0abdba409"
 ---
-KDDIがAndroid auで作成したCM、65本を[Android au サイト](http://android-au.jp/)で公開しています。
+KDDIがAndroid auで作成したCM、65本を[Android au サイト](https://web.archive.org/web/20110130215738/http://android-au.jp/)で公開しています。
 
 これまで複数のAndroid端末が登場したわけですが、CMでは主にブランドイメージを訴求することが多くて “そもそもAndroidを搭載した端末で何ができるのか” すらもうまく伝わってない状態だったわけですが、今回のAndroid auでは、嵐を使ったデモンストレーションのCMになっていて、とても分かりやすくなっています。
 

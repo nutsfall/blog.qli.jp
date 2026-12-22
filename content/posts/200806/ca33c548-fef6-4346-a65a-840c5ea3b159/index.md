@@ -4,7 +4,7 @@ date: "2008-06-23T16:03:13.000Z"
 tags: ["iphone-3g", "softbank"]
 slug: "ca33c548-fef6-4346-a65a-840c5ea3b159"
 ---
-6月23日、SoftbankのiPhone 3Gのサービス内容が明らかになりました。簡単にまとめておきます。具体的にはSoftbankの[ニュースリリース](http://www.softbankmobile.co.jp/ja/news/press/2008/20080623_02/index.html)をご覧ください。(追記などがあればこのページに順次追加していきます)
+6月23日、SoftbankのiPhone 3Gのサービス内容が明らかになりました。簡単にまとめておきます。具体的にはSoftbankの[ニュースリリース](https://web.archive.org/web/20080626071447/http://www.softbankmobile.co.jp/ja/news/press/2008/20080623_02/index.html)をご覧ください。(追記などがあればこのページに順次追加していきます)
 
 **1\. 料金**：料金プランは専用料金プランとなり、ホワイトプラン(i)、ブループラン(i)、オレンジプラン(i)が契約できるようになるそうです。なおパケット定額フル(i)と”S!ベーシックパック(i)に加入必須だそうです。
 

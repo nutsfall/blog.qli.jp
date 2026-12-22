@@ -4,7 +4,7 @@ date: "2010-07-22T08:33:31.000Z"
 tags: ["ipad", "web-design", "apple"]
 slug: "723fd845-8493-40b8-928c-d9ccfef04ac3"
 ---
-久しぶりにApple Store Ginzaでのセミナーに行ってきました。テーマは”[iPadのデザイン](http://east.webdirections.org/blog/wde-ex11/)”。講師は iA CEOのOliver Reichensteinさん。名前はドイツ語読みなのかな。
+久しぶりにApple Store Ginzaでのセミナーに行ってきました。テーマは”[iPadのデザイン](https://web.archive.org/web/20100622014518/http://east.webdirections.org/blog/wde-ex11/)”。講師は iA CEOのOliver Reichensteinさん。名前はドイツ語読みなのかな。
 
 今回のセミナーは、WDE、Web Deigning Eastの紹介を含めたイベントということで。昨年これ参加しましたがとっても得るものが多くてすばらしいイベントでした。今年は11月13–16日の4日間かけて行われるとのことです。
 

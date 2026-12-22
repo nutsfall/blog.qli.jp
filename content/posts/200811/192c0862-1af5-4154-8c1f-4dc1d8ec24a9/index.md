@@ -4,7 +4,7 @@ date: "2008-11-16T12:42:28.000Z"
 tags: ["digital-native", "nhk", "twitter"]
 slug: "192c0862-1af5-4154-8c1f-4dc1d8ec24a9"
 ---
-[NHKのデジタルネイティブ](http://www.nhk.or.jp/digitalnative/)を見ました。
+{{< deadlink "http://www.nhk.or.jp/digitalnative/" >}}NHKのデジタルネイティブ{{< /deadlink >}}を見ました。
 
 最初の放送前にTwitterで騒がれていてなんのことか分からなかったのですが、終わった後NHKの番組だったことを知り、再放送を録画していました。
 

@@ -16,9 +16,9 @@ Archiveという機能はGmailにあるアーカイブと同じです。Inboxに
 
 このアーカイブ機能、すでにThunderbirdも実装していることをみると、メールクライアントには必須の機能になっていくような気がするので、もしかすると次のMail.app(OSX用)だったり、MobileMail.app (iPhone用)でもこのArchiveボタンが実装されるのかもしれません。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20100515125958/http://www.skitch.com/)!
 
 リンク:
 
-*   [MobileMe Beta FAQ](http://support.apple.com/kb/HT4035) ( in Apple Support )
-*   [MobileMe News : The Next MobileMe Mail. Now in Beta](http://www.apple.com/mobileme/news/2010/05/the-next-mobileme-mail-now-in-beta.html)
+*   [MobileMe Beta FAQ](https://web.archive.org/web/20100516150747/http://support.apple.com/kb/HT4035) ( in Apple Support )
+*   [MobileMe News : The Next MobileMe Mail. Now in Beta](https://web.archive.org/web/20100515144717/http://www.apple.com/mobileme/news/2010/05/the-next-mobileme-mail-now-in-beta.html)

@@ -22,6 +22,6 @@ slug: "a193fe26-f71e-404a-9e85-22c0e19ca565"
 
 自分のユーザ情報を取得を行います。URLは [http://twitter.com/users/{your_user_id}.xml](http://twitter.com/users/%7Byour_user_id%7D.xml) です。XMLなのですが、そこにあるcreated_atという項目が始めた時間です。UTCなので9時間足してあげましょう。（プログラマの人ならわかりますね、あれです）
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090225104125/http://www.skitch.com/)!
 
-もっと気軽に[すたったー](http://statter.hoge.in/)というサービスを使うのもいいかもですね。
+もっと気軽に[すたったー](https://web.archive.org/web/20090218233739/http://statter.hoge.in/)というサービスを使うのもいいかもですね。

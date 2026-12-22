@@ -7,7 +7,7 @@ slug: "5416092e-e7cf-4e23-bcea-8487b8d4de4e"
 
 わりと昔の記事になるけど、文字化けしてしまっている Gmail の文字化けを直す方法が紹介されていた。
 
-[» 携帯バージョン gmail の文字化けをなおす方法](http://ido.nu/kuma/2007/01/05/how-to-avoid-gmail-mobile-mojibake-problem/):
+[» 携帯バージョン gmail の文字化けをなおす方法](https://web.archive.org/web/20070125220941/http://ido.nu/kuma/2007/01/05/how-to-avoid-gmail-mobile-mojibake-problem/):
 
 > いままで au 携帯から Gmail が文字化けの対処法 で見ていたのだけれど、なんとかならないかなーと電車の中でいじっていたら文字化けを回避する方法を見つけた。
 >
@@ -25,11 +25,11 @@ slug: "5416092e-e7cf-4e23-bcea-8487b8d4de4e"
 
 google reader も
 
-> [http://www.google.com/reader/m/](http://www.google.com/reader/m/)
+> {{< deadlink "http://www.google.com/reader/m/" >}}http://www.google.com/reader/m/{{< /deadlink >}}
 
 というモバイル用のページがあるのだけど、こちらも
 
-> [https://www.google.com/reader/m/](https://www.google.com/reader/m/)
+> {{< deadlink "https://www.google.com/reader/m/" >}}https://www.google.com/reader/m/{{< /deadlink >}}
 
 にすることで文字化けが解消された。
 

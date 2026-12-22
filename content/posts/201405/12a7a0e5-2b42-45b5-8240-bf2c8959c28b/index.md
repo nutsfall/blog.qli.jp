@@ -14,6 +14,6 @@ Private beta からずっと使ってきましたが、Private beta の間に、
 
 と、同時にiBook Storeにて、ユーザーマニュアルが公開されています。英語ですが、気になる方は読んでみるのもいいでしょう。
 
-[The Omni GroupのOmniFocus 2 for Mac User Manualを iBooks で](https://itunes.apple.com/jp/book/omnifocus-2-for-mac-user-manual/id879128062?mt=11)
+{{< deadlink "https://itunes.apple.com/jp/book/omnifocus-2-for-mac-user-manual/id879128062?mt=11" >}}The Omni GroupのOmniFocus 2 for Mac User Manualを iBooks で{{< /deadlink >}}
 
 なお、Omnifocus 2 for Mac はいまのところ英語版のみのようです。

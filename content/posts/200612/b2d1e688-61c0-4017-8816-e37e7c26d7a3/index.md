@@ -10,6 +10,6 @@ BlueDotもしてたので知っているかたもいるかと思いますが、�
 
 ぜひ、一言だけでもメッセージください。
 
-[blogから愛用のIMにメッセージを届ける — Plugoo | caramel*vanilla](http://caramel-tea.com/2006/12/plugoo/)
+[blogから愛用のIMにメッセージを届ける — Plugoo | caramel*vanilla](https://web.archive.org/web/20070922175418/http://caramel-tea.com/2006/12/plugoo/)
 
 > こんなのが欲しかった!といえるとっても便利で楽しいサービスです。

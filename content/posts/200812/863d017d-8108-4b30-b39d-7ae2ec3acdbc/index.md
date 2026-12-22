@@ -4,7 +4,7 @@ date: "2008-12-09T22:58:16.000Z"
 tags: ["apple", "iphone", "headphones"]
 slug: "863d017d-8108-4b30-b39d-7ae2ec3acdbc"
 ---
-新iPodシリーズとともに発表された[Apple In-Ear Headphones with Remote and Mic](http://store.apple.com/jp/product/MA850G/A?mco=Mjg3OTcwOQ)。２つのドライバを使い、マイク付きのヘッドフォンが１万円程度で販売されるとあって、注目している商品のひとつだったんですが、発売がとても遅れています。
+新iPodシリーズとともに発表された[Apple In-Ear Headphones with Remote and Mic](https://web.archive.org/web/20081206015508/http://store.apple.com/jp/product/MA850G/A?mco=Mjg3OTcwOQ)。２つのドライバを使い、マイク付きのヘッドフォンが１万円程度で販売されるとあって、注目している商品のひとつだったんですが、発売がとても遅れています。
 
 今日、渋谷に出たついでにApple Storeで聞いてみたのですが、もしかすると年内の入荷はないかもしれない、とのこと。Onlineでも２−３週となっていて３週目となると12月30日ですから、今年中に手に入れるのは不可能かもしれません。
 

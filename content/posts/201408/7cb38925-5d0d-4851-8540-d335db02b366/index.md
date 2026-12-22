@@ -18,7 +18,7 @@ Appleが9月9日に発表会を行うという噂が Re/code を始め、さま�
 
 でした。この時は、スタンダードなiPhone 5sとカラフルな5cが発表されました。
 
-*   TechCrunch: [Apple、9月10日のiPhoneイベント招待状を報道陣に発送](http://jp.techcrunch.com/2013/09/04/20130903apples-september-10-iphone-event-now-official-as-invites-sent-to-press/)
+*   TechCrunch: [Apple、9月10日のiPhoneイベント招待状を報道陣に発送](https://web.archive.org/web/20140213094516/http://jp.techcrunch.com/2013/09/04/20130903apples-september-10-iphone-event-now-official-as-invites-sent-to-press/)
 
 ## 秋の発表会
 

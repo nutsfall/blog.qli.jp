@@ -18,4 +18,4 @@ slug: "ce821a84-524b-4658-bd03-3d3108126dc5"
 
 いよいよ最終話、どんな展開で終わっていくのか、とても楽しみだ。
 
-[岩井俊二監督×蒔田彩珠の新作縦型ドラマ『檸檬色の夢』 - VISION｜スマホ特化のLINE NEWSオリジナル縦型動画コンテンツ](https://news.line.me/lp/vision/series/lemon)
+[岩井俊二監督×蒔田彩珠の新作縦型ドラマ『檸檬色の夢』 - VISION｜スマホ特化のLINE NEWSオリジナル縦型動画コンテンツ](https://web.archive.org/web/20230405141926/https://news.line.me/lp/vision/series/lemon)

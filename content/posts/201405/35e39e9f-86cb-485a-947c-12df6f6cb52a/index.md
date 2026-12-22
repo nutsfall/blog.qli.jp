@@ -38,7 +38,7 @@ iTunes Matchでは、Genus mixもiTunes Match用のものに更新されるた�
 2.  Genusをアップデート
 3.  iTunes Match をオン
 
-*   [Thanks Brad on Apple Discussion](https://discussions.apple.com/message/22807360#22807360)
+*   {{< deadlink "https://discussions.apple.com/message/22807360#22807360" >}}Thanks Brad on Apple Discussion{{< /deadlink >}}
 
 Genusをあらかじめオフにしておくという案もあるようですが、そちらは実施したことがありません。
 

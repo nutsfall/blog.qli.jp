@@ -6,7 +6,7 @@ slug: "972cf512-96ec-477f-bf87-00725a486492"
 ---
 Adobe Revelをしばらく使ってみています。
 
-*   Adobe Revel [https://www.adoberevel.com](https://www.adoberevel.com)
+*   Adobe Revel [https://www.adoberevel.com](https://web.archive.org/web/20140222233316/http://www.adoberevel.com/)
 
 Adobe Revel というのは、Adobeがやっている写真保管サービスで、サービスが発表された当初は Adobe Carousel という名前でした。それ以前からAdobe IDはもっていて、サービスがリリースされたと同時にアカウントは作っていたのですが、当時は有料サービスということもあり必要性を感じられず放置していました。
 

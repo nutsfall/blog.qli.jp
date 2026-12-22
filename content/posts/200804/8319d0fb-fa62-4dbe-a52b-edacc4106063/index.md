@@ -4,7 +4,7 @@ date: "2008-04-08T21:12:05.000Z"
 tags: ["google-app-engine", "python"]
 slug: "8319d0fb-fa62-4dbe-a52b-edacc4106063"
 ---
-Google App Engineがリリースされて、軽くさわってみましたのでレビューというかそんな感じで書きたいと思います。なお、ソースその他はここでは載せませんのでご了承ください。([こちら](http://hiroqli.blogspot.com/2008/04/google-app-engine.html)に書きました)
+Google App Engineがリリースされて、軽くさわってみましたのでレビューというかそんな感じで書きたいと思います。なお、ソースその他はここでは載せませんのでご了承ください。({{< deadlink "http://hiroqli.blogspot.com/2008/04/google-app-engine.html" >}}こちら{{< /deadlink >}}に書きました)
 
 Google App Engineは、SDKと公開用インフラをセットにしたパックです。Mac版SDKはインストーラが準備されていて、SDKの中に確認用サーバが同梱されているのですぐに開発を始めることができます。SDKで他に必須なものはpython 2.5以上のみなので、Leopardだと他に準備する必要があるものはありません。
 

@@ -16,12 +16,12 @@ Twitterの方でフォローしていただいている方は、最近Touch Diam
 
 ## Skype 2.5 for WM
 
-iPhoneユーザの多くが待ち望んでいるSkype for iPhoneですが、こちらはWindows Mobile用。Skype 4 for Windowsでは SkypeMeがなくなるなど多くの変更を行ったSkypeですが、こちらはどうなるのでしょうね？([リンク](http://share.skype.com/sites/en/2009/02/skype_for_windows_mobile_25_go.html))
+iPhoneユーザの多くが待ち望んでいるSkype for iPhoneですが、こちらはWindows Mobile用。Skype 4 for Windowsでは SkypeMeがなくなるなど多くの変更を行ったSkypeですが、こちらはどうなるのでしょうね？([リンク](https://web.archive.org/web/20090217211928/http://share.skype.com/sites/en/2009/02/skype_for_windows_mobile_25_go.html))
 
 ## Idou
 
-かつて日本の東京あたりにあったキャリアの名前ではありません。Sony Ericssonの新しい端末です。これまで、Cyber-shotブランドとWalkmanブランドの２つのブランドを使った商品展開をしてきたソニエリですが、これはそれをひとつに統合したものだということです。発売は2009年夏を予定。ソニエリの方向性を示すフラッグシップ端末といったところでしょうか。([リンク](http://www.sonyericsson.com/idou/))
+かつて日本の東京あたりにあったキャリアの名前ではありません。Sony Ericssonの新しい端末です。これまで、Cyber-shotブランドとWalkmanブランドの２つのブランドを使った商品展開をしてきたソニエリですが、これはそれをひとつに統合したものだということです。発売は2009年夏を予定。ソニエリの方向性を示すフラッグシップ端末といったところでしょうか。({{< deadlink "http://www.sonyericsson.com/idou/" >}}リンク{{< /deadlink >}})
 
 ## Touch Diamond2
 
-HTCの誇るTouch Diamondの後継端末。前回よりもディスプレイが大型化し、さらに洗練されている印象があります。こちらは2009年Q2の早い時期とのことなので、夏くらいには出てくる感じになるのでしょうか？なお、TouchProの後継[Touch Pro2](http://www.htc.com/www/product/touchpro2/)も発表されています。([リンク](http://www.htc.com/www/product/touchdiamond2/))
+HTCの誇るTouch Diamondの後継端末。前回よりもディスプレイが大型化し、さらに洗練されている印象があります。こちらは2009年Q2の早い時期とのことなので、夏くらいには出てくる感じになるのでしょうか？なお、TouchProの後継{{< deadlink "http://www.htc.com/www/product/touchpro2/" >}}Touch Pro2{{< /deadlink >}}も発表されています。({{< deadlink "http://www.htc.com/www/product/touchdiamond2/" >}}リンク{{< /deadlink >}})

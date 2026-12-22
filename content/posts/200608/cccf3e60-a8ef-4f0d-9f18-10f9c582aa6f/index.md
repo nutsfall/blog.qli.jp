@@ -11,5 +11,5 @@ slug: "cccf3e60-a8ef-4f0d-9f18-10f9c582aa6f"
 プライベートな知人関係にも mixi 通じて呼びかける予定なので、あまり数は期待しないようにお願いします。
 
 VOX へは以下の URL を参考にしてください：  
-[http://team-jp.vox.com/library/post/vox%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D.html](http://team-jp.vox.com/library/post/vox%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D.html)  
-[http://www.sixapart.jp/vox/](http://www.sixapart.jp/vox/)
+[http://team-jp.vox.com/library/post/vox%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D.html](https://web.archive.org/web/20060813120430/http://team-jp.vox.com/library/post/vox%E3%81%B8%E3%82%88%E3%81%86%E3%81%93%E3%81%9D.html)  
+[http://www.sixapart.jp/vox/](https://web.archive.org/web/20060821000408/http://www.sixapart.jp/vox/)

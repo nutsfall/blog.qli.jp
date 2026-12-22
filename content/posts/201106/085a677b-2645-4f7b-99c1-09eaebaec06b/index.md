@@ -8,7 +8,7 @@ iPhoneアプリである Qik Video が6月4日付けでバージョンアップ�
 
 そのQikですが、先日Skypeに買収されました（ということはいずれMicrosoftになるんですかね、これ…）。先日Qik Videoというアプリが、Qik名義とSkype名義で出されました。
 
-Uploaded with [Skitch](http://skitch.com)!
+Uploaded with [Skitch](https://web.archive.org/web/20110604095121/https://skitch.com/)!
 
 Skype名義のQik Videoは、これからのQikアプリです。そして、Qik名義のQik videoは、既存のQikユーザーのためのものです。Qikユーザーは、このQik名義のものからSkype名義のものへ、データを移行することができます。
 

@@ -4,7 +4,7 @@ date: "2006-06-30T11:19:56.000Z"
 tags: ["vaio", "sony"]
 slug: "d0648d2a-62c2-4421-ba84-303c5fd76302"
 ---
-[i d e a * i d e a — ゼロスピンドル！（VAIO type Uを見てきたよの巻）](http://www.ideaxidea.com/archives/2006/06/vaio_type_u.html)
+[i d e a * i d e a — ゼロスピンドル！（VAIO type Uを見てきたよの巻）](https://web.archive.org/web/20060917101342/http://www.ideaxidea.com/archives/2006/06/vaio_type_u.html)
 
 > ゼロスピンドルーーー！！！！！ってジョジョのスタンドみたいに叫びたい、という話はどうでもいいとして、先日のデジタルスタイル会議のご縁もあって、SONY VAIO type Uのゼロスピンドルモデルを見に行ってきました。
 

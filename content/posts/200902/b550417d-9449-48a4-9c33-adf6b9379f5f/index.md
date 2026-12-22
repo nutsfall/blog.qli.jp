@@ -5,7 +5,7 @@ tags: ["google-latitude", "location-sharing"]
 slug: "b550417d-9449-48a4-9c33-adf6b9379f5f"
 ---
 
-多くのサービスの停止を発表した Google が新サービス [google latitude](http://www.google.com/latitude/)を発表しました。( [Google Blog](http://googleblog.blogspot.com/2009/02/see-where-your-friends-are-with-google.html) / [Google Mobile Blog](http://googlemobile.blogspot.com/2009/02/locate-your-friends-in-real-time-with.html))
+多くのサービスの停止を発表した Google が新サービス {{< deadlink "http://www.google.com/latitude/" >}}google latitude{{< /deadlink >}}を発表しました。( [Google Blog](http://googleblog.blogspot.com/2009/02/see-where-your-friends-are-with-google.html) / [Google Mobile Blog](http://googlemobile.blogspot.com/2009/02/locate-your-friends-in-real-time-with.html))
 
 友だちの現在地が一目でわかるサービスで、Google Mobile サービスの一環として発表されました。モバイル用に提供されているマップアプリのアップグレードとして提供されているようですが、日本の携帯電話向けや iPhone 向けのアプリはまだ提供されていないので、モバイル環境では現時点で日本で使うことはできません。
 

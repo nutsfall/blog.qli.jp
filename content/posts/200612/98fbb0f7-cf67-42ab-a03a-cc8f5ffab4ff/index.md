@@ -6,7 +6,7 @@ slug: "98fbb0f7-cf67-42ab-a03a-cc8f5ffab4ff"
 ---
 最近、暇な時間を見つけてはブログ検索でmyloを検索することが多い。myloってまだまだ知名度がなくって、知っている人と言えば、もともとガジェット系が好きな人かソニー系が好きな人、そしてmixiニュースで知った人に大別される。mixiって人口多いので…と思いきや、それでも全然な感じ。
 
-アメリカの[CNet.comのレビューページ](http://reviews.cnet.com/Sony_Mylo_black/4852-3127_7-31995317.html?tag=uolst)なんかを見ると、
+アメリカの[CNet.comのレビューページ](https://web.archive.org/web/20061206232059/http://reviews.cnet.com/Sony_Mylo_black/4852-3127_7-31995317.html?)なんかを見ると、
 
 *   機能が限定的な割に高いよね？
 *   PSPの方がいいな
@@ -28,4 +28,4 @@ myloに関しては、チャットという基本があって、音楽という�
 
 ちなみに、日本でのmyloの展開とFONの展開がほぼ同時期であることになんらかの因縁を感じてしまうのは自分だけでしょうか？
 
-ついでにご紹介しておきますが、純粋なSkype無線LAN端末なら[ここ](http://www.logitec.co.jp/products/wlan/lanwsph01wh.html)にあります。
+ついでにご紹介しておきますが、純粋なSkype無線LAN端末なら[ここ](https://web.archive.org/web/20061205235328/http://www.logitec.co.jp/products/wlan/lanwsph01wh.html)にあります。

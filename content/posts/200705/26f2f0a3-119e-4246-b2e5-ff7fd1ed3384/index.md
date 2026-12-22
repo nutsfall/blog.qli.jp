@@ -10,7 +10,7 @@ google calendarには、
 
 > [http://www.google.com/calendar/m](http://www.google.com/calendar/m)
 
-にアクセスするすると認証画面が現れます。ブックマークするときはこのURLをブックマークしておきましょう。[kengoさんのところにQRコードがあった](http://kengo.preston-net.com/archives/003212.shtml)のでそれを利用するって手もあります。
+にアクセスするすると認証画面が現れます。ブックマークするときはこのURLをブックマークしておきましょう。[kengoさんのところにQRコードがあった](https://web.archive.org/web/20070527114142/http://kengo.preston-net.com/archives/003212.shtml)のでそれを利用するって手もあります。
 
 表示だけではなく、入力もできますが、入力は日本語Google calendarにはないQuick Addになります。
 

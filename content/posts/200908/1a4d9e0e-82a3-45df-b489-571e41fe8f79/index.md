@@ -11,7 +11,7 @@ slug: "1a4d9e0e-82a3-45df-b489-571e41fe8f79"
 
 さて、結果ですが、30 代が一番多い結果となりました。続いて 20 代・40 代と、30 代から遠ざかると段々と少なくなっていくかたちですね。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090802175548/http://skitch.com/)!
 
 どうでしょうか。みなさんのタイムラインの感じと似ているでしょうか。Twitter は年齢や場所にとらわれず、興味でつながっていけるのがいいところだったりしますので、年齢を知らない follower とかもいるかもしれませんが、だいたいこんな感じっぽいです。
 

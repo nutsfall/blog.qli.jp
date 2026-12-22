@@ -10,7 +10,7 @@ slug: "a5ccf91c-b44a-423b-a170-b5ca59e7fbef"
 
 ## タイムライン
 
-FacebookはTwitterによって生み出された”タイムライン”にとても強く影響を受けています。特にタイムラインを最大限活用したのがFriendFeedというサービスでしたが、こちらに強く影響をうけています。(FriendFeedは2009年8月にFacebookに買収されています / [Techcrunch](http://jp.techcrunch.com/archives/20090810facebook-acquires-friendfeed/) ）
+FacebookはTwitterによって生み出された”タイムライン”にとても強く影響を受けています。特にタイムラインを最大限活用したのがFriendFeedというサービスでしたが、こちらに強く影響をうけています。(FriendFeedは2009年8月にFacebookに買収されています / [Techcrunch](https://web.archive.org/web/20101018170437/http://jp.techcrunch.com/archives/20090810facebook-acquires-friendfeed/) ）
 
 Facebookにログインして最初にあらわれるタイムラインの機能はほとんどFriendFeedにあったものをFacebook用にアレンジしたものと言えると思います。
 

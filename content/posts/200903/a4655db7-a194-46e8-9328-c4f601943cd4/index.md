@@ -16,6 +16,6 @@ The title of this blog is “きゅーり.jp”. I think that you can not pronou
 
 And, I got new domain kjuli.jp. I am thinking the ways to use this domain.
 
-Last, I post another english blog, [[kju:li].jp?hl=en](http://kjuli.wordpress.com/) sometime.
+Last, I post another english blog, {{< deadlink "http://kjuli.wordpress.com/" >}}[kju:li].jp?hl=en{{< /deadlink >}} sometime.
 
 thank you.

@@ -14,4 +14,4 @@ slug: "8bef6bb9-d8a7-42c6-99fc-d3dc19f2cdff"
 
 本当に楽しかった。そして感動した。ありがとう。
 
-会場でも告知されていましたが、5月12日に京都でオーケストラとの共演ライブ、そして、6月15日にSalyu x salyuとして ロンドン [JAZZ CAFÉ LONDON](http://venues.meanfiddler.com/jazz-cafe/home) でのライブが決定しています。ますます彼女の今後が楽しみです。
+会場でも告知されていましたが、5月12日に京都でオーケストラとの共演ライブ、そして、6月15日にSalyu x salyuとして ロンドン [JAZZ CAFÉ LONDON](https://web.archive.org/web/20120503022950/http://venues.meanfiddler.com/jazz-cafe/home) でのライブが決定しています。ますます彼女の今後が楽しみです。

@@ -6,7 +6,7 @@ slug: "f599bef3-9931-434f-886e-2d7cfcfcc3b5"
 ---
 auサポート公式Twitterアカウントが唐突に au iPhoneユーザー向けにクリスマスプレゼント(?)をくれました。
 
-今回発表した内容は、[公式リリース](http://www.au.kddi.com/news/information/au_info_20111215b.html)のページのとおり：
+今回発表した内容は、[公式リリース](https://web.archive.org/web/20111215211059/http://www.au.kddi.com/news/information/au_info_20111215b.html)のページのとおり：
 
 *   2012年1月末までに、au iPhoneと他の携帯電話端末との絵文字対応
 *   2012年3月までに、ezweb.ne.jp のリアルタイム着信通知と以下の機能に対応（国際SMS / MMS / iMessage / FaceTime / ビジュアルボイスメール / 国際ローミング時の事業者選択）

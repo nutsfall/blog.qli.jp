@@ -4,7 +4,7 @@ date: "2011-12-20T20:28:16.000Z"
 tags: ["au", "wifi", "iphone"]
 slug: "9b471f85-e3c8-4b71-876f-45c7d0ba3b48"
 ---
-au がひっそりと au wifi SPOT の iPhone向けサービスを開始しました。[auの利用ガイド](http://www.au.kddi.com/iphone/support/guide/auwifispot.html)を見ながら設定すると使えるようになります。au wifi SPOT とは、 UQ Wifi + wi2 みたいですね。
+au がひっそりと au wifi SPOT の iPhone向けサービスを開始しました。[auの利用ガイド](https://web.archive.org/web/20111220100542/http://www.au.kddi.com/iphone/support/guide/auwifispot.html)を見ながら設定すると使えるようになります。au wifi SPOT とは、 UQ Wifi + wi2 みたいですね。
 
 iPhone ソフトバンク時代に、Softbank wifi spot を利用していました。Softbankの方では、wifiに接続すると、認証のためブラウザが起動し、softbankのお父さん犬があらわれます。ところが、au wifi spot では、ブラウザも立ち上がることなく、繋がったと同時に使用可能になるようです。
 

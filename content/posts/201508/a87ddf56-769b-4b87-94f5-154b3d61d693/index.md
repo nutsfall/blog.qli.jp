@@ -7,7 +7,7 @@ slug: "a87ddf56-769b-4b87-94f5-154b3d61d693"
 アメリカでは「あたりまえ」になった感もあるNetflixがやっと日本に上陸するとか（ただしソフトバンクと組んで）、TSUTAYAが動画配信に重い腰を上げたような感じがあり、LINE MUSIC / Apple Music で盛り上がった音楽に続いて、動画にも本格的なサブスクリプションモデルの競争が始まろうとしています。
 
 *   [Netflix by Softbank](http://www.softbank.jp/mobile/service/netflix/?cid=ntfx_150825_042) (9月2日申し込み開始)
-*   [TSUTAYA TV リニューアルプレスリリース](http://www.tmediahd.co.jp/news/2015/0831_tsutaya-tv.html)
+*   [TSUTAYA TV リニューアルプレスリリース](https://web.archive.org/web/20151013234710/http://tmediahd.co.jp/news/2015/0831_tsutaya-tv.html)
 *   [Amazon.co.jp プライムビデオ](http://www.amazon.co.jp/pv)(9月スタート)
 
 実はしばらく前から[Hulu](http://www.hulu.jp)に加入し、いくつかの動画を見ています。これまでは、iTunes Storeのみでした。ちなみに、個人的には諸事情もあり、DVDをレンタルすることはほとんどなくなりました。TSUTAYAのレンタル用の会員カードは更新すらやめてしまったので、次回レンタルしたいというようなことがあれば会員カードを発行してもらうところから始めなければなりません。

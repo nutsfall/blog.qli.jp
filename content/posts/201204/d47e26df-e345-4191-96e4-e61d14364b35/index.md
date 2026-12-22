@@ -8,7 +8,7 @@ auユーザーで待っていた人がなぜか多かったau iPhoneでのMMS対
 
 リリースは突然出てきたこのツイート：
 
-そして、詳細はこちら — [iPhone 4SにおけるMMS・ビジュアルボイスメールへの対応について](http://www.au.kddi.com/news/information/au_info_20120414.html)。というわけで、今回iPhoneで利用可能になったMMSとビジュアルボイスメールについて整理しておきます。設定方法もauプレスリリースに掲載されているPDFでまとまっていますので、そちらを見るといいと思います。
+そして、詳細はこちら — [iPhone 4SにおけるMMS・ビジュアルボイスメールへの対応について](https://web.archive.org/web/20120416225747/http://www.au.kddi.com/news/information/au_info_20120414.html)。というわけで、今回iPhoneで利用可能になったMMSとビジュアルボイスメールについて整理しておきます。設定方法もauプレスリリースに掲載されているPDFでまとまっていますので、そちらを見るといいと思います。
 
 ## MMS
 
@@ -22,7 +22,7 @@ MMS は @ezweb.ne.jp のメールアドレスを使います。また、これ�
 
 だそうです。本来の”SMS”になったようです。
 
-また、国際SMSについては、すでに4月18日からサービス開始することが発表されています。 — [「国際SMS」サービス提供開始について](http://www.kddi.com/corporate/news_release/2012/0413/index.html)
+また、国際SMSについては、すでに4月18日からサービス開始することが発表されています。 — [「国際SMS」サービス提供開始について](https://web.archive.org/web/20120416130715/http://www.kddi.com/corporate/news_release/2012/0413/index.html)
 
 ## ビジュアルボイスメール
 

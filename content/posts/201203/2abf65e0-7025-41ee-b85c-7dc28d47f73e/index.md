@@ -4,7 +4,7 @@ date: "2012-03-04T12:20:35.000Z"
 tags: ["foursquare", "location-apps"]
 slug: "2abf65e0-7025-41ee-b85c-7dc28d47f73e"
 ---
-TechCrunchに [曲がり角のFoursquare…チェックインをしないユーザが多くなった](http://jp.techcrunch.com/archives/20120302foursquares-inflection-point-people-using-the-app-but-not-checking-in/) って記事があがっていて、ビックリした。そりゃそうだろうというのが第一感想だった。
+TechCrunchに [曲がり角のFoursquare…チェックインをしないユーザが多くなった](https://web.archive.org/web/20120304165220/http://jp.techcrunch.com/archives/20120302foursquares-inflection-point-people-using-the-app-but-not-checking-in/) って記事があがっていて、ビックリした。そりゃそうだろうというのが第一感想だった。
 
 チェックインについて一時期考えてみたことがあるけれども、そこで導き出した答えは、どう考えても”チェックインという動作は面倒すぎる”んだと思う。アプリを立ち上げて、店名なりを調べて、っていう動作は本当に面倒なものだし、もしそれをやらせたいのなら動機付けが必要だって話になる。多くのチェックイン系でやっている”シール”は、本当に一部の人にしかウケないだろうし。
 

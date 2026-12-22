@@ -6,7 +6,7 @@ slug: "e8416744-6ce0-4181-8da6-3d8ab10de4d4"
 ---
 WWDC2017 Keynoteで発表された、macOS High Sierra。早速Appleのサイトにプロモページが立ち上がりました。
 
-[macOS High Sierraプレビュー](https://www.apple.com/jp/macos/high-sierra-preview/)
+[macOS High Sierraプレビュー](https://web.archive.org/web/20170606000010/https://www.apple.com/jp/macos/high-sierra-preview/)
 
 実はKeynoteで発表されたもの以外の情報が詰まっていることが多いのですが、その中で気になったものを取り上げてみます。
 

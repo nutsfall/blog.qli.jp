@@ -13,7 +13,7 @@ slug: "d7bc01e5-7f5a-4e12-9db4-59de5db16206"
 
 ほかにも、
 
-[Six Apart — TypePad news: メンテナンス終了のお知らせ(3月15日)](http://www.sixapart.jp/typepad/news/2007/03/010932.html)
+[Six Apart — TypePad news: メンテナンス終了のお知らせ(3月15日)](https://web.archive.org/web/20070320150608/http://www.sixapart.jp/typepad/news/2007/03/010932.html)
 
 *   FeedBurnerと連携したTPブログにVOXからクロスポストでエントリーを投稿するとフィードがエラーとなる問題を修正しました
 *   コメント投稿時のURL欄に「https://」で始まるURLも入力できるように変更しました。

@@ -4,7 +4,7 @@ date: "2012-01-21T11:37:35.000Z"
 tags: ["apple", "ibooks", "e-textbook"]
 slug: "6fd298a4-394b-4939-82e0-cb55118ac2a8"
 ---
-Appleがイベントを行い、教科書を再定義したことを発表しました（[公式プレスリリース](http://www.apple.com/jp/pr/library/2012/01/19Apple-Reinvents-Textbooks-with-iBooks-2-for-iPad.html)）。といっても、まずはアメリカ国内のみに注力しているというのはいつもどおり。
+Appleがイベントを行い、教科書を再定義したことを発表しました（[公式プレスリリース](https://web.archive.org/web/20120121123129/http://www.apple.com/jp/pr/library/2012/01/19Apple-Reinvents-Textbooks-with-iBooks-2-for-iPad.html)）。といっても、まずはアメリカ国内のみに注力しているというのはいつもどおり。
 
 発表されたのは、教科書用のさまざまな表現に対応したiBooks 2、そしてiBooks対応電子書籍を作るためのiBooks Author、本と連携して講義を見ることができる iTunes U アプリの３つです。
 

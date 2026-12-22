@@ -32,7 +32,7 @@ Apertureから写真アプリに移行してなくなった機能のひとつに
 
 AndroidのEye-fiアプリにはジオタグをつける設定があります。
 
-*   [Android アプリのジオタグ機能について](http://jp.eyefi.com/company/blog/android)
+*   [Android アプリのジオタグ機能について](https://web.archive.org/web/20150427022242/http://jp.eyefi.com/company/blog/android)
 
 ![](1__anB3IesMYFtX4YpuebcgUw.jpeg)
 

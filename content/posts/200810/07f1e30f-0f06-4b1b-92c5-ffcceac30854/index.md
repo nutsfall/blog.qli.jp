@@ -16,4 +16,4 @@ slug: "07f1e30f-0f06-4b1b-92c5-ffcceac30854"
 
 この時代に小さいながらもブログというメディアを持てることを幸運に思いますし、このブログが、60億の1程度でも影響を与えることが出来ればいいなと思います。
 
-This post is part of [Blog Action Day 08 — Poverty](http://blogactionday.org/)
+This post is part of [Blog Action Day 08 — Poverty](https://web.archive.org/web/20081015003201/http://www.blogactionday.org/)

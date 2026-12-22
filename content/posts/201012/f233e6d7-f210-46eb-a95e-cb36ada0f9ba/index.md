@@ -4,7 +4,7 @@ date: "2010-12-01T00:02:43.000Z"
 tags: ["mr-children", "sense"]
 slug: "f233e6d7-f210-46eb-a95e-cb36ada0f9ba"
 ---
-Uploaded with [Skitch](http://skitch.com)!
+Uploaded with [Skitch](https://web.archive.org/web/20101201071923/http://skitch.com/)!
 
 Mr.Children 16th Album “SENSE”が発売されました。2年ぶりに登場した新作。でも先行シングルも一枚もなく、ひっそりと立ち上げられたティーザーと、ラジオという媒体で解禁された2つのサウンド、それがアルバム発売前に与えられた情報でした。
 

@@ -6,7 +6,7 @@ slug: "0f5d4c23-edee-4eaa-bec2-f3ef709bab05"
 ---
 YouTubeの話題ですが。
 
-[あくまでも「法令遵守」を貫くユーチューブ — そして、この事実に気付かないユーザーたち — CNET Japan](http://japan.cnet.com/news/media/story/0,2000056023,20283447,00.htm?ref=rss)
+[あくまでも「法令遵守」を貫くユーチューブ — そして、この事実に気付かないユーザーたち — CNET Japan](https://web.archive.org/web/20061202230317/http://japan.cnet.com/news/media/story/0%2C2000056023%2C20283447%2C00.htm%3Fref%3Drss)
 
 > ビデオ投稿サイトのYouTubeは、著作権者からの告発があった場合、映画やテレビ番組のビデオクリップを投稿したユーザーに関する情報を（そういった行為をするユーザーの間ではあまり知られていないことかもしれないが）著作権者に提供することがある。
 

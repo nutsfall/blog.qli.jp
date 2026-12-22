@@ -4,7 +4,7 @@ date: "2015-02-06T02:47:09.000Z"
 tags: ["apple", "macos"]
 slug: "3bea1a73-2fc1-4dc1-ad85-9f10d5581068"
 ---
-[AppleのWEBサイト](https://www.apple.com/osx/photos-preview/) にて、写真 for OS Xを春にリリースすると発表しています。
+[AppleのWEBサイト](https://web.archive.org/web/20150206043808/http://www.apple.com/osx/photos-preview/) にて、写真 for OS Xを春にリリースすると発表しています。
 
 同時に 写真 for OS X が入った OS X 10.10.3 beta も配信されているようで、MacRumorsでは 写真アプリのファーストインプレッションを公開しています。
 
@@ -20,7 +20,7 @@ OS X 10.10.2も1ヶ月程度のベータプログラムユーザーのテスト�
 
 4月には米国で Apple Watchが発売されるとされており、Apple Watchの前には、WWDC14で発表された環境の準備が整うということになりそうです。
 
-なお、先日Gizmodoさんが [2月24日にメディアイベント行う](http://www.gizmodo.jp/2015/02/retina_macbook_air_and_apple_watch_20150205.html) 記事を日本語訳して2月5日付けで紹介していますが、日本語訳作業している途中に2月24日のメディアイベント開催は否定されていますので、あしからず。
+なお、先日Gizmodoさんが [2月24日にメディアイベント行う](https://web.archive.org/web/20150206071535/http://www.gizmodo.jp/2015/02/retina_macbook_air_and_apple_watch_20150205.html) 記事を日本語訳して2月5日付けで紹介していますが、日本語訳作業している途中に2月24日のメディアイベント開催は否定されていますので、あしからず。
 
 [Don't cancel your ski plans, Apple's not having an event in Feb.](http://9to5mac.com/2015/02/04/dont-cancel-your-ski-plans-apples-not-having-an-event-in-feb/)
 

@@ -6,7 +6,7 @@ slug: "e667ee78-fcff-4ef9-a2e0-0b518c82cad3"
 ---
 Parrot Zik 3をこりずに買いました、というお話。
 
-Parrot Zik 2.0は年末にイヤーパッドが壊れて放置してました。詳細は [こちら](http://superartlife.hatenablog.com/entry/parrotzik2.0)と同じ現象です。
+Parrot Zik 2.0は年末にイヤーパッドが壊れて放置してました。詳細は [こちら](https://web.archive.org/web/20160106172725/http://superartlife.hatenablog.com/entry/parrotzik2.0)と同じ現象です。
 
 Parrot Zik 3の日本発売はそのあと2月とアナウンスされて いたのですが、1月27日にようやく発売されました。
 
