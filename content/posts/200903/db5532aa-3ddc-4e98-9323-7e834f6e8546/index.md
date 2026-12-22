@@ -6,11 +6,11 @@ slug: "db5532aa-3ddc-4e98-9323-7e834f6e8546"
 ---
 新しいiPod Shuffleが発表され、iTunesがアップデートしました。
 
-**iTunes 8.1**
+## iTunes 8.1
 
 iTunes 8.1は、主にCDリッピング音質にiTunes Plusを追加、そしてこれまでiPod Shuffle用に提供されてきたAuto fill機能の拡大が大きな要素です。CDリッピング音質にiTunes Plusが追加されたというのは、これまでのiTunes + iPodのデファクトスタンダード音質であった 128kbps を変更するという大きな意味を持つ物になったのではないでしょうか？ちなみに、iTunes Plusというのは、 256kbps VBRだそうです。VBRというのは初耳だったので多少驚きでした。
 
-**iPod Shuffle 3G**
+## iPod Shuffle 3G
 
 これまで長い間デザインが定着した感のあるホイールが目印のiPod Shuffle 2Gに代わり、iPod Shuffle 3Gが発表されました。発表当時、オンラインストアでは３-５日かかるとのことでしたが、リアル店舗であるApple Storeではすでに販売開始されており、今日さっそく買ってきました。
 

@@ -6,35 +6,35 @@ slug: "ef4fd62a-e3d3-46af-800e-1c417a839af1"
 ---
 しごと術については多くを語る必要はないのですが、この体制で数ヶ月間本当に安定してきているので、タスク管理で使っているアプリとかサービスとかを書いておきたいと思います。
 
-[**Gmail**](http://mail.google.com/) **/** [**Mobile Me**](http://me.com/)
+## [Gmail](http://mail.google.com/) / [Mobile Me](http://me.com/)
 
 届いたメールからタスクが発生することが多いので、メールはどうしてもinboxになってしまいますね。自分が使っているメールサービスは、Gmail / MobileMe の２つ。ケータイのメールサービスもありますが、そちらからはinboxに入れるようなタスクはあまり発生しません（ケータイに着信したメールもGmailに取り込んじゃっています）。The Inbox Makeoverで管理していて、Gmailの場合はスターを、MobileMeの場合は別に”Starred”というフォルダを作って管理しています。スターのメールは週次レビューの時に空にしていますよ。
 
-[**Google Reader**](http://www.google.com/reader/)
+## [Google Reader](http://www.google.com/reader/)
 
 RSSを読んでいて、”あ、あとでチェックしたいな”というのが出てくるのが、フィードリーダ。GoogleReader もスターを持っているので、”あとで”的なものをスターで管理しています。このスターも週次レビューの時に空にしていますね。
 
-**Recorder Pro**
+## Recorder Pro
 
 いわゆるオーディオキャプチャ。文字を入力するのが面倒なときに活躍しますね。今はiPhone用アプリであるRecorder Pro(元iDicto Recorder) ([iTunes](http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=290854227&mt=8))を利用していますが、iPhone OS 3.0ではiTunesとsync可能な標準アプリがお目見えするらしいので、リリースされ次第乗り換えちゃうつもりでいます。欠点は街中でオーディオキャプチャするのは抵抗を感じちゃう点ですかね。これも週次レビューの時に空にしていますよ。
 
-**inbox用のはこ**
+## inbox用のはこ
 
 出てくるタスクがすべてネットから飛んでくるかというとそうでもなくて、紙ベースであったりということもあるので、箱は必要ですね。これも週次レビューの時に空にします･･･と言いたいところですが、今はとある事情でできなくなっています。
 
-[**Things**](http://culturedcode.com/things/)
+## [Things](http://culturedcode.com/things/)
 
 なんといってもこれがないと回りません。[OmniFocus](http://www.omnigroup.com/applications/omnifocus/)も使っていた時期があってライセンスも持っているのですが、OmniFocusでの”Someday/Maybe”のシンプルな管理方法がどうしても見つからなくて、Thingsに乗り換えてしまいました。iPhone版も使っています。
 
-[**Evernote**](http://evernote.com/)
+## [Evernote](http://evernote.com/)
 
 言わずとしれた便利サービスですね。あまりWEBログインしませんが。今は毎日やったことを書いておくジャーナル的な使い方とか、アーカイブ的なことを書きためておいたりとかする場所にしています。タスクにならない「気になること」を溜めて置く場所ですね。
 
-[**check*pad**](http://www.checkpad.jp/)
+## [check*pad](http://www.checkpad.jp/)
 
 たびたびご紹介させて頂いているのですが、check*padも使っていますよ。ここには主にリスト的なもの、たとえば、週次レビューのトリガーリストなんかもここに入れています。これまで「週次レビューの時に空にする」ものがいっぱい合ったと思いますが、トリガーリストに”空にする”と書いてあるので、取りこぼしもありません。このデータが消えちゃったりしたら、週次レビューできなくなっちゃったりしそうです。
 
-**その他**
+## その他
 
 あと足りないアイテムとしては、inbox用ではない箱ですかね。たとえば、週次レビューの時にどこかの領収書がinboxに入っていて、Thingsに「○○を処理する」って書いたものの、その領収書をinbox以外の場所に置いておかないと、いつまでたってもinboxがすっきりしないですからね。
 
