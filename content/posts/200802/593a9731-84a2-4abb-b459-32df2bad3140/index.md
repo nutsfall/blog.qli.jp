@@ -9,7 +9,7 @@ TechCrunch で紹介されていた Iminta というサービスに申し込ん�
 
 > ユーザーが自分の持ついろいろなソーシャルネットワークのアカウント（delicious、flickr、YouTube、Lastfm など）を教えると、このサービスがユーザーが各サイトでやっていることすべてのマスターリストを作るサービスだ。
 
-> [From [TechCrunch Japanese アーカイブ  » 元 CNET が Iminta を立ち上げ](http://jp.techcrunch.com/archives/ex-cneter-launches-iminta/)]
+> [From [TechCrunch Japanese アーカイブ  » 元 CNET が Iminta を立ち上げ](https://web.archive.org/web/20080212182414/http://jp.techcrunch.com/archives/ex-cneter-launches-iminta/)]
 
 というものです。まだ Friend はだれも登録できていませんが、スクリーンショットをのせておきます。ほぼこれくらいなので何があるかは感じ取れるのではないかと思います。
 

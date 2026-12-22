@@ -4,7 +4,7 @@ date: "2012-03-30T07:28:10.000Z"
 tags: ["au", "iphone", "mms"]
 slug: "d2ad6710-a166-4211-a9c6-d44849c9955a"
 ---
-“3月中”を予定されていた、au iPhoneのMMS対応は、4月中旬へ開始時期を遅らせることが正式に発表されました（[リンク](http://www.au.kddi.com/news/information/au_info_20120329a.html)）。
+“3月中”を予定されていた、au iPhoneのMMS対応は、4月中旬へ開始時期を遅らせることが正式に発表されました（[リンク](https://web.archive.org/web/20120401215035/http://www.au.kddi.com/news/information/au_info_20120329a.html)）。
 
 auは歴史的な経緯からSMSやMMSといった国際標準のメッセージングシステムを採用せず、Cメールというショートメールサービスと、Eメール(@ezweb.ne.jp) というメールサービスを使っていたため、iPhoneの発売をするにあたって、SMS(i)の開始とEメール(@ezweb.ne.jp)のExchangeによる提供を開始していました。MMSの開始は予告されていましたが、MMSの開始にあたって、ちょうどソフトバンクにおける @i.softbank.jp (MMS) と @softbank.ne.jp (Eメール(i)) という関係のように、メールアドレスが複数提供されることによる混乱が危惧されていました。
 

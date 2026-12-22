@@ -7,7 +7,7 @@ slug: "1631e1ed-b7a6-4aa6-ad2e-ce807ab5cac4"
 
 **ページタイトル:** WEB の常識統一試験
 
-**URL:** [http://book.mycom.co.jp/wd/exam/](http://book.mycom.co.jp/wd/exam/)
+**URL:** [http://book.mycom.co.jp/wd/exam/](https://web.archive.org/web/20060822185731/http://book.mycom.co.jp/wd/exam/)
 
 **サムネイル画像:**
 

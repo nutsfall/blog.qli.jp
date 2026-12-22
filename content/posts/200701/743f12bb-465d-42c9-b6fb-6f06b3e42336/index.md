@@ -8,7 +8,7 @@ Last.fmというのは、知ってのとおり、iTunesで聴いている音楽�
 
 Windows版では、Skypeのステータスに聴いている音楽を表示させるように出来るらしいです。
 
-[Small Steps: Skypeのステータスメッセージに簡単に曲情報を送れるようになったLast.fm 1.1.0.0](http://smallsteps06.blogspot.com/2006/12/skypelastfm-1100.html)
+{{< deadlink "http://smallsteps06.blogspot.com/2006/12/skypelastfm-1100.html" >}}Small Steps: Skypeのステータスメッセージに簡単に曲情報を送れるようになったLast.fm 1.1.0.0{{< /deadlink >}}
 
 > Last.fmのソフトウェアがバージョン1.1.0.0になりました. その中のオプションで, Skypeのステータスメッセージに簡単に曲情報を送れるようになったようです.
 
@@ -29,11 +29,11 @@ Windows版では、Skypeのステータスに聴いている音楽を表示さ�
 1.  In the Mood
 2.  [Last.fm](http://Last.fm/)
 3.  [mixi station](http://mixi.jp/)
-4.  [iLike.com Sidebar](http://ilike.com/)
+4.  [iLike.com Sidebar](https://web.archive.org/web/20070111042537/http://www.ilike.com/)
 5.  {{< deadlink "http://playlog.jp/" >}}Playlog{{< /deadlink >}}(otolog)
 6.  Sing that iTune!
 7.  Amazon Album Art
 
 参考リンク：
 
-*   [アップル — Mac OS X ダウンロード — Dashboard ウィジェット:](http://www.apple.com/jp/downloads/dashboard/)
+*   [アップル — Mac OS X ダウンロード — Dashboard ウィジェット:](https://web.archive.org/web/20070111064052/http://www.apple.com/jp/downloads/dashboard/)

@@ -4,7 +4,7 @@ date: "2011-10-12T19:37:13.000Z"
 tags: ["au", "iphone-4s"]
 slug: "461a0d8d-6ee9-486e-90f6-bd2c4f7c847c"
 ---
-auがiPhone4Sに関する”よくあるお問い合わせ”を公開しました（[リンク](http://www.au.kddi.com/iphone/faq/))。というわけで、すこし見ていきましょう。
+auがiPhone4Sに関する”よくあるお問い合わせ”を公開しました（[リンク](https://web.archive.org/web/20111014183816/http://www.au.kddi.com/iphone/faq/))。というわけで、すこし見ていきましょう。
 
 ## Q1: auのEメール（XXX@ezweb.ne.jp）は使えますか？
 
@@ -46,4 +46,4 @@ FaceTimeってそもそも3Gで使えましたっけ？
 
 > A: CDMA：新800MHz, 2.1GHz帯の両方のエリアに対応しております。広範囲なエリアでつながるiPhoneをお楽しみください。
 
-ってことは旧800MHz帯で満足度高かったらそれを享受できないってことですよね？ちなみに、[こういうページ](http://www.au.kddi.com/service_area/riyoufuka/index.html)がありますので、参考にしてみてください。
+ってことは旧800MHz帯で満足度高かったらそれを享受できないってことですよね？ちなみに、[こういうページ](https://web.archive.org/web/20111010173522/http://www.au.kddi.com/service_area/riyoufuka/index.html)がありますので、参考にしてみてください。

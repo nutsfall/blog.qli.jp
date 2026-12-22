@@ -10,6 +10,6 @@ slug: "bcc36678-ea37-4809-840f-4e0ff3f01f0c"
 
 > [From [Land in Sight : Things Blog : Cultured Code](http://culturedcode.com/things/blog/2008/10/land-in-sight.html)]
 
-[Macworld Expo 2009](http://www.macworldexpo.com/)にあわせてリリースされるそうです。Macworld Expo 2009はモスコミューンセンター（サンフランシスコ）で1月5日-9日に行われるようです。
+[Macworld Expo 2009](https://web.archive.org/web/20081008025129/http://www.macworldexpo.com/)にあわせてリリースされるそうです。Macworld Expo 2009はモスコミューンセンター（サンフランシスコ）で1月5日-9日に行われるようです。
 
 リリース前までにニュースレターを購読しておくと$39で購入できる（通常価格$49)ので、プレビューリリースで気に入った方は購読しておくといいでしょう。

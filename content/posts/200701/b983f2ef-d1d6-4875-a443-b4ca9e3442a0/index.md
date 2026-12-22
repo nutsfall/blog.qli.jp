@@ -7,7 +7,7 @@ slug: "b983f2ef-d1d6-4875-a443-b4ca9e3442a0"
 
 MT がバージョンアップしました。
 
-[Six Apart — Movable Type News: Movable Type 3.34 日本語版の提供を開始](http://www.sixapart.jp/movabletype/news/2007/01/16-2000.html):
+{{< deadlink "http://www.sixapart.jp/movabletype/news/2007/01/16-2000.html" >}}Six Apart — Movable Type News: Movable Type 3.34 日本語版の提供を開始{{< /deadlink >}}:
 
 本日より、Movable Type 3.34 日本語版 (以下 3.34-ja) の提供を開始いたします。
 

@@ -10,7 +10,7 @@ iPod Touchのオンラインからの出荷が開始され、いよいよ日本�
 
 LeopardはもちろんMacでしか動かないわけですが、そのMacのコンシューマ機であるMacBookに新しいウワサが届きました。
 
-[Slim Aluminum MacBooks Coming Soon from Apple | 9 to 5 Mac](http://9to5mac.com/apple-to-release-new-aluminum-macbooks-7456543)
+[Slim Aluminum MacBooks Coming Soon from Apple | 9 to 5 Mac](https://web.archive.org/web/20070921142050/http://www.9to5mac.com/apple-to-release-new-aluminum-macbooks-7456543)
 
 > We have received some information about some upcoming Apple laptops — we think they are MacBooks but aren’t 100 percent sure they aren’t the fabled Pro slim line.
 

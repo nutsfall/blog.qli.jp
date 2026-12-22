@@ -28,7 +28,7 @@ iPhone OS 4でのバックグラウンドアプリの終了は、アイコンの
 
 ## 参考
 
-現在公開されている情報でマルチタスクについて一番詳しいのは、[Appleの開発者向けページ](http://developer.apple.com/jp/technologies/iphone/whats-new.html#multitasking)でしょう。それから、バックグラウンドアプリの明示的な終了の仕方はあまりシェアされていないので、Twitterで教えて頂いた動画を載せておきます。(thanks [@miko](http://twitter.com/miko/status/12092567896) and [@mspeed3](http://twitter.com/mspeed3/status/12092200973))
+現在公開されている情報でマルチタスクについて一番詳しいのは、[Appleの開発者向けページ](https://web.archive.org/web/20100429095619/http://developer.apple.com/jp/technologies/iphone/whats-new.html#multitasking)でしょう。それから、バックグラウンドアプリの明示的な終了の仕方はあまりシェアされていないので、Twitterで教えて頂いた動画を載せておきます。(thanks [@miko](http://twitter.com/miko/status/12092567896) and [@mspeed3](http://twitter.com/mspeed3/status/12092200973))
 
 **p.s.**
 

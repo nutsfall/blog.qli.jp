@@ -8,6 +8,6 @@ Googleが地球クリーンアップウィークエンドという活動を開�
 
 そして、そのあと15日は[blog Action day]({{< ref "posts/200708/0d315433-ab8a-4953-a015-e8b6203775a6" >}})です。環境を考えるweekendにしたいですね。
 
-[地球クリーンアップ ウィークエンド](http://maps.google.com/help/maps/cleanup/)
+[地球クリーンアップ ウィークエンド](https://web.archive.org/web/20070930230640/http://maps.google.com/help/maps/cleanup/)
 
 > 10月13日～14日の週末にかけて、世界中の Google スタッフと多くの仲間が、地元の公園や海岸、その他さまざまなスポットに清掃に出かけるクリーンアップ作戦を開催します。 どんなクリーンアップ活動を行うのかはあなた次第です。

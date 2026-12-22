@@ -6,8 +6,8 @@ slug: "cb9e16d6-ac5e-4c89-b317-81dc1fad3b00"
 ---
 実は、Mozilla Thunderbird 2.0 RC1 [バージョン 2.0.0.0 (20070326)]がMozillaのFTPサイトにアップされています。ビジュアル的にも整えられた形となり、リリース準備万端といった感じです。
 
-*   Mac,Linux 版:[http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/](http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/)
-*   Windows 版:[http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/unsigned/](http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/unsigned/)
+*   Mac,Linux 版:[http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/](https://web.archive.org/web/20070406020927/http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/)
+*   Windows 版:[http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/unsigned/](https://web.archive.org/web/20070410094017/http://ftp.mozilla.org/pub/mozilla.org/thunderbird/nightly/2.0.0.0-candidates/rc1/unsigned/)
 
 というわけで、betaでもしましたが、1.5→2.0で気になった点を上げていきたいと思います。1.5でも実装されていたけど知らなかったことも含まれているかもしれません。
 

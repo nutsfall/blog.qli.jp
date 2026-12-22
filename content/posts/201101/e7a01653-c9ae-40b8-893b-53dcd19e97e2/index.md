@@ -16,4 +16,4 @@ WEBサービスの中に、アプリケーションを登録しておくと、�
 
 **p.s.**
 
-iWorkの方はアップデータを公開し、iWork.com Public betaに新機能が追加されたようですね([Apple公式サイト](http://www.apple.com/jp/iwork/iwork-dot-com/))。たとえば、下の写真の通り、公開のダイアログが刷新されました。iWork.com Public betaの方も、Lionリリースとともに新しい動きがあるかもしれません。
+iWorkの方はアップデータを公開し、iWork.com Public betaに新機能が追加されたようですね([Apple公式サイト](https://web.archive.org/web/20110108204730/http://www.apple.com/jp/iwork/iwork-dot-com/))。たとえば、下の写真の通り、公開のダイアログが刷新されました。iWork.com Public betaの方も、Lionリリースとともに新しい動きがあるかもしれません。

@@ -13,5 +13,5 @@ freshmeeting 製品版がリリースされたようです。
 
 というわけで、こういったツールのひとつに社内 WEB チャットというものもありえると思います。ちなみに今回ブロガーライセンスもあります。（ユーザ数限定ですけど）
 
-[メッセンジャー 2.0 号プレゼントキャンペーン](http://messenger.freshmeeting.com/#u1a20f0f3)  
+[メッセンジャー 2.0 号プレゼントキャンペーン](https://web.archive.org/web/20060721013600/http://messenger.freshmeeting.com/#u1a20f0f3)  
 (プレゼント凄すぎです･･･)

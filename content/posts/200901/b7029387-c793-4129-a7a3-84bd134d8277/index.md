@@ -4,9 +4,9 @@ date: "2009-01-07T09:55:16.000Z"
 tags: ["skype", "mac"]
 slug: "b7029387-c793-4129-a7a3-84bd134d8277"
 ---
-[Skype 2.8 beta for Macがリリースされました](http://share.skype.com/sites/mac/2009/01/skype_28_beta_for_mac.html)。今回の特徴は、Skype AccessとScreen Sharingですね。
+[Skype 2.8 beta for Macがリリースされました](https://web.archive.org/web/20090117112627/http://share.skype.com/sites/mac/2009/01/skype_28_beta_for_mac.html)。今回の特徴は、Skype AccessとScreen Sharingですね。
 
-Skype Accessは、時間課金制のWifiをSkypeクレジットで使うことができるサービス。Boingo Wirelessとの提携で実現しているようです。Boingo Wirelessの[hotspot finder](http://boingo.jiwire.com/index.htm)を見てみたところ、Softbankの公衆Wifiであればだいたい対応してくれている様子。一応、日本でも使えるサービスのようです。
+Skype Accessは、時間課金制のWifiをSkypeクレジットで使うことができるサービス。Boingo Wirelessとの提携で実現しているようです。Boingo Wirelessの[hotspot finder](https://web.archive.org/web/20090116170820/http://boingo.jiwire.com/index.htm)を見てみたところ、Softbankの公衆Wifiであればだいたい対応してくれている様子。一応、日本でも使えるサービスのようです。
 
 Screen Sharingは、すでにiChatでも実現しているのであまり触れなくてもいいかもしれません。
 

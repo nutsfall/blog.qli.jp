@@ -28,7 +28,7 @@ VAIO Type Pの利用イメージがいまいち読み取れないのですが、
 
 久々に登場したPalmブランドOS、Palm web OSを採用した携帯電話。PalmのサイトからPalmサイズPDAの商品情報が一掃されたのも注目すべきですが、新しいPalmのOSにも注目です。PalmOSはネットがない時代のOSだったのですが、Palm web OSはクラウドを重視したネット重視のOSになったようです。
 
-Palm preはEVDO対応なので、仮に日本で出てくれば、auのネットワークでしか出せないことになります（周波数とか詳しいことは調べていないですが）。[CESでのデモのビデオ](http://www.palm.com/us/products/phones/pre/palm-pre-ces.html)を見る限り、とても使いやすいUIなのでぜひ日本でも発売して欲しいですね。日本撤退からずいぶん久しいですが。
+Palm preはEVDO対応なので、仮に日本で出てくれば、auのネットワークでしか出せないことになります（周波数とか詳しいことは調べていないですが）。[CESでのデモのビデオ](https://web.archive.org/web/20090117151909/http://www.palm.com/us/products/phones/pre/palm-pre-ces.html)を見る限り、とても使いやすいUIなのでぜひ日本でも発売して欲しいですね。日本撤退からずいぶん久しいですが。
 
 ちなみに、Palm preって”パームプリ”と発音するんですね。
 

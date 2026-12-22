@@ -19,7 +19,7 @@ iBooksについて上記の印象を持ったきっかけは、スクロール�
 
 そのような違いを体験した後、Kindle Textbook Creatorについての記事を読むと実に興味深い。
 
-[AmazonのKindle Textbook CreatorはAppleのiBooks Authorとやり方がかなり違う | TechCrunch Japan](http://jp.techcrunch.com/2015/01/23/20150122amazons-new-kindle-textbook-creator-takes-a-different-approach-from-ibooks-author/)
+[AmazonのKindle Textbook CreatorはAppleのiBooks Authorとやり方がかなり違う | TechCrunch Japan](https://web.archive.org/web/20150123163548/http://jp.techcrunch.com/2015/01/23/20150122amazons-new-kindle-textbook-creator-takes-a-different-approach-from-ibooks-author/)
 
 > Kindle Textbook Creatorは、既存の教科書出版業界とパートナーしてテキストブックの制作を早くやることをねらっている。一方iBooks Authorは、教育者たちがゼロから何かを作ることを支援する。
 

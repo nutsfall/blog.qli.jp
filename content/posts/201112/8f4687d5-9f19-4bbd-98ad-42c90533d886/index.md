@@ -4,7 +4,7 @@ date: "2011-12-29T09:05:59.000Z"
 tags: ["au", "iphone", "advertising"]
 slug: "8f4687d5-9f19-4bbd-98ad-42c90533d886"
 ---
-auがiPhoneを使ったCMを公開していました([KDDIアドギャラリー](http://www.kddi.com/ad/index.html?bid=we_au_pn_0046#/cm/iphone/motto_tsunagariwo/))。
+auがiPhoneを使ったCMを公開していました({{< deadlink "http://www.kddi.com/ad/index.html?bid=we_au_pn_0046#/cm/iphone/motto_tsunagariwo/" >}}KDDIアドギャラリー{{< /deadlink >}})。
 
 iPhoneを使ったCMは恐らくSoftbankを通じてもこれが初めて。AppleによらないiPhoneのCMが登場したという事実に驚きました。
 

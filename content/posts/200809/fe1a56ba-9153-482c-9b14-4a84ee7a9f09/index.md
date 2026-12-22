@@ -4,11 +4,11 @@ date: "2008-09-16T07:05:47.000Z"
 tags: ["google-gears", "safari"]
 slug: "fe1a56ba-9153-482c-9b14-4a84ee7a9f09"
 ---
-GoogleのMac関連の動きは久しぶりなのですが、ついにSafari版の[Gears](http://gears.google.com)がリリースされました。
+GoogleのMac関連の動きは久しぶりなのですが、ついにSafari版の[Gears](https://web.archive.org/web/20080915223726/http://gears.google.com/)がリリースされました。
 
 > We’re really excited to announce the official release of Gears for Safari on OS X (minimum requirements are Leopard 10.5.3 or Tiger 10.4.11).
 
-> You can download it today from [http://gears.google.com.](http://gears.google.com.)
+> You can download it today from [http://gears.google.com.](https://web.archive.org/web/20080915223726/http://gears.google.com/)
 
 > [From [Official Google Mac Blog: Gears for Safari](http://googlemac.blogspot.com/2008/09/gears-for-safari.html)]
 

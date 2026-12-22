@@ -14,7 +14,7 @@ AppleがiOS6でYoutubeアプリを標準アプリから削除したというこ�
 
 > その一方で、アップルがグーグルマップから独自の地図アプリへの移行するのをはじめ、「Android v.s. iOS」でスマートフォンの覇権争い続ける両社の溝は鮮明になりつつあり、今回のラインセンス切れもその流れのひとつと言えるかもしれません。  
 >   
->  [アップル、iPhoneからYouTubeアプリを削除へ〜グーグルとの溝が鮮明に](http://ipodtouchlab.com/2012/08/ios6-beta4-youtubeapp-removed.html)
+>  [アップル、iPhoneからYouTubeアプリを削除へ〜グーグルとの溝が鮮明に](https://web.archive.org/web/20120809015336/http://ipodtouchlab.com/2012/08/ios6-beta4-youtubeapp-removed.html)
 
 個人的には覇権争いというよりも、標準アプリになったことで自由度がなくなってしまっているマップやYoutubeアプリの自由度をgoogleにお返ししたということなんだろうと思う。もうiPhoneを売るために、「動画とか地図が見れるよ！」とは言わなくてよくなったのだ。マーケットが成熟したおかげで。
 
@@ -26,4 +26,4 @@ p.s.
 自分もiOS6ベータユーザなので、iOS6のマップアプリに関しては言いたいことがあるけれども、状況の変化もありそうだし、正式版リリースまで待っておくことにします。
 
 追記：  
-[CNET](http://news.cnet.com/8301-13579_3-57487590-37/apple-drops-the-youtube-app-in-ios-6/)によると、Appleが正式に認めたそうなので、この件はNDA範囲外になったと考えてよさそう。
+[CNET](https://web.archive.org/web/20120809015008/http://news.cnet.com/8301-13579_3-57487590-37/apple-drops-the-youtube-app-in-ios-6/)によると、Appleが正式に認めたそうなので、この件はNDA範囲外になったと考えてよさそう。

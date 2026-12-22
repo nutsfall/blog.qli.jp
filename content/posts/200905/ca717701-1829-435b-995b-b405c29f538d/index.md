@@ -4,7 +4,7 @@ date: "2009-05-15T13:05:23.000Z"
 tags: ["web-development", "apple-store-ginza"]
 slug: "ca717701-1829-435b-995b-b405c29f538d"
 ---
-昨日、Apple Store Ginzaで行われた[State of Web 2009](http://east08.webdirections.org/blog/progress/state-of-the-web-2009-tokyo/)に行ってきました。
+昨日、Apple Store Ginzaで行われた[State of Web 2009](https://web.archive.org/web/20091004060150/http://east08.webdirections.org/blog/progress/state-of-the-web-2009-tokyo/)に行ってきました。
 
 30分程度遅刻していったので初めの方の内容は分かりませんがスライドなどは公開してくれるっぽいので、そちらにまかせます。内容はWeb directions参加者にアンケートとった結果でした。”canvas使ってる？”とか、”WEBサーバ何使ってる？”とか。John Allsopp氏が発表してくれました。
 

@@ -10,7 +10,7 @@ Blogger betaが正式版になったので対応してくれたようだ。
 
 ちなみに、開発ブログによると、一から書き直しという形でecto3を開発中だとか。いつ出るんだろ。楽しみ。
 
-リンク：[ecto: ecto for MacOSX 2.4.2](http://ecto.kung-foo.tv/archives/001736.php)
+リンク：[ecto: ecto for MacOSX 2.4.2](https://web.archive.org/web/20070111075128/http://ecto.kung-foo.tv/archives/001736.php)
 
 追記：  
   

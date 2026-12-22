@@ -17,7 +17,7 @@ iPhone7から2017年iPhoneモデル(以下、iPhone8)に機種変更するには
 
 Apple Pay Suicaは「改札を通るときには通信環境は必要ないが、wallet上の操作はWi-Fi環境下でちゃんと動くかは知らない」(by JR東日本)とのことなので、お店に着いたらWalletからSuicaを削除しよう。
 
-[モバイルSuica（Android端末/フィーチャーフォン）やApple PayのSuica（iPh | Suica Apple Pay よくあるご質問](http://appsuica.okbiz.okwave.jp/faq/show/129)
+[モバイルSuica（Android端末/フィーチャーフォン）やApple PayのSuica（iPh | Suica Apple Pay よくあるご質問](https://web.archive.org/web/20170930190245/http://appsuica.okbiz.okwave.jp/faq/show/129)
 
 お店からの帰り道に電車に乗る際は以下のどれかを選ぶ必要がある;
 

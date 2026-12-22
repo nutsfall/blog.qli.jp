@@ -4,7 +4,7 @@ date: "2011-06-05T10:52:58.000Z"
 tags: ["wifi", "docomo"]
 slug: "fa83575e-9f75-465b-931e-510c309ed7e5"
 ---
-いつから契約していたのか、いまではさっぱり分からなくなってしまいましたが、[Mzone](http://www.nttdocomo.co.jp/service/data/mzone/bill_plan/mzone/index.html)を解約してきました。
+いつから契約していたのか、いまではさっぱり分からなくなってしまいましたが、[Mzone](https://web.archive.org/web/20110523004411/http://www.nttdocomo.co.jp/service/data/mzone/bill_plan/mzone/index.html)を解約してきました。
 
 Mzoneというのは、NTT docomoが提供する公衆無線LANサービス。ドコモとの携帯電話回線を使っていなくても契約できるサービスです。
 

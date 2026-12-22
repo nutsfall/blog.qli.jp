@@ -14,8 +14,8 @@ slug: "0df31095-130a-430d-b42c-21ea03854c4b"
 
 写真とかは何も掲載しないですが、参加者のブログをリンクするのでそちらも併せて読んでみてください。
 
-*   [いもろぐ : Remember The Milk 交流会に行ってきましたよ！！！](http://blog.imototakeshi.com/archives/311.html)
-*   [mootoh.log : Remember The Milk 交流会 in 東京 に行ってきた !](http://blog.deadbeaf.org/archives/1884)
+*   [いもろぐ : Remember The Milk 交流会に行ってきましたよ！！！](https://web.archive.org/web/20080127151437/http://blog.imototakeshi.com/archives/311.html)
+*   [mootoh.log : Remember The Milk 交流会 in 東京 に行ってきた !](https://web.archive.org/web/20080127051338/http://blog.deadbeaf.org/archives/1884)
 *   [ToDo管理ツール「Remember The Milk」誕生秘話――Gmailから着想 — ITmedia Biz.ID](http://www.itmedia.co.jp/bizid/articles/0801/23/news135.html)
 
 p.s.:当日会場にはakiyanさんとか田口さんとか、すっごく（勝手に）お世話になっている方々が来られてた(らしい)んですが、ご挨拶できず残念でした。(というか結局あの場に何人のRTMユーザいたんでしょう？)元check\*padユーザとしては心苦しい限りでした。(r\*padなんか忘れた頃になにか通知が来そう） まだまだアピール力が足りないなと思った夜でもありました。

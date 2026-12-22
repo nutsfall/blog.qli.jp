@@ -4,7 +4,7 @@ date: "2010-08-28T09:38:04.000Z"
 tags: ["gmail", "google-voice", "google"]
 slug: "1e2342d8-fd05-4a68-ab2d-f500454f7fac"
 ---
-8月25日に[GoogleがGmailに電話機能をつけることを発表](http://gmailblog.blogspot.com/2010/08/call-phones-from-gmail.html)しました([機能の公式サイト](http://gmail.com/call))。それから、しばらく段階的リリースが行われていたようで、昨日（27日）になってようやく自分のアカウントにも”Call Phone”があらわれました。公式ブログによると、すべてのリリース作業はすでに完了したそうです。なお、今回は英語版UIのみのリリースとなり、それ以外の言語ではリリースされていないようです。
+8月25日に[GoogleがGmailに電話機能をつけることを発表](http://gmailblog.blogspot.com/2010/08/call-phones-from-gmail.html)しました({{< deadlink "http://gmail.com/call" >}}機能の公式サイト{{< /deadlink >}})。それから、しばらく段階的リリースが行われていたようで、昨日（27日）になってようやく自分のアカウントにも”Call Phone”があらわれました。公式ブログによると、すべてのリリース作業はすでに完了したそうです。なお、今回は英語版UIのみのリリースとなり、それ以外の言語ではリリースされていないようです。
 
 さて、WEBから電話ってすごいっていうのがgoogle voiceですでに体験済みの人も多いと思います。そうです。今回の一番の特徴は、GmailとGoogle Voiceが統合されたこと。今回のリリースに関しては、Gmailに統合されているGoogle TalkとGoogle Voiceの統合というちょっと複雑な形になっています。（というわけで、それぞれの製品ブログにリリースの告知文がマルチポストされています）
 

@@ -16,7 +16,7 @@ WWDCアプリでは、Keynoteに限らず多くのセッションがLIVEで提�
 
 発表されたことは、大きいものから小さいものまでたくさんあるのですが、個人的に興味を引いたのは、Siri Shortcutsです。
 
-[AppleのSiriはShortcutsツールでユーザーが簡単にコマンドを作れるようになった | TechCrunch Japan](https://jp.techcrunch.com/2018/06/05/2018-06-04-apple-gives-users-control-of-siri-with-new-shortcuts-and-suggestions-tools/)
+[AppleのSiriはShortcutsツールでユーザーが簡単にコマンドを作れるようになった | TechCrunch Japan](https://web.archive.org/web/20180606012344/https://jp.techcrunch.com/2018/06/05/2018-06-04-apple-gives-users-control-of-siri-with-new-shortcuts-and-suggestions-tools/)
 
 このアプリの原型は、Workflow だということは一目見ればわかります。
 

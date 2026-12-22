@@ -4,7 +4,7 @@ date: "2009-03-14T12:02:34.000Z"
 tags: ["twitter", "hashtag"]
 slug: "57a97366-3b71-41f0-a170-57de371b744d"
 ---
-[nobi-taro Podacast](http://www.castalia.jp/podcast/1582)がやたらとハッシュタグを推すので、影響されすぎて、twitterで[「ハッシュタグつかおーぜ！」的な発言](https://twitter.com/hiro/status/1321802628)をしてみたら面白いことになってきた。というわけで、（もっと面白いことになりますようにという願いを込めて）ブログにポストしておく（昨日からポスト続きだったので少し遠慮していたのですが）。
+[nobi-taro Podacast](https://web.archive.org/web/20090805081626/http://www.castalia.jp/podcast/1582)がやたらとハッシュタグを推すので、影響されすぎて、twitterで[「ハッシュタグつかおーぜ！」的な発言](https://twitter.com/hiro/status/1321802628)をしてみたら面白いことになってきた。というわけで、（もっと面白いことになりますようにという願いを込めて）ブログにポストしておく（昨日からポスト続きだったので少し遠慮していたのですが）。
 
 ハッシュタグってのは、多分[twitterがsummizeを買収](http://www.itmedia.co.jp/news/articles/0807/17/news021.html)して、[twitter検索](http://search.twitter.com/)を強化してきたあたりから出てきたんだと記憶している。ハッシュタグってのは、#（ハッシュ）から始まる文字列のことで、みんなが同じ言葉をつぶやきのなかに入れ込んで検索しやすくしようという試み。
 

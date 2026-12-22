@@ -7,7 +7,7 @@ slug: "bae403f3-f689-41e6-9c3a-1aae7c3ed8f4"
 なんだか「読み逃げ」という言葉があるらしい。
 
 [Okwave  
-ミクシィで読み逃げするマイミク！](http://okwave.jp/qa2835346.html)
+ミクシィで読み逃げするマイミク！](https://web.archive.org/web/20070317195915/http://okwave.jp/qa2835346.html)
 
 ネット上では、メールの返信とか掲示板の返信とか遅い方で、mixiでも触れられていない限りあんまりコメントを残すことは滅多にないのだけど「読み逃げ」と取られるとは。  
 まぁ、確かにネット上だと発言しないと”存在していないと一緒”なのだけど、僕の場合は「あしあと」機能で、きてくれた人が把握できているので、メールとかなくても「気にしてくれてる」ってわかるので、それでOKみたいなところがあるんですけどね。
@@ -16,4 +16,4 @@ slug: "bae403f3-f689-41e6-9c3a-1aae7c3ed8f4"
 
 mixiでもgreeでも外部ブログ機能でVOXを日記の代わりに取り込ませているのだけど、mixiから来た人はVOXメンバーじゃないとコメント残せないんですよね。greeは外部ブログでもちゃんとコメント機能使えるんですけど。(だから、greeの方が好きです・笑)
 
-Originally posted on [qli.vox.com](http://qli.vox.com/library/post/%E8%AA%AD%E3%81%BF%E9%80%83%E3%81%92.html)
+Originally posted on {{< deadlink "http://qli.vox.com/library/post/%E8%AA%AD%E3%81%BF%E9%80%83%E3%81%92.html" >}}qli.vox.com{{< /deadlink >}}

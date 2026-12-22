@@ -12,6 +12,6 @@ Mac用GTDツールとして有名なOmniFocusが初期の頃からOver The Air S
 2.  [State of Sync, Part II](http://culturedcode.com/things/blog/2011/01/state-of-sync-part-ii.html)
 3.  [State of Sync, Part III](http://culturedcode.com/things/blog/2011/03/state-of-sync-part-iii.html)
 
-最後の Part IIIにて、Cloud sync のパイロットテスト募集が宣言されました。パイロットテストは５月２日に開始され、ベータステージで行われるようで、Mac間同期から行われるそうです。Macを２台以上所有している必要がありますし、もちろんベータテストですので、何らかの問題が発生した場合は自己責任になります。もし気になる方は、[募集ページ](http://culturedcode.com/beta/cloudsync/signup/)から応募してみてはいかがでしょうか？
+最後の Part IIIにて、Cloud sync のパイロットテスト募集が宣言されました。パイロットテストは５月２日に開始され、ベータステージで行われるようで、Mac間同期から行われるそうです。Macを２台以上所有している必要がありますし、もちろんベータテストですので、何らかの問題が発生した場合は自己責任になります。もし気になる方は、[募集ページ](https://web.archive.org/web/20110402145722/http://culturedcode.com/beta/cloudsync/signup/)から応募してみてはいかがでしょうか？
 
-Uploaded with [Skitch](http://skitch.com)!
+Uploaded with [Skitch](https://web.archive.org/web/20110329014007/https://skitch.com/)!

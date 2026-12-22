@@ -7,7 +7,7 @@ slug: "99f3bee4-5ab3-4357-8d70-9c2158160800"
 
 Firefox の次世代版である Firefox 3 のベータ版がリリースされました。
 
-[プレスリリース](http://www.mozilla-japan.org/products/firefox/3.0b3/releasenotes/)にも書いてありますが、
+[プレスリリース](https://web.archive.org/web/20080517095644/http://www.mozilla-japan.org/products/firefox/3.0b3/releasenotes/)にも書いてありますが、
 
 > Firefox 3 Beta 3 は Mozilla の次世代 Firefox ブラウザの開発者向けプレビュー版であり、テストを目的とした場合に限りご利用いただくことができます
 

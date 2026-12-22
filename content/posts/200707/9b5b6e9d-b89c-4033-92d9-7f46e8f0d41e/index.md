@@ -10,4 +10,4 @@ Voxでブックマークレット、”Vox This”が登場しました。VOXは
 
 注意としては、公式ブログにもコメントしたのですが、どうやらyoutubeは先日登場した日本語版では無理みたいなので、英語版youtubeで”Vox This”しましょう。
 
-[【Vox使い方講座】新機能’Vox This’を使う — チームVoxブログ](http://team-jp.vox.com/library/post/vox%E4%BD%BF%E3%81%84%E6%96%B9%E8%AC%9B%E5%BA%A7%E6%96%B0%E6%A9%9F%E8%83%BDvox-this%E3%82%92%E4%BD%BF%E3%81%86.html)
+[【Vox使い方講座】新機能’Vox This’を使う — チームVoxブログ](https://web.archive.org/web/20070706045504/http://team-jp.vox.com/library/post/vox%E4%BD%BF%E3%81%84%E6%96%B9%E8%AC%9B%E5%BA%A7%E6%96%B0%E6%A9%9F%E8%83%BDvox-this%E3%82%92%E4%BD%BF%E3%81%86.html?)

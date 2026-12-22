@@ -12,7 +12,7 @@ slug: "1ec685f7-135f-4aa9-913a-327a82f75e60"
 
 一時期Evernoteはとても重かったのですが、改良に改良が重ねられ、最近は起動も速くなりました。 同期も新しいエンジンが導入されています 。また、一番喜ばしいことは、ノート機能の基本的な機能にどんどん手を加えられていること。見出しベースで開け閉めできるようになったり、オフライン機能が使いやすくなったり。
 
-[https://evernote.com/blog/rent-metadata-sync](https://evernote.com/blog/rent-metadata-sync)
+[https://evernote.com/blog/rent-metadata-sync](https://web.archive.org/web/20240826021909/https://evernote.com/blog/rent-metadata-sync)
 
 これまでのEvernoteは更新があまりなく、停滞している雰囲気がありましたが、今は頻繁な更新のおかげで、使っていて楽しいアプリの一つだと思います。
 

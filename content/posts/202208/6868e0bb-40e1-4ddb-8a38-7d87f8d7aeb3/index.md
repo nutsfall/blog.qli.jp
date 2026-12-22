@@ -9,7 +9,7 @@ Marshall から出ている Motif A.N.C.を試してみたので紹介します�
 
 Marshalはギターの世界では有名なアンプメーカー。そしてそのヘッドフォン部門であるMarshal Headphonesは、初期から音の傾向が好みで使っています。今ではオンイヤーヘッドフォンである MAJOR IV をたまに使います。「たまに」というほど頻度が低い理由は、このヘッドフォンがノイズキャンセリングを搭載していないことと、ヘッドフォンという形状がマスクと一緒だと使いづらい、という２つです。
 
-[Buy Marshall Motif A.N.C. True Wireless Headphones](https://www.marshallheadphones.com/jp/en/motif-anc.html)
+[Buy Marshall Motif A.N.C. True Wireless Headphones](https://web.archive.org/web/20220826124735/https://www.marshallheadphones.com/jp/en/motif-anc.html)
 
 Motif A.N.C.は、Marshall Headphonesのイヤホンのラインナップの一つ。もともとヘッドフォンはMAJOR、イヤホンはMINORというラインだったのですが、ANC付きのためか、新しくMotifというラインが登場しました。と言っても発売されたのは2022年1月21日。もう半年以上前のことです。
 

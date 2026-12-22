@@ -8,13 +8,13 @@ GoogleがGoogle I/O 2012を開始しました。基調講演で多くのもの�
 
 ## Google+ イベント
 
-Google+イベントは、google+上でイベントを作り、イベントの告知を行うだけではなく、写真の共有やタイムラインの共有を行うことができます。Twitterでよくあるイベントの時の公式ハッシュタグを使った投稿を専用のページにまとめた感じ。詳細は、[こちら](http://www.google.com/+/learnmore/events/) です。
+Google+イベントは、google+上でイベントを作り、イベントの告知を行うだけではなく、写真の共有やタイムラインの共有を行うことができます。Twitterでよくあるイベントの時の公式ハッシュタグを使った投稿を専用のページにまとめた感じ。詳細は、[こちら](https://web.archive.org/web/20120628005028/http://www.google.com/+/learnmore/events/) です。
 
 一番気になったのは、Google+イベントがGoogleカレンダー上で表示されるという点。ちょっとiOS6を思い出したのです。
 
 ## iOS6
 
-iOS6はすでに [先行告知](http://www.apple.com/jp/ios/ios6/#facebook) されているとおり、Facebookと統合されます。統合されるというのはどういうことかというと、Facebookのイベントがカレンダーに表示されたり、Facebookの友だちの情報がアドレス帳に表示されたりします。iOS6はほとんどFacebookフォンになります。
+iOS6はすでに [先行告知](https://web.archive.org/web/20120623202526/http://www.apple.com/jp/ios/ios6/#facebook) されているとおり、Facebookと統合されます。統合されるというのはどういうことかというと、Facebookのイベントがカレンダーに表示されたり、Facebookの友だちの情報がアドレス帳に表示されたりします。iOS6はほとんどFacebookフォンになります。
 
 ## PIMとSNS
 

@@ -9,7 +9,7 @@ slug: "8cfb01b7-13ba-4518-b252-05848bd92df3"
 Github社の人が、ライブストリーミングやったり、スピーカーやったり、ステッカー持ってきたり、  
 パワフルに動いていましたが、Github社非公式のイベントでした。
 
-*   プレゼン資料: [http://githubkaigi.org](http://githubkaigi.org)
+*   プレゼン資料: [http://githubkaigi.org](https://web.archive.org/web/20140607095334/http://githubkaigi.org/)
 *   Tweetまとめ: [http://togetter.com/li/674488](http://togetter.com/li/674488)
 *   Rebuild.fm : [http://rebuild.fm](http://rebuild.fm) (エピソード46かな？)
 

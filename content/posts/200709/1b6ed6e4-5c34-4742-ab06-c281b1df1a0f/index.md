@@ -19,4 +19,4 @@ slug: "1b6ed6e4-5c34-4742-ab06-c281b1df1a0f"
 
 #あとは2009年まで残っているmrchildren-fan.netドメインの使い道が残ってる。
 
-Originally posted on [qli.vox.com](http://qli.vox.com/library/post/mrchildren-online%E3%81%AE%E9%96%89%E9%8E%96%E5%AE%A3%E8%A8%80.html)
+Originally posted on {{< deadlink "http://qli.vox.com/library/post/mrchildren-online%E3%81%AE%E9%96%89%E9%8E%96%E5%AE%A3%E8%A8%80.html" >}}qli.vox.com{{< /deadlink >}}

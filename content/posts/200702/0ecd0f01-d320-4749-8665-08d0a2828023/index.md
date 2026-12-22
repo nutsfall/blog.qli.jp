@@ -4,7 +4,7 @@ date: "2007-02-13T12:20:57.000Z"
 tags: ["gtd", "tiddlywiki"]
 slug: "0ecd0f01-d320-4749-8665-08d0a2828023"
 ---
-GTDが続きますが、こちらはツールのご紹介。[Tiddlywiki](http://www.tiddlywiki.com/)といえば、[GTDtiddlywiki](http://shared.snapgrid.com/)とかが有名ですが、こちらはそれとはまた別のTiddlywikiベースのGTDツール。
+GTDが続きますが、こちらはツールのご紹介。[Tiddlywiki](http://www.tiddlywiki.com/)といえば、[GTDtiddlywiki](https://web.archive.org/web/20070220055636/http://shared.snapgrid.com/)とかが有名ですが、こちらはそれとはまた別のTiddlywikiベースのGTDツール。
 
 [MonkeyGTD — gtd inspired task manager powered by tiddlywiki](http://monkeygtd.tiddlyspot.com/)
 

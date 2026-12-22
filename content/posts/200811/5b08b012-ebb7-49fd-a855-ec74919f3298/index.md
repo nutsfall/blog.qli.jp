@@ -18,7 +18,7 @@ Movable Typeもそうなのですが、TypepadではタイトルからURLを生�
 
 このブログでは以前からフィードにFeedburner.jpを利用しています。たとえば、Google ReaderなんかでフィードのURLを直接購読するのではなく、 [http://blog.qli.jp/](http://blog.qli.jp/) を購読するようにしてしまうと、オートディスカバリー機能で、ブログのオリジナルのフィードを購読することになってしまいます。
 
-Typepad.jpではFeedburner.jpとの連携機能により、オリジナルフィードへのリクエストをfeedburnerに転送する機能を利用していたのですが、Typepad.comの方では Feedburner.comとの連携機能はあるものの、Feedburner.jpとの連携はできませんでした（Feedbuner.jpとFeedburner.comは同じサービスを提供していますがアカウント体系が異なります)。ですので、現在連携できていない状態です。一応要望は出しておきましたが、もし差し支えなければ一度確認いただきfeedburner側のURLの方を購読し直していただけると、非常にありがたいです。feedburner.jp側のURLは [http://feeds.feedburner.jp/qli](http://feeds.feedburner.jp/qli) です。
+Typepad.jpではFeedburner.jpとの連携機能により、オリジナルフィードへのリクエストをfeedburnerに転送する機能を利用していたのですが、Typepad.comの方では Feedburner.comとの連携機能はあるものの、Feedburner.jpとの連携はできませんでした（Feedbuner.jpとFeedburner.comは同じサービスを提供していますがアカウント体系が異なります)。ですので、現在連携できていない状態です。一応要望は出しておきましたが、もし差し支えなければ一度確認いただきfeedburner側のURLの方を購読し直していただけると、非常にありがたいです。feedburner.jp側のURLは [http://feeds.feedburner.jp/qli](https://web.archive.org/web/20081202034057/http://feeds.feedburner.jp/qli) です。
 
 Google Readerで購読者数を調べたところ以下のようになっていました：
 

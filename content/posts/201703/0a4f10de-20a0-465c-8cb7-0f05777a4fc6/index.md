@@ -29,4 +29,4 @@ SHIBUYA AX で無料ライブをやった(2009 年)こともあるし、ap bank 
 
 本人たちがどう考えているのかはわからないけど、自分が見てきた 7 年間で、LEGO BIG MORL は自分たちが奏でるべき音と、奏でるべき場所を見つけたように思う。だからかもしれない。「心臓の居場所」に収録された、」あなたがいればいいのに”は小林武史プロデュースで、彼の特徴であるストリングスが鳴っているにもかかわらず、等身大のサウンドとして聞こえてくる。
 
-[LEGO BIG MORL の「心臓の居場所」を iTunes で](https://itunes.apple.com/jp/album/shinzou-no-ibasyo/id1210255804)
+{{< deadlink "https://itunes.apple.com/jp/album/shinzou-no-ibasyo/id1210255804" >}}LEGO BIG MORL の「心臓の居場所」を iTunes で{{< /deadlink >}}

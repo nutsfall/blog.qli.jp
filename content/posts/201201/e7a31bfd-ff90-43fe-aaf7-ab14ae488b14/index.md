@@ -8,7 +8,7 @@ Xperiaのブロガーミーティングがあるというので参加してき�
 
 ## Xperia NX / Xperia acro HD
 
-イベントの目的は、Xperia NXとXperia acro HDを触ってみること。最初に、ソニーエリクソンの部長さんからのカタログそのままっぽい商品概要の説明があり、いよいよ体験会へ。商品概要はソニエリのWEBサイト（[Xperia NX](http://www.sonyericsson.co.jp/product/docomo/so-02d/index.html)、[Xperia acro HD for docomo](http://www.sonyericsson.co.jp/product/docomo/so-03d/index.html), [Xperia acro HD for au](http://www.sonyericsson.co.jp/product/au/is12s/index.html)) を見てください、ということで割愛。
+イベントの目的は、Xperia NXとXperia acro HDを触ってみること。最初に、ソニーエリクソンの部長さんからのカタログそのままっぽい商品概要の説明があり、いよいよ体験会へ。商品概要はソニエリのWEBサイト（[Xperia NX](https://web.archive.org/web/20120120112434/http://www.sonyericsson.co.jp/product/docomo/so-02d/index.html)、[Xperia acro HD for docomo](https://web.archive.org/web/20120120115001/http://www.sonyericsson.co.jp/product/docomo/so-03d/index.html), [Xperia acro HD for au](https://web.archive.org/web/20120120165657/http://www.sonyericsson.co.jp/product/au/is12s/index.html)) を見てください、ということで割愛。
 
 Xperia NXとXperia acro HDは使用感としてはほぼ同じ感じ。スペックもほぼ同じですからね。Xperia acroユーザーでしたけれども、Xperia acroは動作に引っかかりを感じることがあって操作感を損ねているなという印象があったので、とても大きな進化ですね。
 

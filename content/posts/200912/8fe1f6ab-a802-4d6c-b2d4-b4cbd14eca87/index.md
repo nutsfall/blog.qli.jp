@@ -12,4 +12,4 @@ SleepCycleをセットして、目覚ましを止めるまでの睡眠状態が�
 
 SleepCycleのiTunes Storeへのリンクはこちらです
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20091204032348/http://skitch.com/)!

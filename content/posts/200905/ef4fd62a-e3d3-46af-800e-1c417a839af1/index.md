@@ -10,13 +10,13 @@ slug: "ef4fd62a-e3d3-46af-800e-1c417a839af1"
 
 届いたメールからタスクが発生することが多いので、メールはどうしてもinboxになってしまいますね。自分が使っているメールサービスは、Gmail / MobileMe の２つ。ケータイのメールサービスもありますが、そちらからはinboxに入れるようなタスクはあまり発生しません（ケータイに着信したメールもGmailに取り込んじゃっています）。The Inbox Makeoverで管理していて、Gmailの場合はスターを、MobileMeの場合は別に”Starred”というフォルダを作って管理しています。スターのメールは週次レビューの時に空にしていますよ。
 
-## [Google Reader](http://www.google.com/reader/)
+## {{< deadlink "http://www.google.com/reader/" >}}Google Reader{{< /deadlink >}}
 
 RSSを読んでいて、”あ、あとでチェックしたいな”というのが出てくるのが、フィードリーダ。GoogleReader もスターを持っているので、”あとで”的なものをスターで管理しています。このスターも週次レビューの時に空にしていますね。
 
 ## Recorder Pro
 
-いわゆるオーディオキャプチャ。文字を入力するのが面倒なときに活躍しますね。今はiPhone用アプリであるRecorder Pro(元iDicto Recorder) ([iTunes](http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=290854227&mt=8))を利用していますが、iPhone OS 3.0ではiTunesとsync可能な標準アプリがお目見えするらしいので、リリースされ次第乗り換えちゃうつもりでいます。欠点は街中でオーディオキャプチャするのは抵抗を感じちゃう点ですかね。これも週次レビューの時に空にしていますよ。
+いわゆるオーディオキャプチャ。文字を入力するのが面倒なときに活躍しますね。今はiPhone用アプリであるRecorder Pro(元iDicto Recorder) ({{< deadlink "http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=290854227&mt=8" >}}iTunes{{< /deadlink >}})を利用していますが、iPhone OS 3.0ではiTunesとsync可能な標準アプリがお目見えするらしいので、リリースされ次第乗り換えちゃうつもりでいます。欠点は街中でオーディオキャプチャするのは抵抗を感じちゃう点ですかね。これも週次レビューの時に空にしていますよ。
 
 ## inbox用のはこ
 

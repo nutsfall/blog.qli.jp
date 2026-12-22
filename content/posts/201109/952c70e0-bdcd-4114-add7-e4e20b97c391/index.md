@@ -6,7 +6,7 @@ slug: "952c70e0-bdcd-4114-add7-e4e20b97c391"
 ---
 MacRumorsによると、BGR reportsが”信頼できるソース”からの情報として、iOS5の今後のスケジュールを載せているそうです([リンク](http://www.macrumors.com/2011/09/13/ios-5-beta-8-on-friday-gm-on-september-23rd-carrier-approval-by-october-5th/))。それによると、iOS 5 beta 8 を９月１６日に、iOS 5 Gold Master を ９月２３日に、予定しているとのこと。さらには１０月５日にキャリアによる判断がなされたあと、10月上旬にはリリースされるだろうとのこと。次期iPhoneも10月リリースだといううわさが別の記事であがっていました。
 
-Sonyからは、[タブレット](http://www.sony.jp/CorporateCruise/Press/201109/11-0901/)やら、[ウォークマン](http://www.sony.jp/CorporateCruise/Press/201109/11-0913B/)やら、[ゲーム機](http://www.jp.playstation.com/info/release/nr_20110914_psvita.html)やら、[携帯電話](http://www.sonyericsson.co.jp/company/press/20110914_xperiaplay.html)やら、発表されていますが、[iOS5](http://www.apple.com/jp/ios/ios5/) の足音も着実に近づいています。
+Sonyからは、[タブレット](http://www.sony.jp/CorporateCruise/Press/201109/11-0901/)やら、[ウォークマン](http://www.sony.jp/CorporateCruise/Press/201109/11-0913B/)やら、[ゲーム機](https://web.archive.org/web/20110923172943/http://www.jp.playstation.com/info/release/nr_20110914_psvita.html)やら、[携帯電話](https://web.archive.org/web/20110923184137/http://www.sonyericsson.co.jp/company/press/20110914_xperiaplay.html)やら、発表されていますが、[iOS5](https://web.archive.org/web/20110908021909/http://www.apple.com/jp/ios/ios5/) の足音も着実に近づいています。
 
 というわけで、iOS5ってなんだっけ？というおさらい。
 

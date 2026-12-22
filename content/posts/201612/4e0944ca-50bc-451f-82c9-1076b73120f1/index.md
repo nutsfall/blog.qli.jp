@@ -4,13 +4,13 @@ date: "2016-12-02T23:08:00.000Z"
 tags: ["todoist", "gtd", "productivity"]
 slug: "4e0944ca-50bc-451f-82c9-1076b73120f1"
 ---
-Todoist が [Smart Re-Schedule というものをリリースして](https://blog.todoist.com/ja/2016/11/17/smart-schedule/)しばらく使った。
+Todoist が [Smart Re-Schedule というものをリリースして](https://web.archive.org/web/20161226163045/https://blog.todoist.com/ja/2016/11/17/smart-schedule/)しばらく使った。
 
 Todoist は、計画時に「いつやるか」を決めて、それを実行することをサポートするツールだと認識している。GTDが、タスク全体を「システム」に入れることで、自分を鏡に映すように全体を把握するものなのだけど、その中にある カレンダー (43 Folders) という部分だけを切り出したようなツールだ。
 
 Smart Re-Schedule は「今日やる」と決めたタスクが、他のタスクの影響や、体調などでやらないことを決めた時に、「次にいつやるか」を決めるのをAIに任せてしまおう、という機能だ。
 
-しばらく使ってみて、[Todoistの日本語ブログ記事](https://blog.todoist.com/ja/2016/07/25/gtd/)にも紹介されている、アイゼンハワーマトリクスを思いだした。それは、「タスクをいつ実行すべきか」という問題の解き方を教えてくれるのがこのアイゼンハワーマトリクスだと感じたから。
+しばらく使ってみて、[Todoistの日本語ブログ記事](https://web.archive.org/web/20180715143007/https://blog.todoist.com/ja/2016/07/25/gtd/)にも紹介されている、アイゼンハワーマトリクスを思いだした。それは、「タスクをいつ実行すべきか」という問題の解き方を教えてくれるのがこのアイゼンハワーマトリクスだと感じたから。
 
 アイゼンハワーマトリクスの紹介は[Lifehacker.jpの記事に任せる](http://www.lifehacker.jp/2014/06/140601eisenhower.html) 。
 

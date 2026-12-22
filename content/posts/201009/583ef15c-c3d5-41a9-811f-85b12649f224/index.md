@@ -14,4 +14,4 @@ slug: "583ef15c-c3d5-41a9-811f-85b12649f224"
 
 ■運営者について
 
-運営者は [こちらのプロフィール](http://about.me/hiro.qli)をごらんください
+運営者は [こちらのプロフィール](https://web.archive.org/web/20120122093408/http://about.me/hiro.qli)をごらんください

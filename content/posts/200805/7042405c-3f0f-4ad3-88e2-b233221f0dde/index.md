@@ -6,7 +6,7 @@ slug: "7042405c-3f0f-4ad3-88e2-b233221f0dde"
 ---
 今回はお知らせとお願いのエントリー。
 
-実は5月10日に新しいブログをオープンしました。ブログの名前は”[mcol blog](http://blog.mrchildren-fan.net/)”です。
+実は5月10日に新しいブログをオープンしました。ブログの名前は”[mcol blog](https://web.archive.org/web/20080518040142/http://blog.mrchildren-fan.net/)”です。
 
 恥ずかしながら、Mr.Childrenの大ファンで（ってことは知ってる人が多いのかな？）このブログ以前から、Mr.Children onlineというサイトをやっています。
 

@@ -12,7 +12,7 @@ slug: "77d06863-b668-4fd3-8d74-dd3dd0aad81c"
 
 具体的には
 
-[Symantec Security Response Weblog: Beware of LZH](http://www.symantec.com/enterprise/security_response/weblog/2007/06/beware_of_lzh.html)
+[Symantec Security Response Weblog: Beware of LZH](https://web.archive.org/web/20070628202131/http://www.symantec.com/enterprise/security_response/weblog/2007/06/beware_of_lzh.html)
 
 > All  
 > the ingredients required by file format exploit recipes. The difficulty  

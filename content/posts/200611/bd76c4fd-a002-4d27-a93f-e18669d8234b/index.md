@@ -6,7 +6,7 @@ slug: "bd76c4fd-a002-4d27-a93f-e18669d8234b"
 ---
 myloブログでWi-Fi機能について説明がありました。
 
-[So-net blog:平日更新 日刊“mylo”:ワイヤレスLAN接続についてあれこれ](http://blog.so-net.ne.jp/mylo/2006-11-08)
+[So-net blog:平日更新 日刊“mylo”:ワイヤレスLAN接続についてあれこれ](https://web.archive.org/web/20070213215224/http://blog.so-net.ne.jp/mylo/2006-11-08)
 
 > ということで、“mylo”のワイヤレスLAN機能について、ご覧いただきましょう。
 

@@ -34,7 +34,7 @@ MacどおしだとiChatを使うことで、同じようなことができまし
 
 リリースは来年2011年夏。おそらく詳細な発表は例年6月に行われているWWDCで行われるのだと思いますが、ついに百獣の王Lionを冠したOSということで、自ずと期待度は高まります。
 
-[macOS](http://www.apple.com/jp/macosx/lion/)
+[macOS](https://web.archive.org/web/20101023185103/http://www.apple.com/jp/macosx/lion/)
 
 ## MacBook Air(Late 2010)
 

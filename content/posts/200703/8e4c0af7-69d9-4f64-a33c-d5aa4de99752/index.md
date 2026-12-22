@@ -6,10 +6,10 @@ slug: "8e4c0af7-69d9-4f64-a33c-d5aa4de99752"
 ---
 うちは影響全くなかったし、どこのISPの障害情報見ても過去ログすら残っていないし、新聞などでも報道されていなかったので、ウソかホントかわからないのだけど、どうやらこの週末、アメリカ向けの特定のネットワークが麻痺してたらしい。
 
-[Apple Support Discussions](http://discussions.info.apple.co.jp/WebX?128@616.2YnzbJADPbV.18@.f020ea3)にてあがっていたのを読んだだけだけど、これ本当なのだろうか？ちなみに、ここも(おそらく)米国内のサーバのはず。真実はいかに？
+{{< deadlink "http://discussions.info.apple.co.jp/WebX?128@616.2YnzbJADPbV.18@.f020ea3" >}}Apple Support Discussions{{< /deadlink >}}にてあがっていたのを読んだだけだけど、これ本当なのだろうか？ちなみに、ここも(おそらく)米国内のサーバのはず。真実はいかに？
 
 追記(2007/3/15 0:41):  
-[KDDIの法人向けサービスの障害情報](http://www.kddi.com/business/service/internet/kaiin/shogai/internet_shogai_f.html)にのっていました。以下転載：
+{{< deadlink "http://www.kddi.com/business/service/internet/kaiin/shogai/internet_shogai_f.html" >}}KDDIの法人向けサービスの障害情報{{< /deadlink >}}にのっていました。以下転載：
 
 > 掲載日: 2007年03月14日  
 >   

@@ -12,7 +12,7 @@ slug: "22c6363c-f9fe-49cd-877f-15ce0b971836"
 
 スクリーンショットをのせた方がわかりやすいのでのせておきます。コンテキストビューの左パネルですね。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090813095324/http://skitch.com/)!
 
 もともと、Next Actionでないタスクにはコンテキストは不要です。たとえば会社にいたときに、会社にいる時用のリストを参照したときに現れるタスクを処理する、そのときの”会社にいる時用”というのを表すために使うのがコンテキスト”office”なので、Next Actionでないタスクが、コンテキスト”office”のリストに出てくることにあまり意味はないですよね。
 

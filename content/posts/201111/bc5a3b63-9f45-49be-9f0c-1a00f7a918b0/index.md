@@ -8,4 +8,4 @@ iPad アプリに [Flipboard](http://itunes.apple.com/jp/app/flipboard/id3588012
 
 [500px](http://500px.com/) というのは、Flickr みたいな写真共有サイト。Flickr とは違うのは、 500px にはかなりプロのフォトグラファーがいるということ。その写真はどれも美しいです。その写真をFlipboardで見れるのですから、迫力が違います。ちなみに、[500px](http://itunes.apple.com/jp/app/500px/id471965292?mt=8) には専用アプリもあります。
 
-Uploaded with [Skitch](http://skitch.com)!
+Uploaded with [Skitch](https://web.archive.org/web/20111126080512/http://www.skitch.com/)!

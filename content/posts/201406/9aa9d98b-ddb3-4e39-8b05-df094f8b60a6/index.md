@@ -15,7 +15,7 @@ au wallet は WebMoneyというサービスをKDDI用にちょっとカスタマ
 *   [Suica](http://www.jreast.co.jp/suica/)
 *   [Starbucks Card](http://www.starbucks.co.jp/card/)
 *   [WebMoney](http://www.webmoney.jp)
-*   [au wallet](http://www.au.kddi.com/au-id/au-wallet/)
+*   [au wallet](https://web.archive.org/web/20140613030515/http://www.au.kddi.com/au-id/au-wallet/)
 
 ## 入金方法
 

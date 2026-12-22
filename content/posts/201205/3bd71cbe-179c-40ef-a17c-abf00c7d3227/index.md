@@ -8,7 +8,7 @@ auが自宅Wi-Fi化にむけて配布している au HOME SPOT CUBE。たまた�
 
 ## au HOME SPOT CUBEとは？
 
-auが自宅をwifi環境にするために配布しているデバイスです([公式サイト](http://www.au.kddi.com/wifi/wifi_home_spot/index.html))。au wifiアプリがiPhone版/Android版ともに配布されていて、それを使うことで自動設定することができます。au wifi アプリというのは、au WiFi SPOTを使うときに、最寄りのアクセスポイントを確認したり、接続・認証状態を確認することができるアプリで、auのWifi関連サービスをまとめているアプリということになります。
+auが自宅をwifi環境にするために配布しているデバイスです([公式サイト](https://web.archive.org/web/20120505134336/http://www.au.kddi.com/wifi/wifi_home_spot/index.html))。au wifiアプリがiPhone版/Android版ともに配布されていて、それを使うことで自動設定することができます。au wifi アプリというのは、au WiFi SPOTを使うときに、最寄りのアクセスポイントを確認したり、接続・認証状態を確認することができるアプリで、auのWifi関連サービスをまとめているアプリということになります。
 
 ## 自動設定とは？
 

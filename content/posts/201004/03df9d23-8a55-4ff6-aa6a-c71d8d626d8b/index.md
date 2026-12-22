@@ -4,7 +4,7 @@ date: "2010-04-18T21:45:49.000Z"
 tags: ["android", "au"]
 slug: "03df9d23-8a55-4ff6-aa6a-c71d8d626d8b"
 ---
-3月30日にauから発表された、Android端末IS01([IS Series](http://au-is.jp/))。
+3月30日にauから発表された、Android端末IS01({{< deadlink "http://au-is.jp/" >}}IS Series{{< /deadlink >}})。
 
 2台目需要を狙う端末ということもあって、iPhoneやXperiaといった1台目端末を期待していた人からは肩すかしだったようですが、あの深澤さんのデザインということもあって、実物を見るために原宿にあるKDDIデザイニングスタジオに行ってきました。
 

@@ -30,4 +30,4 @@ Thank you, BOSS. Good luck in your future. We looking forward to meet you again,
 p.s.  
 最後に。マリヤンの通訳をつとめてくれた高野さんの存在にも言及したいと思う。プレミアリーグのコーチとして過ごした経験を持つ彼がマリヤンのよき理解者になっていたのだろう。決して流暢ではなかったマリヤンの英語を理解し、代弁し続けた彼にも同じようにエールを送りたい。
 
-Cover photo by Jinho Jung [https://flic.kr/p/6ZzLLi](https://flic.kr/p/6ZzLLi)
+Cover photo by Jinho Jung {{< deadlink "https://flic.kr/p/6ZzLLi" >}}https://flic.kr/p/6ZzLLi{{< /deadlink >}}

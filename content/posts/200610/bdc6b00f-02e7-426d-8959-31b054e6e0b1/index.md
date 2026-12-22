@@ -7,7 +7,7 @@ slug: "bdc6b00f-02e7-426d-8959-31b054e6e0b1"
 
 音楽系ＳＮＳ第２弾という感じですが。playlog は一週間くらいつかったんですが、ilike は昨日登録したばっかです。
 
-これは、[TechCrunch Japan の記事](http://jp.techcrunch.com/archives/yahoo-bookmarks-enters-21st-century/)で知ったんですが、音楽系ＳＮＳに食傷気味でパスしてました。いろんなところで紹介記事がのってたのでとりあえずって感じで登録してみました。基本的にはもう iTunes のプラグインとして動作する、iLike パネルがあって、そこから聞いた音楽の記録とか送信するようです。この点は別にアプリを立ち上げたりしないので好印象。そればかりではなくて、今まで聞いた回数とかもいきなりアップしちゃうんですね。
+これは、[TechCrunch Japan の記事](https://web.archive.org/web/20061029074928/http://jp.techcrunch.com/archives/yahoo-bookmarks-enters-21st-century/)で知ったんですが、音楽系ＳＮＳに食傷気味でパスしてました。いろんなところで紹介記事がのってたのでとりあえずって感じで登録してみました。基本的にはもう iTunes のプラグインとして動作する、iLike パネルがあって、そこから聞いた音楽の記録とか送信するようです。この点は別にアプリを立ち上げたりしないので好印象。そればかりではなくて、今まで聞いた回数とかもいきなりアップしちゃうんですね。
 
 残念だったのは２バイト文字に対応していなかったこと。どうやら、楽曲名かバンド名に２バイト文字があると送信に失敗するようで、うまく送信履歴として残ってくれていないようです。洋楽メインに聞く人は問題ないですが、邦楽メインの方は気をつけましょう。
 
@@ -15,8 +15,8 @@ ilike はどうやらソーシャルではあるけど、ＳＮＳではあり�
 
 あとはあちこち invite 配布して楽しむかなぁと思ってます。
 
-- リンク: [Going My Way: 気になった曲がすぐに聞ける、音楽でつながる、iLike](http://kengo.preston-net.com/archives/002878.shtml "Going My Way: 気になった曲がすぐに聞ける、音楽でつながる、iLike").
-- リンク: [caramel*vanilla » 音楽系 SNS iLike を試してみた](http://caramel-tea.com/2006/10/ilike/ "caramel*vanilla » 音楽系SNS iLikeを試してみた").
+- リンク: [Going My Way: 気になった曲がすぐに聞ける、音楽でつながる、iLike](https://web.archive.org/web/20061108041418/http://kengo.preston-net.com/archives/002878.shtml).
+- リンク: [caramel*vanilla » 音楽系 SNS iLike を試してみた](https://web.archive.org/web/20070328201829/http://caramel-tea.com/2006/10/ilike/).
 
 p.s.
 

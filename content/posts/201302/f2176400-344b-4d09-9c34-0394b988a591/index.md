@@ -4,7 +4,7 @@ date: "2013-02-28T23:31:10.000Z"
 tags: ["emobile", "android", "stream-x"]
 slug: "f2176400-344b-4d09-9c34-0394b988a591"
 ---
-emobile主催の新商品体験会に行ってきました。新商品っていうのは、emobile初のLTEスマートフォン、[STREAM X GL07S](http://emobile.jp/products/gl07s/) です。
+emobile主催の新商品体験会に行ってきました。新商品っていうのは、emobile初のLTEスマートフォン、[STREAM X GL07S](https://web.archive.org/web/20130228154340/http://emobile.jp/products/gl07s/) です。
 
 ANMカイさんの安定度抜群の事前説明とMCで、emobileの方がスマートフォンの特徴、今回の新しい料金体系などなどをご説明していただき、端末のお触りタイムへ。今回は一人一デバイスが割り当てられていて、思う存分楽しめました。
 

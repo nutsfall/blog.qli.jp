@@ -12,7 +12,7 @@ JALでもANAでもマイレージサービスをやっていて、マイレー�
 
 [JAL - iPhoneアプリ「Wallet（Passbook）」](https://www.jal.co.jp/k-tai/appli/passbook/)
 
-[iPhone向けアプリケーション Passbook・Wallet [国内線]｜ANA](https://www.ana.co.jp/share/mobile/smartphone/passbook/)
+[iPhone向けアプリケーション Passbook・Wallet [国内線]｜ANA](https://web.archive.org/web/20150108220632/http://www.ana.co.jp/share/mobile/smartphone/passbook/)
 
 JALのPassbookチケットを以前使ったことがあるのですが、チケットがQRコード化されているだけで、それ以上のメリットはなかったと感じました。使ったのがかなり前で、それ以降はICカードを使っているので、もしかすると改善されているかもしれません。
 

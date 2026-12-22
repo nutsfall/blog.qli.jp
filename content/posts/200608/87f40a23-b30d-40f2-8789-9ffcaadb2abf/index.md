@@ -25,4 +25,4 @@ check\*padはタスクを片付けた後の爽快感がたまらないので、�
 *   週次レビューを忘れない。（なぜか掃除がしたくなるけど）
 
 といったようなことを気をつけていけば問題ないかと思います。自分も反省と発見の毎日ですが。  
-あとは、メールできたタスクをどう簡単にcheck\*padに統合できるかというのをかんがえなきゃなぁ。[remember the milkは簡単な方法がある](http://kengo.preston-net.com/archives/002770.shtml)みたいですけど。
+あとは、メールできたタスクをどう簡単にcheck\*padに統合できるかというのをかんがえなきゃなぁ。[remember the milkは簡単な方法がある](https://web.archive.org/web/20070216035624/http://kengo.preston-net.com/archives/002770.shtml)みたいですけど。

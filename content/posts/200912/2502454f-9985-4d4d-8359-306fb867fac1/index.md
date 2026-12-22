@@ -30,7 +30,7 @@ slug: "2502454f-9985-4d4d-8359-306fb867fac1"
 *   [Quartette Parade](https://www.amazon.co.jp/dp/B001LPF15W)
 
 *   :: lego big morl
-*   [ウルトラC](http://www.towerrecords.co.jp/sitemap/CSfCardMain.jsp?GOODS_NO=1919498&GOODS_SORT_CD=104) :: ナオト・インティライミ
+*   {{< deadlink "http://www.towerrecords.co.jp/sitemap/CSfCardMain.jsp?GOODS_NO=1919498&GOODS_SORT_CD=104" >}}ウルトラC{{< /deadlink >}} :: ナオト・インティライミ
 
 でしょうか。これ以外にも、マイラバがavexへの移転2作目でとっても素晴らしいアルバムを出してくれて安心したとか、PhilHarmoUniQueがやっとアルバム出したとか、いろいろありますが、とりあえずこの5枚ですね。
 

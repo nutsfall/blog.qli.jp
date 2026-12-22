@@ -11,4 +11,4 @@ slug: "fd37b9d0-96e5-42ed-a6dc-e82c250460e8"
 リンク：
 
 *   [100万人のキャンドルナイト](http://www.candle-night.org/jp/)
-*   [キャンドルナイトイベント](http://event.candle-night.org/)
+*   [キャンドルナイトイベント](https://web.archive.org/web/20080620101514/http://event.candle-night.org/?)

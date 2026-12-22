@@ -26,7 +26,7 @@ slug: "1ea7d46c-8cd5-4bbc-abfb-ac323780f21c"
 
 最近Bluetooth版も開発中みたいなので、気になり始めているところです。
 
-*   [CES2016：Zound Industries、MarshallのBluetoothヘッドフォン「Marshall Major II Bluetooth」を展示](http://www.macotakara.jp/blog/report/entry-28959.html)
+*   [CES2016：Zound Industries、MarshallのBluetoothヘッドフォン「Marshall Major II Bluetooth」を展示](https://web.archive.org/web/20160116172919/http://www.macotakara.jp/blog/report/entry-28959.html)
 
 ### イヤフォン
 

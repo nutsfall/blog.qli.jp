@@ -8,7 +8,7 @@ slug: "cad7f6a3-e079-4ba1-bce0-340781b12673"
 
 WEB上では未読メールがINBOXに着信し、それを読んでArchivesすることで、All Mailに移動される。これがIMAP上では、未読メールもAll Mailに入っているので、Archivesを改めてやる必要がないようだ。
 
-つまり、どういうことかというと、INBOX上のメールを読んだ後削除すれば、WEB上でArchiveしたのと同じということ。実は最近[muttというコマンドラインでメールを読むクライアント](http://hiroqli.blogspot.com/2007/11/mutt-15mutt-gmail-imap.html)でGmail IMAPにアクセスすることがあるのだけど、これだと読んで削除すればいいだけなので、楽。
+つまり、どういうことかというと、INBOX上のメールを読んだ後削除すれば、WEB上でArchiveしたのと同じということ。実は最近{{< deadlink "http://hiroqli.blogspot.com/2007/11/mutt-15mutt-gmail-imap.html" >}}muttというコマンドラインでメールを読むクライアント{{< /deadlink >}}でGmail IMAPにアクセスすることがあるのだけど、これだと読んで削除すればいいだけなので、楽。
 
 ちなみに、読んで気になれば、フラグ（たいていのメールソフトにはついてますよね）をたててあげれば、スターをつけたのと同じになって、Starredディレクトリに現れるようになる。[WEBとIMAPの操作の対応表](http://mail.google.com/support/bin/answer.py?answer=77657)はGmailヘルプにあるのでご参照を。
 

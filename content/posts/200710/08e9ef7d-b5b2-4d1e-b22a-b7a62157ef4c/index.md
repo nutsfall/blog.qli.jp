@@ -39,4 +39,4 @@ MacBook Proだとリリースは以下の通り：
 
 追記：
 
-もういっこ記事にしようと思ったけど、追記に変更。HWのウワサに関しては、今年中にあと5機種の発表があるとか、[MacBook nanoがいよいよ登場しそうだ](http://japanese.engadget.com/2007/10/19/macbook-leopard/)とか、MacBookがアルミになるとか、[Mac Proが新しくなる](http://blog.livedoor.jp/applebrothers/archives/51223742.html)とか、マルチタッチのタブレットっぽいものが出るとか、Mac miniがMac nanoになるとか枚挙に暇がありません(おぉ、ちゃんとウワサが5個揃った)。3rd MacBookシリーズの前例もあるので、いきなりApple Storeがクローズして”新製品出ました”ってのはよくある話です。26日の6時にApple Store行ったら見覚えのないMacが並んでても不思議ではありません。最近のウワササイトは直前のウワサの的中率が100%近いのでちと恐いところですね。
+もういっこ記事にしようと思ったけど、追記に変更。HWのウワサに関しては、今年中にあと5機種の発表があるとか、[MacBook nanoがいよいよ登場しそうだ](https://web.archive.org/web/20071021024356/http://japanese.engadget.com/2007/10/19/macbook-leopard/)とか、MacBookがアルミになるとか、[Mac Proが新しくなる](http://blog.livedoor.jp/applebrothers/archives/51223742.html)とか、マルチタッチのタブレットっぽいものが出るとか、Mac miniがMac nanoになるとか枚挙に暇がありません(おぉ、ちゃんとウワサが5個揃った)。3rd MacBookシリーズの前例もあるので、いきなりApple Storeがクローズして”新製品出ました”ってのはよくある話です。26日の6時にApple Store行ったら見覚えのないMacが並んでても不思議ではありません。最近のウワササイトは直前のウワサの的中率が100%近いのでちと恐いところですね。

@@ -10,7 +10,7 @@ Softbank mobileから[iPhoneの詳細ページが公開](http://mb.softbank.jp/m
 
 なお、期限は7月5日明日いっぱいをめどに。Form Assenblyの機能によりいつ止まるか分からないので、こちらで7月6日に日付が変わった時点でなるべく早く停止することにします。結果はこの記事に追記で記載することにします。
 
-[投票フォームはこちらです](http://app.formassembly.com/forms/view/26215)。よろしくお願いします。
+{{< deadlink "http://app.formassembly.com/forms/view/26215" >}}投票フォームはこちらです{{< /deadlink >}}。よろしくお願いします。
 
 投票は終了しました。結果は追記します。
 

@@ -12,4 +12,4 @@ slug: "f925881d-ae11-4b6e-b265-d752e137b391"
 
 というわけで、ちょっと厚みのある旧世代のケーブルだとバンパーをつけたiPhone4には接続できませんのでお気をつけください。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20100710011552/http://skitch.com/)!

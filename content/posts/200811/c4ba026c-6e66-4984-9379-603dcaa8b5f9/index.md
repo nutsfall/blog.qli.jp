@@ -14,6 +14,6 @@ Typepad Connectを使ってみて知ったのですが、これってつい先�
 
 気になる点としては、たまにTypepad Connect関連のスピードが遅くて、画面のレスポンスの足を引っ張ってしまっている点ですね。
 
-ちなみに自分のプロフィールは[こちら](http://profile.typepad.com/hiroqli)です。TumblrとかDisqusを使うようにしているものもあるんですがこれを機に移行してみるのもありかもしれません。
+ちなみに自分のプロフィールは{{< deadlink "http://profile.typepad.com/hiroqli" >}}こちら{{< /deadlink >}}です。TumblrとかDisqusを使うようにしているものもあるんですがこれを機に移行してみるのもありかもしれません。
 
-あと気になっているのは、先日コメントで教えてもらっていた[UBER VU](http://www.ubervu.com/)でしょうか。いまクローズドなので早く使ってみたいですね。
+あと気になっているのは、先日コメントで教えてもらっていた[UBER VU](https://web.archive.org/web/20081201124029/http://www.ubervu.com/)でしょうか。いまクローズドなので早く使ってみたいですね。

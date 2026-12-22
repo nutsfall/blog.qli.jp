@@ -4,7 +4,7 @@ date: "2009-05-13T08:23:03.000Z"
 tags: ["mac-os-x", "iphone-os"]
 slug: "649b6f1f-325b-4cbd-a0ce-2f74d205c22c"
 ---
-Mac OS X 10.5 Leopardの最新アップデートである、[10.5.7がリリース](http://support.apple.com/downloads/Mac_OS_X_10_5_7_Update?viewlocale=ja_JP)されました。
+Mac OS X 10.5 Leopardの最新アップデートである、{{< deadlink "http://support.apple.com/downloads/Mac_OS_X_10_5_7_Update?viewlocale=ja_JP" >}}10.5.7がリリース{{< /deadlink >}}されました。
 
 iPhoneアプリの開発にはMac OS X が必須ですが、iPhone OS 3.0の開発にはiTunes 8.2 が必要で、iTunes 8.2を動かすためにはOS X 10.5.7が必要ということになっていて、このMac OS X 10.5.7がiPhone OS 3.0リリースのための重要なマイルストーンになっており、早期のリリースが期待されていました。
 

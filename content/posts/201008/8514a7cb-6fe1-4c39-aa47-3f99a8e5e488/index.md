@@ -4,7 +4,7 @@ date: "2010-08-21T07:53:56.000Z"
 tags: ["ohlife", "journaling"]
 slug: "8514a7cb-6fe1-4c39-aa47-3f99a8e5e488"
 ---
-日記を書くだけの [OhLife](https://ohlife.com/) というサービス。[Techcrunchでも紹介されていた](http://jp.techcrunch.com/archives/20100817ohlife-personal-journal-email/)ので、ちょっと試してみているところです。
+日記を書くだけの [OhLife](https://web.archive.org/web/20100814191307/http://ohlife.com/) というサービス。[Techcrunchでも紹介されていた](https://web.archive.org/web/20100820151449/http://jp.techcrunch.com/archives/20100817ohlife-personal-journal-email/)ので、ちょっと試してみているところです。
 
 詳細はTechcrunchにも書いてあるのですが、夜8時に「日記書けよ」というメールが送られてくるので、それに返信する形で何かを書いて送るとそれが今日の分の日記になるという仕組み。日本語も化けません。また、そのメールには、昔の日記が書いてあって、なんとなく浸れるようにもなっているのがミソ。日記はランダムに選ばれるそうですが、それほど記事数がないのでまだ分かりません。
 

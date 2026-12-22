@@ -22,7 +22,7 @@ OmniGroup、OmniFocus 3の構想を発表
 
 *   Todoist 、プロジェクトのお気に入りを追加
 
-[Introducing Todoist Favorites: Keep Your Most Important Tasks Close at Hand](https://blog.doist.com/introducing-todoist-favorites-4dd8f18208e1)
+{{< deadlink "https://blog.doist.com/introducing-todoist-favorites-4dd8f18208e1" >}}Introducing Todoist Favorites: Keep Your Most Important Tasks Close at Hand{{< /deadlink >}}
 
 ## 4月
 
@@ -51,7 +51,7 @@ OmniGroup、OmniFocus 3の構想を発表
 
 [OmniFocus 3 for Mac Released - The Omni Group](https://www.omnigroup.com/blog/omnifocus-3-for-mac)
 
-[Introducing Dark Theme for Todoist](https://blog.doist.com/introducing-dark-theme-for-todoist-4ad82e9d4792)
+{{< deadlink "https://blog.doist.com/introducing-dark-theme-for-todoist-4ad82e9d4792" >}}Introducing Dark Theme for Todoist{{< /deadlink >}}
 
 ## 10月
 
@@ -60,7 +60,7 @@ OmniGroup、OmniFocus 3の構想を発表
 
 [OmniFocus 3.1 for Mac: Light Sidebar, Localizations, and More - The Omni Group](https://www.omnigroup.com/blog/omnifocus-3.1-for-mac)
 
-[Get Things Done From Your Watch: Introducing the New Todoist for Wear OS](https://blog.doist.com/get-things-done-from-your-watch-introducing-the-new-todoist-for-wear-os-66f18173c966)
+{{< deadlink "https://blog.doist.com/get-things-done-from-your-watch-introducing-the-new-todoist-for-wear-os-66f18173c966" >}}Get Things Done From Your Watch: Introducing the New Todoist for Wear OS{{< /deadlink >}}
 
 ## 12月
 
@@ -71,6 +71,6 @@ OmniGroup、OmniFocus 3の構想を発表
 
 [Dark Mode for iOS - Things Blog - Cultured Code](https://culturedcode.com/things/blog/2018/12/dark-mode-for-ios/)
 
-[OmniFocus for the Web in Public Testing - The Omni Group](https://www.omnigroup.com/blog/omnifocus-web-public-test)
+{{< deadlink "https://www.omnigroup.com/blog/omnifocus-web-public-test" >}}OmniFocus for the Web in Public Testing - The Omni Group{{< /deadlink >}}
 
 [Kickstart Your Next Project with Todoist Templates](https://blog.doist.com/kickstart-your-next-project-with-todoist-templates-d86affe4d9eb)

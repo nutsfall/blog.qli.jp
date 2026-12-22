@@ -22,7 +22,7 @@ RSSはBylineで読んでいますが、syncしていれば通信回線は必要�
 
 ## Twitter
 
-Twitterを読むには回線環境が必要ですね。ちょっと関係ないですが、iPadで[Seesmic look](http://seesmic.com/seesmic_desktop/look/)みたいなクライアント動かしてみたいですね。
+Twitterを読むには回線環境が必要ですね。ちょっと関係ないですが、iPadで[Seesmic look](https://web.archive.org/web/20100129051941/http://seesmic.com/seesmic_desktop/look/)みたいなクライアント動かしてみたいですね。
 
 ## アプリのアップデート
 
@@ -32,12 +32,12 @@ iPhoneで一番大きいのは、新しいアプリをいつでもどこでも�
 
 iPadは移動中に使うデバイスではないでしょう。自宅とかカフェとか、旅行先のホテルとか。もしかすると、リビングデバイスと割り切っている人もいるかも。自宅なら大丈夫ですが、カフェとかのWiFi環境って貧弱ですよね。（ってところに行き着くんですよね、結局）
 
-WiFi環境を準備するのであれば、[Pocket WiFi](http://emobile.jp/products/hw/d25hw/) という選択肢もありますね。3Gと変わらない範囲で wifi通信が使えるようになります。Pocket Wifi の連続通信時間が4時間なので、こっちが先にバッテリの限界に達してしまうことだけ要注意ですね。
+WiFi環境を準備するのであれば、[Pocket WiFi](https://web.archive.org/web/20100522071639/http://emobile.jp/products/hw/d25hw/) という選択肢もありますね。3Gと変わらない範囲で wifi通信が使えるようになります。Pocket Wifi の連続通信時間が4時間なので、こっちが先にバッテリの限界に達してしまうことだけ要注意ですね。
 
 p.s.
 
 今回の話題とは関係ないのですが、素晴らしい記事がいくつかあるので、ご紹介しておきます。
 
-*   [ブロガーにiPadが必要な7通りの理由 : ブログヘラルド](http://jp.blogherald.com/2010/01/29/seven-reasons-why-you-need-an-ipad-if-youre-a-serious-blogger/)
+*   [ブロガーにiPadが必要な7通りの理由 : ブログヘラルド](https://web.archive.org/web/20100201230955/http://jp.blogherald.com/2010/01/29/seven-reasons-why-you-need-an-ipad-if-youre-a-serious-blogger)
 *   [「手作り」 — Apple iPad : 404 Blog Not Found](http://blog.livedoor.jp/dankogai/archives/51389114.html)
-*   [iPadは、まるで手の中にある未来。でもそれは僕がiPhoneスクール出身だから : TechCrunch](http://jp.techcrunch.com/archives/20100127ipad/)
+*   [iPadは、まるで手の中にある未来。でもそれは僕がiPhoneスクール出身だから : TechCrunch](https://web.archive.org/web/20100201134649/http://jp.techcrunch.com/archives/20100127ipad/)

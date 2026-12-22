@@ -6,8 +6,8 @@ slug: "fad133fe-3851-4036-83ee-c8cf34e333d9"
 ---
 今日はおもしろい記事がtechcrunchにあがっていた。
 
-*   [AppleがGoogleマップを捨てたのは、カーナビ機能が欲しかったからとの報道](http://jp.techcrunch.com/archives/20120926apple-reportedly-ditched-google-maps-over-lack-of-turn-by-turn-navigation/)
-*   [Kickstarterの陳腐化問題を象徴する、素晴らしいけれど決して使わない私のiPhoneケーブル](http://jp.techcrunch.com/archives/20120926kickstarters-obsolescence-problem-illustrated-by-a-fantastic-iphone-cable-ill-never-use/)
+*   [AppleがGoogleマップを捨てたのは、カーナビ機能が欲しかったからとの報道](https://web.archive.org/web/20120930000830/http://jp.techcrunch.com/archives/20120926apple-reportedly-ditched-google-maps-over-lack-of-turn-by-turn-navigation/)
+*   [Kickstarterの陳腐化問題を象徴する、素晴らしいけれど決して使わない私のiPhoneケーブル](https://web.archive.org/web/20120928233540/http://jp.techcrunch.com/archives/20120926kickstarters-obsolescence-problem-illustrated-by-a-fantastic-iphone-cable-ill-never-use/)
 
 の2つの記事だ。
 

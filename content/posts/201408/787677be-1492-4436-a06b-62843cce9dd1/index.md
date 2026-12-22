@@ -8,11 +8,11 @@ slug: "787677be-1492-4436-a06b-62843cce9dd1"
 
 というわけで、写真のみで使える写真保管サービスというのを紹介してみます。
 
-\* Adobe Revel — [https://www.adoberevel.com](https://www.adoberevel.com)  
-\* Eye-fi Cloud — [http://jp.eyefi.com/products/cloud](http://jp.eyefi.com/products/cloud)  
-\* Google+ フォト — [http://www.google.com/intl/ja/+/learnmore/photos/](http://www.google.com/intl/ja/+/learnmore/photos/)  
-\* Dropbox — [https://www.dropbox.com/help/category/Photos%20and%20Videos](https://www.dropbox.com/help/category/Photos%20and%20Videos)  
-\* iCloudフォトライブラリ — [http://www.apple.com/jp/ios/ios8/photos/](http://www.apple.com/jp/ios/ios8/photos/)
+\* Adobe Revel — [https://www.adoberevel.com](https://web.archive.org/web/20140901044616/https://www.adoberevel.com/)  
+\* Eye-fi Cloud — [http://jp.eyefi.com/products/cloud](https://web.archive.org/web/20140902191225/http://jp.eyefi.com/products/cloud)  
+\* Google+ フォト — [http://www.google.com/intl/ja/+/learnmore/photos/](https://web.archive.org/web/20150213044255/http://www.google.com/intl/ja/+/learnmore/photos/)  
+\* Dropbox — {{< deadlink "https://www.dropbox.com/help/category/Photos%20and%20Videos" >}}https://www.dropbox.com/help/category/Photos%20and%20Videos{{< /deadlink >}}  
+\* iCloudフォトライブラリ — [http://www.apple.com/jp/ios/ios8/photos/](https://web.archive.org/web/20140903055326/http://www.apple.com/jp/ios/ios8/photos/)
 
 \## Adobe Revel
 

@@ -22,7 +22,7 @@ slug: "80d8244d-3313-4658-bcb2-411b2a5ae90a"
 
 **p.s.**
 
-最近amazonのをそのままつけていたのですが、[Socialtunes](http://socialtunes.net/)が早くなったということで、こちらに切り替えました。Socialtunes、ちゃんと流行れば楽しいと思うんだけどな。ってことでぜひ。
+最近amazonのをそのままつけていたのですが、[Socialtunes](https://web.archive.org/web/20091217112714/http://socialtunes.net/?)が早くなったということで、こちらに切り替えました。Socialtunes、ちゃんと流行れば楽しいと思うんだけどな。ってことでぜひ。
 
 **p.p.s.**
 

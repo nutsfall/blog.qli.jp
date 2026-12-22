@@ -8,7 +8,7 @@ cover:
 ---
 Twitter見てたらふらっと流れてきたので、ポチッとしたら今日届きました。
 
-[cheero Wireless Earphones](http://www.cheero.net/products/wireless_earphones/)
+[cheero Wireless Earphones](https://web.archive.org/web/20180321033648/http://www.cheero.net/products/wireless_earphones/)
 
 [［レビュー］cheero Wireless Earphonesがやってきた！左右独立式の高音質ワイヤレスイヤホンがcheeroより登場！【PR】](https://xn--p9j1ayd.net/archives/25686)
 

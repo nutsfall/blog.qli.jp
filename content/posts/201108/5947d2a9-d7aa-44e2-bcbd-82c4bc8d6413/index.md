@@ -5,7 +5,7 @@ tags: ["atomic-floyd", "headphones"]
 slug: "5947d2a9-d7aa-44e2-bcbd-82c4bc8d6413"
 ---
 
-5 月に青山で行われたヘッドフォン祭りで出会ってから、約 4 ヶ月。予約注文していた、[Atomic Floyd SuperDarts](http://www.focal.co.jp/products/detail.php?product_id=525)がようやく手元に届きました。本当は 7 月には手元にあるはずだったのですが、発売延期もあり、ようやく。
+5 月に青山で行われたヘッドフォン祭りで出会ってから、約 4 ヶ月。予約注文していた、[Atomic Floyd SuperDarts](https://web.archive.org/web/20110726085857/http://www.focal.co.jp/products/detail.php?product_id=525)がようやく手元に届きました。本当は 7 月には手元にあるはずだったのですが、発売延期もあり、ようやく。
 
 これまで、Atomic Floyd は、[Atomic Floyd HiDefDrum]({{< ref "posts/200912/c32d4c11-7dd5-4d31-bdb0-54d724e812c4" >}})、[miniDarts]({{< ref "posts/201011/06c5c3ff-7725-4587-9da0-8d084da4450d" >}})ときて３つめ。これまでと大きな違いは、スイッチがボタン状ではなく、Apple 純正ヘッドフォンと同じように片側のケーブルにスイッチ類がついたこと。これまでは 1 ボタンでしたが、3 ボタンになり、音量変更ができるようになりました。
 

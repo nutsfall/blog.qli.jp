@@ -11,7 +11,7 @@ slug: "b1b93d10-2168-4ffd-9679-cd5b96dbdf30"
 
 dev preview のアカウントは持っていたので、ずっと Gmail を開いて待っていましたが、なかなかこない･･･と思ったら、dev preview の google wave アカウントに届いていました。なんとまぁ、メールの代替というだけのことはある（笑）
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20090930174757/http://skitch.com/)!
 
 前回は sandbox ということもあり、全く別のアカウント体系だったのですが、今回は Google アカウントでログインできますし、google アカウントのサービス一覧にも Wave の記述が見えるなど、形としては正式な Google サービスの仲間入りを果たしたといった印象。Wave のアカウントもメールアドレスと同じ [アカウント ID]@[ドメイン名] の形式で発行されるのですが、Google Wave では、 [Gmail のアカウント ID]@googlewave.com で発行されているようです。
 

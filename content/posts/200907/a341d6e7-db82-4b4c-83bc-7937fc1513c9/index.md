@@ -10,7 +10,7 @@ nike+が発表されたときにiPod nanoはもちろん買って、nike+のセ�
 
 ランニングというより、ジョギングレベルでいいと思っていて、どちらかというと体を動かす日課を作りたかったんですよね。体を動かさないと心が開きにくくなるので、普段の気分をハイに持っていくためにも普段の運動は大切だと思いますよ。
 
-で、今回購入したのがnike+のシューズ、そしてiPod リモートコントロール。もともとiPhoneのnike+アプリにあるRemoteってなんだ？と思って探したらたまたま見つけて、土曜日購入したのですが、そのあと[iPhone・iPod Touchラボ](http://ipodtouchlab.com/2009/07/nike-plus-ipod-watchremote.html)で紹介されたみたいですね。
+で、今回購入したのがnike+のシューズ、そしてiPod リモートコントロール。もともとiPhoneのnike+アプリにあるRemoteってなんだ？と思って探したらたまたま見つけて、土曜日購入したのですが、そのあと[iPhone・iPod Touchラボ](https://web.archive.org/web/20090714120851/http://ipodtouchlab.com/2009/07/nike-plus-ipod-watchremote.html)で紹介されたみたいですね。
 
 [【NIKE（ナイキ）】【NIKE＋対応】iPod リモートコントロール](https://www.amazon.co.jp/dp/B001V2R6FI)
 

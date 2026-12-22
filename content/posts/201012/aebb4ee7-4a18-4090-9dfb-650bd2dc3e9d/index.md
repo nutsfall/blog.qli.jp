@@ -12,7 +12,7 @@ IS03はAndroid端末。そう初めてのAndroid端末となりました。iPhon
 
 ## アドレス移行
 
-G9からのアドレス帳の移行は赤外線通信で行いました。一応、microSD経由での移行方法というのも含めて、[auのサイトで説明書がPDFで提供されている](http://www.au.kddi.com/seihin/ichiran/smartphone/guide/index.html)のですが、標準環境をカスタマイズしているといわれるソニーエリクソン端末G9からは移行できないようでした。
+G9からのアドレス帳の移行は赤外線通信で行いました。一応、microSD経由での移行方法というのも含めて、[auのサイトで説明書がPDFで提供されている](https://web.archive.org/web/20101227215929/http://www.au.kddi.com/seihin/ichiran/smartphone/guide/index.html)のですが、標準環境をカスタマイズしているといわれるソニーエリクソン端末G9からは移行できないようでした。
 
 ## Gmailとの連携
 

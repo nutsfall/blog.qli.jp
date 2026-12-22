@@ -14,4 +14,4 @@ MobileMe のカレンダーの新しいバージョンのベータ版が始ま�
 
 なお、今回の変更点により、データがCalDavに移行したのにあわせて、Mac / iPhone / iPad で設定の確認をしておいた方がいいでしょう。特にiPhone OS 3.2ではまだ対応していない(iOS4からの対応)なので、iPadでは手動でCalDavの設定をしてあげる必要があります。詳しくはMobileMeのヘルプで確認するといいでしょう。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20100710011552/http://skitch.com/)!

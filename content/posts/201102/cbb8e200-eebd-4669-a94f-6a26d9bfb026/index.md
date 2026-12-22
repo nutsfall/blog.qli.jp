@@ -4,7 +4,7 @@ date: "2011-02-11T16:16:44.000Z"
 tags: ["book-review", "ibooks", "foursquare"]
 slug: "cbb8e200-eebd-4669-a94f-6a26d9bfb026"
 ---
-佐々木俊尚さんの「[キュレーションの時代](http://p.booklog.jp/book/18453)」を読み終わりました。
+佐々木俊尚さんの「{{< deadlink "http://p.booklog.jp/book/18453" >}}キュレーションの時代{{< /deadlink >}}」を読み終わりました。
 
 あまり読むつもりもおきなかったのですが、パブーでePubがリリースされていて、実はiPad買ってもまだePubで本を読むということをしたことがなかったので、思い切って読んでみることにしました。
 

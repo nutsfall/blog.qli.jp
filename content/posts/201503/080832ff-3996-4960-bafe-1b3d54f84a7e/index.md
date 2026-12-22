@@ -14,4 +14,4 @@ Apple Watch が何なのかは4月10日に開始されるプレビューを待�
 
 MacBook Air + iCloud を実に進められてきた、新しいデジタルハブ構想に、ここでApple Watchが加わる。ただそれだけのことなのかもしれない。
 
-[Apple、デジタルハブをMacからiCloudへ移行 | TechCrunch Japan](http://jp.techcrunch.com/2011/06/07/20110606icloud-digital-hub/)
+[Apple、デジタルハブをMacからiCloudへ移行 | TechCrunch Japan](https://web.archive.org/web/20150411021729/http://jp.techcrunch.com/2011/06/07/20110606icloud-digital-hub/)

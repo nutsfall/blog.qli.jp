@@ -4,7 +4,7 @@ date: "2008-08-15T14:25:44.000Z"
 tags: ["blog-action-day"]
 slug: "f7a3fbcc-3714-44f3-b1e7-efb242333c5c"
 ---
-今年も[Blog Action Day](http://blogactionday.org/)を行うことが決定したそうです。昨年は”環境”をテーマにさまざまな記事が書かれました。もちろんこのブログも参加してみました。
+今年も[Blog Action Day](https://web.archive.org/web/20080815220426/http://www.blogactionday.org/)を行うことが決定したそうです。昨年は”環境”をテーマにさまざまな記事が書かれました。もちろんこのブログも参加してみました。
 
 このブログで問題提起したのは、結局環境問題も人間の欲望と切っても切れない関係だよね、みたいなことでした。
 
@@ -16,4 +16,4 @@ slug: "f7a3fbcc-3714-44f3-b1e7-efb242333c5c"
 
 プロモーションビデオもあったので貼り付けておきます。
 
-[http://www.vimeo.com/moogaloop.swf?clip_id=1529825&server=www.vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=&fullscreen=1](http://www.vimeo.com/moogaloop.swf?clip_id=1529825&server=www.vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=&fullscreen=1)
+{{< deadlink "http://www.vimeo.com/moogaloop.swf?clip_id=1529825&server=www.vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=&fullscreen=1" >}}http://www.vimeo.com/moogaloop.swf?clip_id=1529825&server=www.vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=&fullscreen=1{{< /deadlink >}}

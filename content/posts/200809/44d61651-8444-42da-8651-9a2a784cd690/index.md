@@ -4,7 +4,7 @@ date: "2008-09-06T15:40:39.000Z"
 tags: ["apple", "ipod", "itunes"]
 slug: "44d61651-8444-42da-8651-9a2a784cd690"
 ---
-日本時間９月１０日午前２時から開始がアナウンスされたイベント「Let’s Rock」(via [CNET](http://japan.cnet.com/marketing/story/0,3800080523,20379743,00.htm) )ですが、今回も例になくウワサが飛び交っていたりしていますので、まとめておきたいと思います。ソースへのリンクを張っておきます。
+日本時間９月１０日午前２時から開始がアナウンスされたイベント「Let’s Rock」(via [CNET](https://web.archive.org/web/20080906175708/http://japan.cnet.com/marketing/story/0,3800080523,20379743,00.htm) )ですが、今回も例になくウワサが飛び交っていたりしていますので、まとめておきたいと思います。ソースへのリンクを張っておきます。
 
 **iPod nano**：iPod nanoは画面を横長ではなく縦長に配置して、ふとっちょnanoからスマートnanoになるとされています。カラーリングすらもウワサとして出ているようで、これがそのまま出てしまうようなことがあると何にも楽しくないような気がします。(via [MacRumors](http://www.macrumors.com/2008/09/05/leaked-photo-of-4th-generation-ipod-nano-in-packaging/ "MacRumors") )
 
@@ -12,7 +12,7 @@ slug: "44d61651-8444-42da-8651-9a2a784cd690"
 
 **iTunes**：iTunes 8 が登場するそうです。新しいビジュアライゼーションが追加されるとか。また、HD品質のTV番組が楽しめるようになるとか。HD品質は、今年発表となるiPodから対応するようですね。日本ではビデオレンタルすらも始まっていないので、あまり関係がないですが。これまでのiTunesのように、急なbug fixで8.1が出たりしないことをお祈りしておきます。( via [MacRumors](http://www.macrumors.com/2008/09/03/itunes-8-playlist-recommendations-visualizations/) )新しいビジュアライゼーションはvimeoにビデオが上がっているので掲載しておきます。
 
-[http://vimeo.com/moogaloop.swf?clip_id=169308&server=vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=00adef&fullscreen=1](http://vimeo.com/moogaloop.swf?clip_id=169308&server=vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=00adef&fullscreen=1)  
+{{< deadlink "http://vimeo.com/moogaloop.swf?clip_id=169308&server=vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=00adef&fullscreen=1" >}}http://vimeo.com/moogaloop.swf?clip_id=169308&server=vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=00adef&fullscreen=1{{< /deadlink >}}  
   
 [Magnetosphere revisited (audio by Tosca)](http://vimeo.com/169308?pg=embed&sec=169308) from [flight404](http://vimeo.com/flight404?pg=embed&sec=169308) on [Vimeo](http://vimeo.com?pg=embed&sec=169308).
 

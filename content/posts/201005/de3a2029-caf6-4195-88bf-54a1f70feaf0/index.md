@@ -4,7 +4,7 @@ date: "2010-05-18T12:03:18.000Z"
 tags: ["sony-ericsson", "bluetooth"]
 slug: "de3a2029-caf6-4195-88bf-54a1f70feaf0"
 ---
-今日13時に発表された[ソニーエリクソンのMW600](http://www.sonyericsson.co.jp/product/accessories/mw600/index.html)を幸運にも頂けたのでレビューします。S004のブロガーレビューでもらったお土産とはこれでした。
+今日13時に発表された[ソニーエリクソンのMW600](https://web.archive.org/web/20100521054349/http://www.sonyericsson.co.jp/product/accessories/mw600/index.html)を幸運にも頂けたのでレビューします。S004のブロガーレビューでもらったお土産とはこれでした。
 
 MW600とはBluetoothヘッドセットです。本当はBT端末のことを指すのでしょうが、イヤホンも同梱されているのでヘッドセットといってもいいでしょう。調べてみると海外ではすでに発売になっているそうで。Xperia X10(日本ではドコモが発売したあれですね。そういえばXperiaの体験会でも別のBTアダプタを頂いた気が･･･）との接続例がわりと多いようです。
 

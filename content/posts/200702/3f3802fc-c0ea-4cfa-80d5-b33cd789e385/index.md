@@ -14,4 +14,4 @@ slug: "3f3802fc-c0ea-4cfa-80d5-b33cd789e385"
 
 #最近頭の中を”えるえるしー”という単語がぐるぐるぐるぐる…。なんで？
 
-Originally posted on [qli.vox.com](http://qli.vox.com/library/post/%E3%81%94%E9%80%A3%E7%B5%A1.html)
+Originally posted on [qli.vox.com](https://web.archive.org/web/20070322235407/http://qli.vox.com/library/post/%E3%81%94%E9%80%A3%E7%B5%A1.html)

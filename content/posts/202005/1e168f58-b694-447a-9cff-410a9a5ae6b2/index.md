@@ -29,7 +29,7 @@ iPad本体が持ち上がっていて、かつ角度がついていることで�
 
 もし、iPad用のアプリ開発者であれば、スクロールなどトラックパッドでの操作を自分のアプリで試してみてください。できるだけ多くのアプリで快適に使えるようになって欲しいなと思います。マウスカーソルについての話は、Tech Crunchが興味深いストーリーを書いていました。
 
-[アップルの再発明、新iPadOSマウスカーソル開発秘話 | TechCrunch Japan](https://jp.techcrunch.com/2020/05/15/2020-05-06-how-apple-reinvented-the-cursor-for-ipad/)
+[アップルの再発明、新iPadOSマウスカーソル開発秘話 | TechCrunch Japan](https://web.archive.org/web/20200526220944/https://jp.techcrunch.com/2020/05/15/2020-05-06-how-apple-reinvented-the-cursor-for-ipad/)
 
 iPadを「閉じる」動作は、Keyboard Folioだと２段階の動作が必要になりますが、Magic Keyboardは１段階の動作で閉じることができます。ノート型のコンピュータを閉じているような動作で、より自然になりました。
 

@@ -13,7 +13,7 @@ Things Touch 1.6がリリースされていました。
 
 なのですが、日本語圏ユーザにとってはひとつの大きな節目になりました。というのも、Things Touch リリース当時からあった日本語バグがなおっていました。これにより、より快適に使えると思います。
 
-Uploaded with [plasq](http://plasq.com/)’s [Skitch](http://skitch.com)!
+Uploaded with [plasq](http://plasq.com/)’s [Skitch](https://web.archive.org/web/20100727072212/http://skitch.com/)!
 
 p.s.
 

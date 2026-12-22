@@ -16,4 +16,4 @@ ITMedia の百式 田口さんの連載記事でオオヒダさんのインタ�
 
 実は進めなくてはいけないプライベートな案件も控えていたりもするんですけどね。
 
-*   リンク: [インタビューのったお (SOLVALOU.NET)](http://solvalou.net/2007/02/post_60.html "インタビューのったお (SOLVALOU.NET)").
+*   リンク: [インタビューのったお (SOLVALOU.NET)](https://web.archive.org/web/20070222091844/http://solvalou.net/2007/02/post_60.html).

@@ -13,7 +13,7 @@ Googleさん、誕生日迎えて急に元気になりましたね。
 
 個人的には
 
-*   [IM from your BlackBerry](http://www.blackberry.com/googletalk)
+*   {{< deadlink "http://www.blackberry.com/googletalk" >}}IM from your BlackBerry{{< /deadlink >}}
 
 が気になりますかね。急にドコモが日本で始めちゃったBlackBerryですが、海外の端末を持ってきただけみたいなので。ちなみに、このリンクをクリックすると、
 

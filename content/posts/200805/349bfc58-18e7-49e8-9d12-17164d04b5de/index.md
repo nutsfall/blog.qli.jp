@@ -8,7 +8,7 @@ slug: "349bfc58-18e7-49e8-9d12-17164d04b5de"
 
 Remember the Milkの人気がものすごいので、checkpadを使ったことがある人がもしかしたら少ないかもしれませんが、この二者の関係は、多機能(RTM)か、シンプル(checkpad)かによって選択される形になります。ThingsのOmniFocusに対する立ち位置も同じような形になると思います。
 
-なお、Thingsはシェアウェア($49)ですが、現在は開発版としてフリーで利用することが出来ます。今はまだ実装されていないiCalへのsync、iPhoneサポートなどについて注力されているようです。他にも[追加される予定のリスト](http://culturedcode.com/things/wiki/index.php?title=Future_Features)がありますので参考にするといいと思います。
+なお、Thingsはシェアウェア($49)ですが、現在は開発版としてフリーで利用することが出来ます。今はまだ実装されていないiCalへのsync、iPhoneサポートなどについて注力されているようです。他にも[追加される予定のリスト](https://web.archive.org/web/20080521043428/http://culturedcode.com/things/wiki/index.php?title=Future_Features)がありますので参考にするといいと思います。
 
 手書き説明書チックになってしまいますが、Things(ver 0.9.1.1)の使い方を通して特徴を見ていきたいと思います。もしGTDについて分からない点がある方は[こちら(特に図)](http://www.itmedia.co.jp/bizid/articles/0606/28/news097_3.html)を参考にしてみてください。
 
@@ -20,8 +20,8 @@ Remember the Milkの人気がものすごいので、checkpadを使ったこと�
 
 ですので、今日のリストを見ながら、消化したらチェックボックスで消し、今日やらないことになったらスターを外せばいいだけです。延期なんて心苦しいことをする必要はありません（もちろんもともと期限が決まっているタスクなら心苦しい目に遭いますが）
 
-本家に[使い方を実演しているビデオ](http://culturedcode.com/things/screencast.html)があったりもするので細かいことはそれを見ていただければいいかと思いますが（英語ですが）、基本に忠実にGTDの本を見ながらやってみれば出来るというようなソフトウェアにしあがっています。
+本家に[使い方を実演しているビデオ](https://web.archive.org/web/20080513130310/http://www.culturedcode.com/things/screencast.html)があったりもするので細かいことはそれを見ていただければいいかと思いますが（英語ですが）、基本に忠実にGTDの本を見ながらやってみれば出来るというようなソフトウェアにしあがっています。
 
 ただし、日本語の場合は変換の確定であるEnterに反応してしまうようで、その時点でタスクの入力が完了してしまうことになってしまっています。上記の通り、機能面ではかなり評価しているソフトウェアであるだけに(もともと英語圏のみでの利用を想定していたとはいえ）これは惜しいところです。バグ報告用のダイアログとかも充実しているので、報告はしておきましたが、今後改善されることを強く期待したいと思います。
 
-p.s. このソフトウェアはTechCrunchのライターである[Duncan Rileyさんの記事](http://jp.techcrunch.com/archives/20080505signing-off-and-what-does-a-techcrunch-writer-actually-use/)によって知ることが出来ました。彼はTechCrunchをやめ、新しいサイトを立ち上げるとか(via [TechCrunch](http://jp.techcrunch.com/archives/20080505we-lost-a-blogging-giant-today-duncan-riley-moves-on/))。日本でもブログベースのこういうサイトが出てきて欲しいなと思ったりしています。
+p.s. このソフトウェアはTechCrunchのライターである[Duncan Rileyさんの記事](https://web.archive.org/web/20080510082319/http://jp.techcrunch.com/archives/20080505signing-off-and-what-does-a-techcrunch-writer-actually-use/)によって知ることが出来ました。彼はTechCrunchをやめ、新しいサイトを立ち上げるとか(via [TechCrunch](https://web.archive.org/web/20080510133418/http://jp.techcrunch.com/archives/20080505we-lost-a-blogging-giant-today-duncan-riley-moves-on/))。日本でもブログベースのこういうサイトが出てきて欲しいなと思ったりしています。

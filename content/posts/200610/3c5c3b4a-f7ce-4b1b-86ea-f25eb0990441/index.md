@@ -17,7 +17,7 @@ Jugemkey は持ってたんですが、なんとなく ID が気に入らなか�
 
 jugemkey 対応サービスって、FEED リーダー、ブログ（、動画投稿サービス)と続いてきたんだけど、ソーシャルブックマークが加わるって事は、たとえば”jugemKey my Page”ってのを作ってあげるととっても便利かも。(これを機に feed reader を paipo reader にしちゃうとかも検討しようかなぁ)
 
-[pookmark airlines](http://pookmark.jp/)
+[pookmark airlines](https://web.archive.org/web/20061108002434/http://pookmark.jp/)
 
 p.s.
 
