@@ -1,9 +1,9 @@
 {
-  "name": "search-acceptance-test",
+  "name": "search-criteria",
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test search.test.mjs"
+    "check": "node check.mjs"
   },
   "engines": {
     "node": ">=22"
