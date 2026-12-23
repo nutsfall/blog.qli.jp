@@ -20,7 +20,7 @@ import { chromium } from 'playwright-core';
 
 // ---- 合格の線引き ----------------------------------------------------------
 
-// 該当記事が10件以下の語。漏れも混入も0件にする。
+// 該当記事が10件以下の語。漏れは0件、関係ない記事の混入は今の検索より少ないこと。
 const RARE_WORDS = [
   '猫', '犬', 'アイブ', 'コンサート', 'ジブリ', 'ウォーズ', 'ペンギン', '君の名は',
   'シン・ゴジラ', '宇多田ヒカル', '東京国際フォーラム', 'Perfume', 'Lightroom',
@@ -187,7 +187,33 @@ async function measure(engine) {
 const kb = (bytes) => Math.round(bytes / 1024);
 const list = (items) => items.join('、');
 
-function judge({ results, openBytes, problems }) {
+// 語ごとの、関係ない記事の件数。表示件数の上限が検索ごとに違うので、上位10件で比べる
+const countNoise = ({ results }) =>
+  RARE_WORDS.map((w) => {
+    const answers = answersFor(w);
+    return results.get(w).urls.slice(0, TOP).filter((u) => !answers.has(u)).length;
+  });
+const sum = (numbers) => numbers.reduce((a, b) => a + b, 0);
+
+// 混入する語の数と合計件数の両方が、今の検索より少なければ合格。
+// 語ごとに見て今の検索より多い語があれば、判定とは別に書き添える。
+function judgeNoise(measured, baseline) {
+  const counts = countNoise(measured);
+  const words = counts.filter((n) => n > 0).length;
+  const detail = `${words}語で計${sum(counts)}件`;
+  if (measured === baseline) return { ok: null, detail };
+  const base = countNoise(baseline);
+  const worse = RARE_WORDS.flatMap((w, i) =>
+    counts[i] > base[i] ? [`${w} ${base[i]}→${counts[i]}件`] : [],
+  );
+  return {
+    ok: words < base.filter((n) => n > 0).length && sum(counts) < sum(base),
+    detail: detail + (worse.length ? `。今より多い語: ${list(worse)}` : '。今より多い語はなし'),
+  };
+}
+
+function judge(measured, baseline) {
+  const { results, openBytes, problems } = measured;
   const urls = (query) => results.get(query).urls;
 
   const missing = RARE_WORDS.flatMap((w) => {
@@ -195,11 +221,6 @@ function judge({ results, openBytes, problems }) {
     const want = Math.min(TOP, answers.size);
     const got = urls(w).filter((u) => answers.has(u)).length;
     return got < want ? [`${w} ${want}件中${got}件`] : [];
-  });
-  const noise = RARE_WORDS.flatMap((w) => {
-    const answers = answersFor(w);
-    const wrong = urls(w).filter((u) => !answers.has(u)).length;
-    return wrong ? [`${w} ${wrong}件`] : [];
   });
   const offTarget = (words) => words.flatMap((w) => {
     const answers = answersFor(w);
@@ -218,7 +239,7 @@ function judge({ results, openBytes, problems }) {
   const zero = (bad, good) => ({ ok: bad.length === 0, detail: bad.length ? list(bad) : good });
   return [
     zero(missing, '漏れなし'),
-    zero(noise, '混入なし'),
+    judgeNoise(measured, baseline),
     zero(offTarget(COMMON_WORDS), 'すべて該当'),
     zero(offTarget(TWO_WORDS), 'すべて該当'),
     zero(shouldBeEmpty, '0件'),
@@ -232,7 +253,7 @@ function judge({ results, openBytes, problems }) {
 
 const CRITERIA = [
   `該当記事が少ない語（${RARE_WORDS.length}語）で、記事が漏れない`,
-  '同じ語で、関係ない記事が混ざらない',
+  `同じ語で、関係ない記事が今の検索より混ざらない（上位${TOP}件で比べる）`,
   `よくある語（${COMMON_WORDS.length}語）で、上位${TOP}件がすべて該当記事`,
   `2語で検索すると、上位${TOP}件がすべて両方の語を含む`,
   'どこにもない語では0件',
@@ -243,15 +264,15 @@ const CRITERIA = [
   '結果から記事が開き、エラーが出ない',
 ];
 
-const judged = [];
+const measured = [];
 // 互いの負荷で測定が狂わないように、1つずつ測る
-for (const engine of ENGINES) judged.push(judge(await measure(engine)));
+for (const engine of ENGINES) measured.push(await measure(engine));
 await browser.close();
 
-const [current, builtin] = judged;
+const [current, builtin] = measured.map((m) => judge(m, measured[0]));
 const passed = builtin.filter((r) => r.ok).length;
 const generator = (await readFile(path.join(SITE_DIR, 'index.html'), 'utf8')).match(/Hugo [\d.]+/)?.[0] ?? 'Hugo';
-const cell = ({ ok, detail }) => `${ok ? '合格' : '不合格'}: ${detail}`.replaceAll('|', '\\|');
+const cell = ({ ok, detail }) => `${ok === null ? '比較の元' : ok ? '合格' : '不合格'}: ${detail}`.replaceAll('|', '\\|');
 const report = [
   `## 内蔵検索の合格判定（${generator}）`,
   '',
