@@ -1,0 +1,14 @@
+{
+  "name": "search-acceptance-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test search.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

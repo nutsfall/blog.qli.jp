@@ -54,6 +54,20 @@ Weekly GitHub Actions job (Sunday 06:00 UTC = 15:00 JST):
 3. Creates page bundles with `source: medium` frontmatter
 4. Auto-commits if new posts found
 
+## Search Acceptance Test
+
+`tests/search/` は、ビルド済みサイトの検索ページを Chrome で開き、実際に検索して結果を確かめる（ADR-0027）。Hugo・テーマ・検索まわりを変えるPRと main への push で、GitHub Actions（`.github/workflows/search-test.yml`）が自動で動かす。
+
+手元で動かすとき（Node.js 22以上と Google Chrome が必要）：
+
+```bash
+hugo --gc --minify
+npm ci --prefix tests/search
+npm test --prefix tests/search
+```
+
+別の検索ページを試すときは `SEARCH_PATH=/search-hugo/` のように渡す。テストの記事を消したりタイトルを変えたりしたら、`search.test.mjs` の `MUST_FIND` も直す。
+
 ## Internationalization
 
 - Language: Japanese (`ja`), `hasCJKLanguage: true`
