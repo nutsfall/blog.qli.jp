@@ -19,3 +19,6 @@ hugo.linux
 scripts/logs/
 # Claude Code local settings
 .claude/
+
+# tests/search の依存パッケージ
+node_modules/

@@ -1,0 +1,22 @@
+# 合格判定のときだけ hugo.yaml に重ねる設定。本番のビルドでは読まない（ADR-0027）。
+#
+#   hugo --config hugo.yaml,tests/search/builtin/hugo.yaml
+search:
+  enable: true
+  includes:
+    - kind: page
+      path: "{/posts,/posts/**}"
+
+# mounts を書くと既定のフォルダが外れるので、本来のものも並べる
+module:
+  mounts:
+    - { source: content, target: content }
+    - { source: static, target: static }
+    - { source: layouts, target: layouts }
+    - { source: data, target: data }
+    - { source: assets, target: assets }
+    - { source: i18n, target: i18n }
+    - { source: archetypes, target: archetypes }
+    - { source: tests/search/builtin/content, target: content }
+    - { source: tests/search/builtin/layouts, target: layouts }
+    - { source: tests/search/builtin/assets, target: assets }
