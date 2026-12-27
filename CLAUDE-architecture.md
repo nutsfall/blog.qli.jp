@@ -33,6 +33,7 @@ Custom templates override PaperMod defaults. Paths follow the Hugo v0.146+ templ
 
 - `single.html` — adds the Firebase like button and the like/config scripts
 - `taxonomy.html` — hides tags that have only one post
+- `site-search.html` — site search page (`/search/`), resolved from the `layout: "site-search"` front matter in `content/search.md` (ADR-0028)
 - `author.html` — standalone author page (`/authors/hiro/`), resolved from the `layout: "author"` front matter in `content/author.md`
 - `_partials/author.html` — links the author name to `/authors/<name>/`
 - `_partials/extend_head.html` — loads `/css/likes.css`
@@ -54,16 +55,16 @@ Weekly GitHub Actions job (Sunday 06:00 UTC = 15:00 JST):
 3. Creates page bundles with `source: medium` frontmatter
 4. Auto-commits if new posts found
 
-## Search Criteria Check
+## Site Search
 
-`tests/search/` は、サイト内検索をHugo内蔵検索に入れ替えてよいかを判定する（ADR-0027）。今の検索と内蔵検索を同じ基準で測り、内蔵検索が全項目を満たしたら合格。Hugo（`build.sh`）かテーマを変えるPRを出すと、GitHub Actions（`.github/workflows/search-criteria.yml`）が判定してPRに結果をコメントする。
+`/search/` は Hugo 内蔵検索を使う（ADR-0028）。ページは `content/search.md`、レイアウトは `layouts/site-search.html`、JSは `assets/js/site-search.js`、索引の対象は `hugo.yaml` の `search`。
 
-内蔵検索の試験ページは `tests/search/builtin/` にあり、判定のときだけ設定を重ねてビルドする。本番のサイトには出ない。基準の数字と検索ワードは `check.mjs` の先頭にある。
+`tests/search/` は、検索が合格基準を満たしているかを判定する。Hugo（`build.sh`）・テーマ・検索ページを変えるPRを出すと、GitHub Actions（`.github/workflows/search-criteria.yml`）が判定してPRに結果をコメントする。基準の数字と検索ワードは `check.mjs` の先頭にある。
 
 手元で動かすとき（Node.js 22以上と Google Chrome が必要）：
 
 ```bash
-hugo --gc --minify --config hugo.yaml,tests/search/builtin/hugo.yaml -d /tmp/search-site
+hugo --gc --minify --config hugo.yaml,tests/search/hugo.yaml -d /tmp/search-site
 npm ci --prefix tests/search
 SITE_DIR=/tmp/search-site npm run check --prefix tests/search
 ```
@@ -72,4 +73,4 @@ SITE_DIR=/tmp/search-site npm run check --prefix tests/search
 
 - Language: Japanese (`ja`), `hasCJKLanguage: true`
 - i18n strings: provided by the theme (`themes/PaperMod/i18n`); no project-level `i18n/` directory
-- Search: Fuse.js with Japanese tokenization enabled
+- Search: Hugo built-in search, which matches Japanese by character bigrams (see Site Search)

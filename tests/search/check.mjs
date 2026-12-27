@@ -1,9 +1,6 @@
-// Hugo内蔵検索に入れ替えてよいかの合格判定（ADR-0027）。
+// サイト内検索（/search/、Hugo内蔵検索）が合格基準を満たしているかの判定（ADR-0028）。
 //
-// 今の検索（/search/）と内蔵検索（/search-hugo/）を同じ基準で測り、並べて出す。
-// 内蔵検索が全部の基準を満たしたら「入れ替えてよい」。
-//
-//   hugo --gc --minify --config hugo.yaml,tests/search/builtin/hugo.yaml -d /tmp/search-site
+//   hugo --gc --minify --config hugo.yaml,tests/search/hugo.yaml -d /tmp/search-site
 //   npm ci --prefix tests/search
 //   SITE_DIR=/tmp/search-site npm run check --prefix tests/search
 //
@@ -12,7 +9,7 @@
 //   CHROME_PATH  Chrome の実行ファイル（既定: インストール済みの Google Chrome）
 //   REPORT       結果のMarkdownの書き出し先（既定: 画面に出すだけ）
 //
-// 内蔵検索が不合格でも終了コードは0。今の検索が使えなくなっていたら1。
+// 基準を満たさない項目があっても終了コードは0。検索が使えなくなっていたら1。
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { gzipSync } from 'node:zlib';
@@ -20,7 +17,7 @@ import { chromium } from 'playwright-core';
 
 // ---- 合格の線引き ----------------------------------------------------------
 
-// 該当記事が10件以下の語。漏れは0件、関係ない記事の混入は今の検索より少ないこと。
+// 該当記事が10件以下の語。漏れは0件、関係ない記事の混入は入れ替え前の検索より少ないこと。
 const RARE_WORDS = [
   '猫', '犬', 'アイブ', 'コンサート', 'ジブリ', 'ウォーズ', 'ペンギン', '君の名は',
   'シン・ゴジラ', '宇多田ヒカル', '東京国際フォーラム', 'Perfume', 'Lightroom',
@@ -33,6 +30,9 @@ const TWO_WORDS = ['渋谷 映画', '京都 ライブ'];
 const NO_MATCH = ['zzqqxxvv', 'これはどこにもない文章です'];
 // 記事のタイトル。その記事が先頭に出ること（最新の記事も加える）。
 const TITLES = ['グーグーだって猫である', 'ジョニーアイブの本を読んだ'];
+
+// 入れ替え前の検索（Fuse.js）で混ざっていた、関係ない記事（2026-12-28に測定、上位10件）
+const OLD_NOISE = { words: 9, total: 51 };
 
 const TOP = 10;
 const MAX_OPEN_KB = 100;
@@ -48,10 +48,7 @@ const RETRY_BLOCK_MS = MAX_BLOCK_MS * 2;
 
 const ORIGIN = 'https://blog.qli.jp';
 const TIMEOUT = 15_000;
-const ENGINES = [
-  { name: '今の検索', path: '/search/' },
-  { name: '内蔵検索', path: '/search-hugo/' },
-];
+const SEARCH_PATH = '/search/';
 const CONTENT_TYPES = {
   '.css': 'text/css',
   '.html': 'text/html; charset=utf-8',
@@ -81,7 +78,7 @@ const browser = await chromium.launch(
   process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' },
 );
 
-async function openSearch(searchPath) {
+async function openSearch() {
   const context = await browser.newContext();
   const page = await context.newPage();
   const state = { page, bytes: 0, problems: [] };
@@ -114,7 +111,7 @@ async function openSearch(searchPath) {
   const cdp = await context.newCDPSession(page);
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: CPU_SLOWDOWN });
 
-  await page.goto(ORIGIN + searchPath);
+  await page.goto(ORIGIN + SEARCH_PATH);
   await page.waitForLoadState('networkidle');
   await page.waitForTimeout(1500);
   state.openBytes = state.bytes;
@@ -149,13 +146,13 @@ async function search(state, query, expectResults = true) {
   };
 }
 
-async function measure(engine) {
+async function measure() {
   const queries = [...RARE_WORDS, ...COMMON_WORDS, ...TWO_WORDS, ...NO_MATCH, ...TITLES, newestTitle.slice(0, 64)];
   const results = new Map();
   const problems = [];
   let openBytes = Infinity;
   for (let round = 0; round < 2; round++) {
-    const state = await openSearch(engine.path);
+    const state = await openSearch();
     openBytes = Math.min(openBytes, state.openBytes);
     for (const query of queries) {
       const r = await search(state, query, answersFor(query).size > 0);
@@ -187,32 +184,21 @@ async function measure(engine) {
 const kb = (bytes) => Math.round(bytes / 1024);
 const list = (items) => items.join('、');
 
-// 語ごとの、関係ない記事の件数。表示件数の上限が検索ごとに違うので、上位10件で比べる
-const countNoise = ({ results }) =>
-  RARE_WORDS.map((w) => {
+// 混入する語の数と合計件数の両方が、入れ替え前の検索より少なければ合格。上位10件で比べる
+function judgeNoise({ results }) {
+  const noisy = RARE_WORDS.flatMap((w) => {
     const answers = answersFor(w);
-    return results.get(w).urls.slice(0, TOP).filter((u) => !answers.has(u)).length;
+    const count = results.get(w).urls.slice(0, TOP).filter((u) => !answers.has(u)).length;
+    return count > 0 ? [{ w, count }] : [];
   });
-const sum = (numbers) => numbers.reduce((a, b) => a + b, 0);
-
-// 混入する語の数と合計件数の両方が、今の検索より少なければ合格。
-// 語ごとに見て今の検索より多い語があれば、判定とは別に書き添える。
-function judgeNoise(measured, baseline) {
-  const counts = countNoise(measured);
-  const words = counts.filter((n) => n > 0).length;
-  const detail = `${words}語で計${sum(counts)}件`;
-  if (measured === baseline) return { ok: null, detail };
-  const base = countNoise(baseline);
-  const worse = RARE_WORDS.flatMap((w, i) =>
-    counts[i] > base[i] ? [`${w} ${base[i]}→${counts[i]}件`] : [],
-  );
+  const total = noisy.reduce((sum, { count }) => sum + count, 0);
   return {
-    ok: words < base.filter((n) => n > 0).length && sum(counts) < sum(base),
-    detail: detail + (worse.length ? `。今より多い語: ${list(worse)}` : '。今より多い語はなし'),
+    ok: noisy.length < OLD_NOISE.words && total < OLD_NOISE.total,
+    detail: total ? `${noisy.length}語で計${total}件（${list(noisy.map(({ w, count }) => `${w} ${count}件`))}）` : '混入なし',
   };
 }
 
-function judge(measured, baseline) {
+function judge(measured) {
   const { results, openBytes, problems } = measured;
   const urls = (query) => results.get(query).urls;
 
@@ -239,7 +225,7 @@ function judge(measured, baseline) {
   const zero = (bad, good) => ({ ok: bad.length === 0, detail: bad.length ? list(bad) : good });
   return [
     zero(missing, '漏れなし'),
-    judgeNoise(measured, baseline),
+    judgeNoise(measured),
     zero(offTarget(COMMON_WORDS), 'すべて該当'),
     zero(offTarget(TWO_WORDS), 'すべて該当'),
     zero(shouldBeEmpty, '0件'),
@@ -253,7 +239,7 @@ function judge(measured, baseline) {
 
 const CRITERIA = [
   `該当記事が少ない語（${RARE_WORDS.length}語）で、記事が漏れない`,
-  `同じ語で、関係ない記事が今の検索より混ざらない（上位${TOP}件で比べる）`,
+  `同じ語で、関係ない記事の混入が入れ替え前の検索（${OLD_NOISE.words}語で計${OLD_NOISE.total}件）より少ない（上位${TOP}件）`,
   `よくある語（${COMMON_WORDS.length}語）で、上位${TOP}件がすべて該当記事`,
   `2語で検索すると、上位${TOP}件がすべて両方の語を含む`,
   'どこにもない語では0件',
@@ -264,32 +250,29 @@ const CRITERIA = [
   '結果から記事が開き、エラーが出ない',
 ];
 
-const measured = [];
-// 互いの負荷で測定が狂わないように、1つずつ測る
-for (const engine of ENGINES) measured.push(await measure(engine));
+const results = judge(await measure());
 await browser.close();
 
-const [current, builtin] = measured.map((m) => judge(m, measured[0]));
-const passed = builtin.filter((r) => r.ok).length;
+const passed = results.filter((r) => r.ok).length;
 const generator = (await readFile(path.join(SITE_DIR, 'index.html'), 'utf8')).match(/Hugo [\d.]+/)?.[0] ?? 'Hugo';
-const cell = ({ ok, detail }) => `${ok === null ? '比較の元' : ok ? '合格' : '不合格'}: ${detail}`.replaceAll('|', '\\|');
+const cell = ({ ok, detail }) => `${ok ? '合格' : '不合格'}: ${detail}`.replaceAll('|', '\\|');
 const report = [
-  `## 内蔵検索の合格判定（${generator}）`,
+  `## サイト内検索の合格判定（${generator}）`,
   '',
   passed === CRITERIA.length
-    ? `合格。${CRITERIA.length}項目すべてを満たしたので、入れ替えてよい。`
-    : `不合格。${CRITERIA.length}項目中${passed}項目を満たした。入れ替えはまだ。`,
+    ? `合格。${CRITERIA.length}項目すべてを満たした。`
+    : `不合格。${CRITERIA.length}項目中${passed}項目を満たした。`,
   '',
-  `| 基準 | ${ENGINES[0].name} | ${ENGINES[1].name} |`,
-  '|---|---|---|',
-  ...CRITERIA.map((c, i) => `| ${i + 1}. ${c} | ${cell(current[i])} | ${cell(builtin[i])} |`),
+  '| 基準 | 結果 |',
+  '|---|---|',
+  ...CRITERIA.map((c, i) => `| ${i + 1}. ${c} | ${cell(results[i])} |`),
   '',
 ].join('\n');
 
 console.log(report);
 if (process.env.REPORT) await writeFile(process.env.REPORT, report);
 
-if (!current.at(-1).ok) {
-  console.error('今の検索（本番）が正しく動いていない');
+if (!results.at(-1).ok) {
+  console.error('サイト内検索が正しく動いていない');
   process.exitCode = 1;
 }

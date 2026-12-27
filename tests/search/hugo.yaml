@@ -1,0 +1,10 @@
+# 合格判定のときだけ hugo.yaml に重ねる設定。本番のビルドでは読まない（ADR-0028）。
+#
+#   hugo --config hugo.yaml,tests/search/hugo.yaml
+#
+# 正解の記事を数えるために、全記事の本文を /index.json に書き出す
+outputs:
+  home:
+    - "HTML"
+    - "RSS"
+    - "JSON"
