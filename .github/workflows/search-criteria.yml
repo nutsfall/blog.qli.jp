@@ -1,11 +1,15 @@
 name: Search Criteria
 
-# Hugoかテーマを変えるPRで、内蔵検索に入れ替えてよいかを判定してコメントする（ADR-0027）
+# Hugo・テーマ・検索ページを変えるPRで、サイト内検索が合格基準を満たすかを判定してコメントする（ADR-0028）
 on:
   pull_request:
     paths:
       - "build.sh"
       - "themes/**"
+      - "hugo.yaml"
+      - "content/search.md"
+      - "layouts/site-search.html"
+      - "assets/js/site-search.js"
       - "tests/search/**"
       - ".github/workflows/search-criteria.yml"
   workflow_dispatch:
@@ -40,10 +44,10 @@ jobs:
           tar -C "$RUNNER_TEMP/hugo" -xf "$RUNNER_TEMP/hugo.tar.gz" hugo
           echo "$RUNNER_TEMP/hugo" >> "$GITHUB_PATH"
 
-      - name: Build the site with the built-in search page
+      - name: Build the site
         run: |
           hugo version
-          hugo --gc --minify --config hugo.yaml,tests/search/builtin/hugo.yaml -d "$RUNNER_TEMP/site"
+          hugo --gc --minify --config hugo.yaml,tests/search/hugo.yaml -d "$RUNNER_TEMP/site"
 
       - name: Install dependencies
         run: npm ci --prefix tests/search

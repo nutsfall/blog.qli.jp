@@ -23,7 +23,6 @@ outputs:
   home:
     - "HTML"
     - "RSS"
-    - "JSON"
   page:
     - "HTML"
     - "RSS"
@@ -79,6 +78,13 @@ menu:
 
 permalinks:
   posts: /:year:month:slug/
+
+# サイト内検索（Hugo 内蔵検索、ADR-0028）。/search/ で使う
+search:
+  enable: true
+  includes:
+    - kind: page
+      path: "{/posts,/posts/**}"
 
 # パラメータ設定
 params:
@@ -169,22 +175,3 @@ params:
     URL: "https://x.com/hiro"
     Text: "編集を提案"
     appendFilePath: false
-
-  # 検索設定（Fuse.js） / 日本語に最適化
-  fuseOpts:
-    tokenize: true
-    matchAllTokens: true
-    includeScore: true
-    includeMatches: true
-    location: 0
-    threshold: 0.4
-    limit: 10
-    keys:
-      - name: "title"
-        weight: 0.8
-      - name: "content"
-        weight: 0.5
-      - name: "tags"
-        weight: 0.3
-      - name: "categories"
-        weight: 0.3
