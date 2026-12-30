@@ -76,3 +76,4 @@
 | [0026](0026-heading-level-on-import.md) | 本文の見出しは ## から始め、取り込み時にスクリプトでそろえる | 採用 |
 | [0027](0027-search-switch-criteria.md) | 内蔵検索への入れ替えは、合格基準をHugoを上げるたびに測って決める | 廃止（ADR-0028で置換） |
 | [0028](0028-switch-to-builtin-search.md) | サイト内検索をHugo内蔵検索に入れ替え、語を引用符で囲んで探す | 採用 |
+| [0029](0029-noindex-rss.md) | RSSは配信を続け、X-Robots-Tag で検索の登録対象から外す | 採用 |
