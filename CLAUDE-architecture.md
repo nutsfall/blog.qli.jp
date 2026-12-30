@@ -69,6 +69,10 @@ npm ci --prefix tests/search
 SITE_DIR=/tmp/search-site npm run check --prefix tests/search
 ```
 
+## Response Headers
+
+`static/_headers` は Cloudflare Workers の静的アセットに付けるレスポンスヘッダーの設定。RSS（`index.xml`）に `X-Robots-Tag: noindex` を付けている（ADR-0029）。
+
 ## Internationalization
 
 - Language: Japanese (`ja`), `hasCJKLanguage: true`
