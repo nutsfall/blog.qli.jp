@@ -17,8 +17,9 @@ hugo.linux
 
 # auto_tagger logs
 scripts/logs/
-# Claude Code local settings
-.claude/
+# Claude Code local settings (project skills are shared)
+.claude/*
+!.claude/skills/
 
 # tests/search の依存パッケージ
 node_modules/
